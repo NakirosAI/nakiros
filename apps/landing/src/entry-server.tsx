@@ -49,7 +49,7 @@ function headOf(locale: Locale): string {
   const data = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'Organization', '@id': `${SITE}/#nakiros`, name: 'Nakiros', url: `${SITE}/`, logo: `${SITE}/favicon.svg` },
+      { '@type': 'Organization', '@id': `${SITE}/#nakiros`, name: 'Nakiros', url: `${SITE}/`, logo: `${SITE}/icon.svg` },
       {
         '@type': 'SoftwareApplication',
         name: 'Iris by Nakiros',

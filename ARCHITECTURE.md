@@ -50,11 +50,16 @@ dependency (its `dist/` gets copied into `apps/nakiros/dist/ui/`).
 
 ### Landing (`apps/landing/src/`)
 
-- Same stack, standalone. Sections: Navbar, Hero, Etymology, Features,
-  HowItWorks, OpenSource, FinalCta, Footer.
-- Version badge fetches `registry.npmjs.org/nakiros` at runtime — no redeploy
-  needed when a new npm version ships. Handles pre-release dist-tags (shows
-  `v0.1.0-beta.1 · beta` with amber styling when no stable is out).
+- nakiros.com, the site of the Nakiros assistants (Iris online; Hestia,
+  Héphaïstos and Apollon announced). React + Vite with plain CSS, no Tailwind.
+- `scripts/prerender.mjs` writes one static page per locale: French at `/`,
+  English at `/en/`. French is the authoring language.
+- `src/legal/` holds the terms of use, terms of sale, privacy policy and legal
+  notice, shipped without any script. `publisher.ts` lists who publishes the
+  site; the build warns while a required fact is missing. Prices are copied
+  from Iris: keep both in step.
+- `src/assistants/*.js` are the animated characters, copied unchanged from the
+  Nakiros Studio sources. Replace the file to update a character.
 
 ## IPC contract
 

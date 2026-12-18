@@ -1,0 +1,173 @@
+# Terms of sale
+
+- The price you see is the price you pay, with no commitment.
+- Your subscription renews by itself, and you stop it whenever you like. You keep your plan until the end of the period you paid for.
+- If you are a consumer, you have 14 days to change your mind.
+- A top-up stays valid for 12 months.
+
+---
+
+## 1. What this text covers
+
+These terms of sale apply when you buy a subscription or a top-up for Iris. You accept them before paying. The version that counts is the one online on the day you order.
+
+They complete the [terms of use](/en/terms/).
+
+Some rules apply only to a **consumer**: a person buying for themselves, outside their trade. When that is the case, the text says so.
+
+## 2. Who sells
+
+- **Seller:** {{owner}}, sole trader (French “micro-entreprise”)
+- **Trading name:** {{trade}}
+- **French company number (SIREN):** {{siren}}
+- **Address:** {{address}}
+- **Email:** {{email}}
+- **Phone:** {{phone}}
+- **VAT:** not applicable, French small-business exemption. No VAT is added to the prices shown.
+
+## 3. Plans and prices
+
+These are the prices, all taxes included, on the date of this text.
+
+- **Free (Gratuit), €0.** One project, 50 photos, 10 scheduled posts per month. You make your posts yourself, without AI.
+- **Essentiel, €19 per month or €190 per year.** One project. Each month with Iris: 10 carousels or stories, 10 text posts, one full audit and one update of your strategy.
+- **Pro, €39 per month or €390 per year.** Three projects. Everything in Essentiel, plus 8 videos per month.
+- **Top-up of 10 pieces of content, €10**, or **of 30, €25**. It adds to a paid plan.
+
+The details of each plan are in Iris, under Settings › Subscription (Réglages › Abonnement). The price and contents shown when you order are the ones that count.
+
+A feature marked “soon” (« bientôt ») is not part of what you buy today.
+
+These prices do not include your Internet access, your equipment, or the Claude subscription you may have taken out with Anthropic to use Iris in the Mac app.
+
+## 4. Ordering
+
+1. You choose your plan or top-up under Settings › Subscription.
+2. The payment page shows what you are taking, the price and the duration. You can still correct it or go back.
+3. You pay. The sale is made once the payment is confirmed, and your plan opens right away.
+
+We send you a confirmation by email. Your invoices stay in Iris, in the same place.
+
+## 5. Paying
+
+Payment goes through Stripe, a specialised provider. Your card number goes straight to them: we never see it or keep it.
+
+A subscription is paid in advance, by the month or by the year. A top-up is paid once.
+
+If a renewal payment fails, Stripe tries again and you keep your plan in the meantime. If it does not go through, your account goes back to Free. Your projects are not erased.
+
+## 6. Renewal
+
+Your subscription starts again by itself for a month or a year, depending on what you chose, until you stop it.
+
+**If you pay by the year**, we write to you between three months and one month before the renewal date, to remind you that you can stop it and until when. If we forget, you can stop the subscription at no cost at any time after the renewal, and we refund the remaining period.
+
+## 7. Changing plan
+
+- **To a larger plan**, the change is immediate. You only pay the difference, for the days left.
+- **To a smaller plan, or from yearly to monthly**, the change happens at the end of the period already paid.
+
+If you are over your new plan’s limits, nothing is erased. You simply cannot add anything while you are above them.
+
+## 8. Stopping your subscription
+
+You stop whenever you like, with no reason to give and at no cost: in Iris, under Settings › Subscription, button “Revenir en Gratuit” (Back to Free). You can also write to {{email}}.
+
+You keep your plan until the end of the period you paid for, then your account goes to Free. Your projects stay. Until that date, you can change your mind and resume.
+
+The current period is not refunded, except where the law or these terms provide for it.
+
+**Careful:** deleting your account stops the subscription at once. If you want to use the period you paid for, wait until it ends.
+
+## 9. Monthly content and top-ups
+
+- The counter starts again with each month of your subscription, even if you pay by the year.
+- What you don’t use moves to the next month, for one month.
+- A top-up is for carousels, stories and text posts, once the month’s content is used.
+- It stays valid for 12 months after purchase. After that, whatever is unused is lost.
+- If you go back to Free, your top-up waits. It works again if you take a paid plan before its end date.
+- It cannot be exchanged for money, except in the cases set out in sections 10, 11 and 14.
+
+## 10. Changing your mind: 14 days if you are a consumer
+
+You have 14 days after your order to withdraw, with no reason to give and at no cost.
+
+**How to do it**, whichever you prefer:
+
+- online, in Iris: {{withdrawal}} (“withdraw from the contract here”; Iris is in French). You confirm your name, the contract and your email address, then “Confirmer la rétractation”;
+- by email to {{email}}, with a clear sentence;
+- with the form at the end of this page.
+
+We confirm in writing that we received it, with the date and time.
+
+**Your refund.** We refund you within 14 days of receiving your decision, by the same means of payment, at no cost to you.
+
+**If you have already started.** We refund everything, even if you have already used your plan or your top-up.
+
+## 11. The legal guarantee of conformity
+
+If you are a consumer, the law protects you when the service does not work as promised. Write to us: we fix it at no cost. For a top-up, bought once, the guarantee lasts two years. For a subscription, it lasts as long as the subscription.
+
+French law requires a standard text on this guarantee. In short, it says:
+
+> You can use the guarantee for any lack of conformity that appears during your subscription. You only have to show that the problem exists, not when it began.
+>
+> We must provide every update needed to keep the service in conformity, and bring it back into conformity without undue delay, at no cost and without major inconvenience to you.
+>
+> You can get a price reduction, or end the contract and be refunded in full, if we refuse, if it takes unduly long, if it would cost you money or cause you major inconvenience, or if our attempt fails. You can do so straight away if the problem is serious enough.
+>
+> If the problem is minor, you can end the contract only if it does not provide for payment of a price. Any time the service is unavailable while being fixed suspends the guarantee.
+>
+> These rights come from articles L. 224-25-1 to L. 224-25-31 of the French Consumer Code. A trader who obstructs them in bad faith risks a civil fine of up to €300,000, or up to 10% of average annual turnover (article L. 242-18-1).
+>
+> You also have the legal guarantee against hidden defects (articles 1641 to 1649 of the French Civil Code), for two years after the defect is discovered.
+
+The full official wording is in the [French version](/cgv/#11-la-garantie-legale-de-conformite).
+
+## 12. If you buy for your trade
+
+Sections 10 and 11 are written for consumers. For a professional purchase, the guarantees of the French Civil Code and the [terms of use](/en/terms/) apply.
+
+A late payment brings penalties without a reminder from us: the European Central Bank rate plus ten points, and €40 in recovery costs.
+
+## 13. Complaints
+
+Write to {{email}} with the date of your order. We reply as quickly as we can.
+
+If you are a consumer and our answer does not suit you, or if you have had none within two months, you can turn, free of charge, to our consumer mediator:
+
+{{mediator}}
+
+## 14. If the price or the service changes
+
+**The price.** A new price applies to new orders. If the price of your current subscription had to change, we would tell you at least 30 days ahead, and you could stop it before the change.
+
+**The service.** If a change takes away something important in the plan you pay for, we tell you at least 30 days ahead. You can then stop at once, and we refund the remaining period.
+
+**The end.** If Iris had to close, we would tell you at least 30 days ahead. We would refund the period paid for but not provided, and whatever is left of your top-ups.
+
+## 15. Applicable law
+
+These terms follow French law. If you are a consumer living in another country, you keep the mandatory protections of that country. The competent court is the one the law designates.
+
+This is a translation. If it differs from the French version, the French version prevails.
+
+## Withdrawal form
+
+Fill in and return this form only if you want to withdraw.
+
+> To {{owner}}, {{address}}, {{email}}:
+>
+> I hereby give notice that I withdraw from my contract for the provision of the following service:
+>
+> Ordered on:
+>
+> Name of consumer:
+>
+> Address of consumer:
+>
+> Email address of the Iris account:
+>
+> Signature of consumer (only if this form is sent on paper):
+>
+> Date:

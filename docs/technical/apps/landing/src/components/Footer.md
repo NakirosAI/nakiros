@@ -2,14 +2,16 @@
 
 **Path:** `apps/landing/src/components/Footer.tsx`
 
-Page footer for the landing site. Displays the Nakiros logo, tagline, "built with" line, and copyright. Last component rendered by `App`; all text comes from the `footer` block of the active locale via `useI18n`.
+Where the name comes from, the few links worth keeping at hand, and the legal
+texts. `legal` is the one being read, when the page is one of them.
 
 ## Exports
 
 ### `Footer`
 
 ```ts
-export function Footer(): JSX.Element
+export function Footer({ legal }: { legal?: LegalId })
 ```
 
-React component for the footer. Renders `messages.footer.tagline`, `messages.footer.builtWith`, and `messages.footer.copyright`.
+Where the name comes from, the few links worth keeping at hand, and the legal
+texts. `legal` is the one being read, when the page is one of them.

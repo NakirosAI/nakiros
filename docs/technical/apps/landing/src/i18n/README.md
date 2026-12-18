@@ -2,8 +2,8 @@
 
 **Path:** `apps/landing/src/i18n/`
 
-Locale provider and `useI18n` hook for the landing page. EN/FR JSON bundles live next to this file in `./locales/`.
+Locale provider and `useI18n` hook. The bundles live in `./locales/`; French is the authoring language.
 
 ## Files
 
-- [I18nProvider.tsx](./I18nProvider.md) — `Locale` / `Messages` types, `I18nProvider` (detects/persists locale), and the `useI18n` hook every section uses.
+- [I18nProvider.tsx](./I18nProvider.md) — Locales, their addresses, the provider and the `useI18n` hook.

@@ -1,231 +1,286 @@
 {
-  "navbar": {
-    "product": "Produit",
-    "skills": "Skills",
-    "github": "GitHub",
-    "install": "Installer"
+  "meta": {
+    "title": "Nakiros : des assistants qui ont chacun leur métier",
+    "description": "Iris lit ton site, te pose les bonnes questions et prépare avec toi des posts que personne d’autre ne pourrait signer. Elle est là, et c’est gratuit. Hestia, Héphaïstos et Apollon arrivent.",
+    "ogAlt": "Iris, l’assistante de Nakiros, et son sillage de lumière"
+  },
+  "nav": {
+    "label": "Navigation principale",
+    "skip": "Aller au contenu",
+    "home": "Nakiros, retour en haut",
+    "example": "Iris au travail",
+    "test": "Le test",
+    "family": "Les prochains",
+    "start": "Commencer",
+    "cta": "Créer mon compte",
+    "other": "English"
   },
   "hero": {
-    "eyebrow": "LOCAL-FIRST · OPEN SOURCE · MIT",
-    "kicker": "LOCAL-FIRST · OPEN SOURCE · MIT",
-    "titleA": "La salle de contrôle locale de ton ",
-    "titleB": ".claude",
-    "titleC": ".",
-    "sub": "Nakiros gère, normalise, audite et corrige chaque skill, agent, rule, hook et paramètre que Claude Code écrit sur ta machine — selon la doc officielle.",
-    "installCommand": "npm i -g @nakirosai/nakiros",
-    "cta1Hint": "clic pour copier",
-    "cta2": "GitHub",
-    "runtime": "live · 127.0.0.1",
-    "stationLabel": "STATION · NAKIROS",
-    "treeLabel": "~/.claude · normalisé",
-    "treeSub": "4 skills · 3 agents · 2 rules · 1 output-style",
-    "shotcaseLabel": "live · scanné il y a 2s",
-    "titleLine1": "Ton skill Claude Code",
-    "titleAccent": "est-il vraiment",
-    "titleLine2": "utile ?",
-    "description": "Beaucoup de skills n'apportent rien. Certains dégradent même les réponses de Claude. Nakiros les audite, lance des évals avec et sans, et te dit lesquels garder, améliorer, ou jeter.",
-    "installLabel": "Installer globalement",
-    "installHint": "Puis tape `nakiros` — ton navigateur s'ouvre sur localhost.",
-    "secondaryCta": "Voir comment ça marche"
-  },
-  "etymology": {
-    "eyebrow": "09 — ÉTYMOLOGIE",
-    "title": "Deux mots, une seule intention.",
-    "nakama": {
-      "term": "Nakama · 仲間",
-      "origin": "Japonais",
-      "meaning": "Le compagnon, l'équipier, celui qui est là pour toi."
-    },
-    "kairos": {
-      "term": "Kairos · καιρός",
-      "origin": "Dieu grec",
-      "meaning": "Le dieu grec du moment juste. Celui qui sait quand intervenir."
-    },
-    "synthesis": "Nakiros — le compagnon qui arrive au bon moment. Dans l'outil que tu utilises déjà tous les jours, Claude Code."
-  },
-  "problem": {
-    "label": "01 — DÉRIVE",
-    "title": "Ton dossier .claude a grossi sans que tu regardes.",
-    "sub": "Les skills s'accumulent. Les hooks se contredisent. Les agents dérivent du spec. Les settings divergent entre projets. Rien ne vérifie quoi que ce soit.",
-    "pillars": [
-      { "k": "14", "label": "skills, zéro eval", "desc": "Brouillonnés, copiés-collés, jamais testés sur ton vrai historique.", "tone": "critical" },
-      { "k": "6",  "label": "hooks à l'aveugle", "desc": "PreToolUse, PostToolUse, SessionStart — pas de log, pas d'audit, aucune idée s'ils tirent.", "tone": "watch" },
-      { "k": "3",  "label": "agents hors-spec", "desc": "Frontmatter incomplet. Certains sans description. Un sans modèle.", "tone": "critical" },
-      { "k": "∞",  "label": "settings divergents", "desc": "project / user / managed — permissions opposées, pas de source de vérité.", "tone": "watch" }
+    "title": [
+      "Toi, tu fais",
+      "ton métier.",
+      "Iris le raconte."
+    ],
+    "lead": "Elle lit ton site, te pose les bonnes questions, et prépare avec toi des posts que personne d’autre ne pourrait signer.",
+    "cta": "Créer mon compte gratuit",
+    "app": "Télécharger l’app Mac",
+    "note": "Gratuit, sans carte bancaire.",
+    "hello": "Bonjour, moi c’est Iris. Et toi, tu fais quoi ?",
+    "other": "Autre chose",
+    "poke": "Faire réagir Iris",
+    "pokes": [
+      "Hé, ça chatouille !",
+      "Oui, je suis là.",
+      "Et toi, tu fais quoi ?"
     ]
   },
-  "room": {
-    "label": "02 — LA SALLE DE CONTRÔLE",
-    "title": "Tout ce qui vit dans .claude, au même endroit.",
-    "sub": "Nakiros indexe ~/.claude et chaque .claude/ de projet. Fichiers, frontmatter, dépendances, historique d'exécution — une vue canonique en lecture seule.",
-    "tabs": [
-      { "key": "tree",  "label": ".claude" },
-      { "key": "audit", "label": "Audit" },
-      { "key": "eval",  "label": "Eval" }
-    ],
-    "tree": {
-      "metaLabel": "~/.claude · 4 projets",
-      "coverageLabel": "Couverture spec · globale",
-      "coverageValue": "73 %",
-      "coverageHint": "des artefacts .claude passent la spec officielle",
-      "whatYouGet": [
-        "Score de santé 0–100 par artefact",
-        "Validation du frontmatter contre le schéma officiel Claude Code",
-        "Graphe de dépendances : quelle skill déclenche quel hook, quel agent utilise quelle rule",
-        "Date de dernière utilisation tirée de ton vrai historique"
-      ]
-    },
-    "audit": {
-      "metaLabel": "audit · skills/proposal-engine · 1m 14s",
-      "eyebrow": "Audit terminé",
-      "headline": "11/14 checks passés",
-      "subline": "3 findings — 1 critique, 2 warnings. Le skill diverge de la spec officielle Claude Code sur le frontmatter et la politique de retry.",
-      "kpis": [
-        { "label": "Checks",   "value": "11/14", "tone": "watch" },
-        { "label": "Critique", "value": "1",     "tone": "critical" },
-        { "label": "Warnings", "value": "2",     "tone": "watch" },
-        { "label": "Tokens",   "value": "146k",  "tone": "fg" }
-      ],
-      "findingsLabel": "Findings · 3",
-      "findings": [
-        { "code": "FRT-001", "text": "SKILL.md — champ 'model' manquant dans le frontmatter, requis par la spec officielle.", "severity": "critical" },
-        { "code": "RTR-014", "text": "Pas de retry budget sur l'erreur tool — l'agent boucle indéfiniment sur permission_denied.", "severity": "warn" },
-        { "code": "REF-022", "text": "Référence vers un chemin inexistant : docs/auth-flow.md.", "severity": "warn" }
-      ]
-    },
-    "eval": {
-      "metaLabel": "eval matrix · skills/proposal-engine · 4 evals × 5 iter",
-      "eyebrow": "Batch d'évals terminé",
-      "headline": "9/9 sessions battent la baseline en iter 5",
-      "subline": "Chaque cellule est pass / total sur de vraies fixtures de conversations. Vert ≥ 85 %, ambre 50–85 %, rouge < 50 %.",
-      "iterations": [
-        { "n": 1, "kind": "baseline", "model": "sonnet" },
-        { "n": 2, "kind": "skill",    "model": "sonnet" },
-        { "n": 3, "kind": "skill",    "model": "sonnet" },
-        { "n": 4, "kind": "skill",    "model": "opus" },
-        { "n": 5, "kind": "skill",    "model": "sonnet" }
-      ],
-      "rows": [
-        { "name": "no-retry-on-permission-denied", "tag": "stable", "withSkill": [null, "5/5", "5/5", "5/5", "5/5"], "withoutSkill": ["1/5", "1/5", "1/5", "1/5", "1/5"] },
-        { "name": "short-circuit-on-bash-fail",    "tag": "fixed",  "withSkill": [null, "3/5", "4/5", "5/5", "5/5"], "withoutSkill": ["0/5", "0/5", "0/5", "0/5", "0/5"] },
-        { "name": "respects-retry-budget",         "tag": "new",    "withSkill": [null, "2/5", "3/5", "4/5", "5/5"], "withoutSkill": ["0/5", "0/5", "0/5", "0/5", "0/5"] },
-        { "name": "preserves-stack-trace",         "tag": "stable", "withSkill": [null, "5/5", "5/5", "5/5", "5/5"], "withoutSkill": ["4/5", "4/5", "4/5", "4/5", "4/5"] }
-      ]
+  "trades": {
+    "title": "Elle enlève ce que tout le monde dit. Elle garde ce qui est à toi.",
+    "pick": "Je fais",
+    "read": "Sur le site, j’ai lu ça :",
+    "post": "Alors voilà ton post.",
+    "slides": "Le post d’Iris, en trois images",
+    "note": "{brand} est une marque inventée, et cette conversation est un exemple.",
+    "items": {
+      "pottery": {
+        "job": "de la poterie",
+        "brand": "Atelier Brume",
+        "hollow": "Un savoir-faire artisanal, entre tradition et modernité.",
+        "verdict": "N’importe quel atelier pourrait l’écrire, alors je l’enlève. Ta toute première pièce, c’était quoi ?",
+        "reply": "Un bol pour ma sœur. Affreux. J’étais comptable, j’avais pris un cours un samedi.",
+        "found": "Ça, personne d’autre ne peut le dire.",
+        "slides": [
+          "Mon premier bol était affreux.",
+          "J’étais comptable. J’ai pris un cours un samedi.",
+          "Deux ans de samedis plus tard."
+        ]
+      },
+      "bakery": {
+        "job": "du pain",
+        "brand": "Boulangerie Odile",
+        "hollow": "Des produits de qualité, préparés avec passion.",
+        "verdict": "La boulangerie d’en face écrit la même chose. Le matin, qu’est-ce qui part en premier ?",
+        "reply": "Le seigle. Il me faut deux jours pour le faire, et à 8 h 30 il n’y en a plus.",
+        "found": "Deux jours, puis plus rien à 8 h 30. Je le tiens.",
+        "slides": [
+          "Il me faut deux jours pour le faire.",
+          "Seigle, eau, sel. Et de la patience.",
+          "À 8 h 30, il n’y en a plus."
+        ]
+      },
+      "bikes": {
+        "job": "des vélos",
+        "brand": "Cycles Sacha",
+        "hollow": "Votre satisfaction est notre priorité.",
+        "verdict": "Une banque pourrait dire pareil. Le vélo le plus abîmé qu’on t’ait apporté ?",
+        "reply": "Un vélo sorti du canal. Trois semaines de travail. Sa propriétaire roule encore avec.",
+        "found": "Je veux voir ce vélo. Tout le monde va vouloir le voir.",
+        "slides": [
+          "Ce vélo sort du canal.",
+          "Trois semaines. Deux roues neuves.",
+          "Elle roule encore avec."
+        ]
+      },
+      "accounting": {
+        "job": "des bilans",
+        "brand": "Cabinet Tilleul",
+        "hollow": "Un accompagnement sur mesure pour tous vos projets.",
+        "verdict": "Quel accompagnement ? Quels projets ? Au premier rendez-vous, qu’est-ce qu’on t’avoue toujours ?",
+        "reply": "Qu’on a toutes ses factures dans un sac. Tout le monde a le sac. J’ai l’habitude.",
+        "found": "Tout le monde a le sac ! Ne change rien à cette phrase.",
+        "slides": [
+          "Tout le monde a le sac.",
+          "Avec les factures. Depuis janvier.",
+          "Apporte-le. J’ai l’habitude."
+        ]
+      }
     }
   },
-  "standard": {
-    "label": "03 — NORMALISÉ",
-    "title": "Aligné sur le spec officiel Claude Code — pas au feeling.",
-    "sub": "Nakiros embarque le schéma canonique de chaque artefact .claude. Frontmatter, layout, naming, sous-skills — vérifiés à chaque scan.",
-    "checks": [
-      { "name": "frontmatter SKILL.md",   "pass": 11, "fail": 3, "info": "name · description · model — clés obligatoires, limites de longueur, valeurs admises." },
-      { "name": "forme fichier agent",     "pass": 6,  "fail": 1, "info": "Frontmatter, corps de prompt, format du tableau allowed-tools." },
-      { "name": "clés d'évènement hook",   "pass": 5,  "fail": 1, "info": "Chaque entrée dans settings.json doit être un évènement valide : PreToolUse, PostToolUse, UserPromptSubmit, SessionStart…" },
-      { "name": "priorité des settings",   "pass": 3,  "fail": 0, "info": "managed > project > user — pas de permissions contradictoires entre les couches." },
-      { "name": "rules + output-styles",   "pass": 4,  "fail": 0, "info": "Frontmatter des rules (glob `paths`), champs requis des output-styles (`name`, `description`)." }
+  "test": {
+    "title": "À toi. Colle une phrase de ton site.",
+    "label": "Une phrase de ton site ou d’un de tes posts",
+    "placeholder": "Écris ou colle ta phrase ici…",
+    "samples": "Ou essaie avec :",
+    "examples": [
+      "Notre équipe de passionnés vous accompagne avec des solutions sur mesure.",
+      "Plus qu’un restaurant, une expérience unique au cœur de la ville.",
+      "Je répare ta machine à café en 48 h, ou je t’en prête une."
     ],
-    "proofLabel": "Adossé à la doc",
-    "proofItems": [
-      "docs.claude.com/agent-skills",
-      "docs.claude.com/sub-agents",
-      "docs.claude.com/hooks",
-      "docs.claude.com/settings",
-      "docs.claude.com/output-styles"
-    ]
-  },
-  "audit": {
-    "label": "04 — AUDIT",
-    "title": "Un worker relit ce que ton agent a vraiment fait.",
-    "sub": "Pour chaque artefact, Nakiros déclenche un audit forensique via ton Claude CLI local. Il lit les conversations qui ont touché la skill, les diffs produits, les erreurs d'outil — et écrit un rapport.",
-    "target": "skills / proposal-engine",
-    "verdict": "Score 60 — fix nécessaire",
-    "bullets": [
-      { "k": "preuves",    "v": "N'a pas court-circuité les erreurs de permission Bash dans 5 / 9 sessions échantillonnées." },
-      { "k": "pattern",    "v": "Retente le même appel d'outil dans les 3 messages suivants — aucun backoff écrit." },
-      { "k": "coût",       "v": "~146k tokens de cache réécrits pour rien sur 7 jours." },
-      { "k": "hypothèse",  "v": "Ajouter un guard + retry budget dans SKILL.md. Cf. proposition v2." }
-    ]
-  },
-  "fix": {
-    "label": "05 — FIX",
-    "title": "Chaque audit se termine par une proposition. À toi de valider.",
-    "sub": "Nakiros n'édite jamais ton .claude tout seul. Il rédige une proposition versionnée, lance des evals sur ton historique réel, et te montre le delta. Un clic pour accepter.",
-    "cardLabel": "PROPOSITION · auto-rédigée",
-    "acceptLabel": "Accepter la proposition",
-    "diffLabel": "Voir le diff d'eval",
-    "detail": "proposal-engine v2 — ajoute un retry budget et court-circuite sur `permission denied`. Bat v1 sur 9/9 sessions échantillonnées.",
-    "delta": "+22%",
-    "deltaLabel": "pass-rate vs v1",
-    "stages": [
-      { "n": "A", "label": "Détecter",  "desc": "Une friction revient sur N sessions." },
-      { "n": "B", "label": "Rédiger",   "desc": "Le worker écrit une skill ou un patch candidat." },
-      { "n": "C", "label": "Évaluer",   "desc": "Replay sur K vraies sessions, score le delta." },
-      { "n": "D", "label": "Appliquer", "desc": "Tu acceptes → commit versionné dans .claude." }
-    ]
-  },
-  "factory": {
-    "label": "06 — SKILLS FACTORY",
-    "title": "Les skills portent leurs evals. Ou elles n'existent pas.",
-    "sub": "Chaque skill de ton .claude a un cycle de vie : draft → eval → ship. Avec courbes, log d'itérations, pass-rate par projet.",
-    "cols": ["skill", "itér", "evals", "audits", "pass-rate", "tendance"]
-  },
-  "local": {
-    "label": "07 — LOCAL-FIRST",
-    "title": "Ton .claude ne quitte jamais ta machine.",
-    "points": [
-      "Le daemon écoute sur 127.0.0.1:4242. Aucun appel sortant.",
-      "Stockage : fichiers JSON + JSONL dans ~/.nakiros. Lisibles avec n'importe quel éditeur.",
-      "Les audits passent par ton Claude CLI local — pas de clé API, pas de surcoût, ton forfait actuel.",
-      "Open source, MIT. Lis le daemon, l'UI, les prompts."
-    ]
-  },
-  "install": {
-    "label": "08 — INSTALL",
-    "title": "Installe en trois commandes.",
-    "sub": "Node 20+ requis. Installe le CLI, enregistre le service en arrière-plan (pour que le daemon survive aux redémarrages et alimente les features temps réel comme la détection de drift), puis ouvre l'UI.",
-    "terminalLabel": "~/code — zsh",
-    "lines": [
-      { "p": "$", "c": "npm i -g @nakirosai/nakiros" },
-      { "p": "$", "c": "nakiros service install" },
-      { "p": "#", "c": "unit launchd enregistrée · daemon en route sur 127.0.0.1:4242", "muted": true },
-      { "p": "$", "c": "nakiros" },
-      { "p": "#", "c": "scan ~/.claude ...", "muted": true },
-      { "p": "#", "c": "4 skills · 3 agents · 2 rules · 1 output-style indexés en 1.4s", "muted": true },
-      { "p": "#", "c": "vérification contre la spec officielle Claude Code ...", "muted": true },
-      { "p": "#", "c": "3 findings · 1 auto-fixable · 2 à valider par toi", "muted": true },
-      { "p": "#", "c": "ui prête → http://localhost:4242", "accent": true }
+    "sampleNames": [
+      "l’agence",
+      "le restaurant",
+      "la réparatrice"
     ],
-    "tipLabel": "POURQUOI L'ÉTAPE SERVICE",
-    "tip": "`nakiros service install` enregistre une unit launchd / systemd pour que le daemon démarre à la session. Les features temps réel (détection de drift, ingestion conversations) ont besoin du daemon up — sans lui, les hooks échouent en silence.",
-    "systemReq": "macOS · Linux · Windows (WSL)"
+    "idle": "Vas-y, je lis par-dessus ton épaule.",
+    "one": "J’ai barré une expression.",
+    "many": "J’ai barré {n} expressions.",
+    "concrete": "Rien à barrer, et il y a un vrai détail dedans. Celle-là, garde-la.",
+    "plain": "Rien de creux. Ajoute un détail que toi seul connais : un prix, une date, un prénom.",
+    "short": "Continue, il me faut une phrase entière.",
+    "honest": "Ce test tourne dans ta page, sans IA : ta phrase ne part nulle part. La vraie Iris, elle, lit tout ton site.",
+    "cta": "Lui montrer mon site",
+    "questions": {
+      "craft": "Quel geste tu fais, que les autres ne font pas ?",
+      "passion": "Ça a commencé quel jour, et avec qui ?",
+      "quality": "Si je l’ai dans la main, à quoi je le vois ?",
+      "tailored": "La dernière personne que tu as aidée, elle voulait quoi ?",
+      "experience": "Qu’est-ce qu’on raconte en sortant de chez toi ?",
+      "novelty": "Qu’est-ce qu’on ne pouvait pas faire avant toi ?",
+      "trust": "La dernière fois qu’on t’a remercié, on t’a dit quoi ?",
+      "opening": "En cinq mots, tu vends quoi ?"
+    }
+  },
+  "today": {
+    "title": "Ce qu’elle fait avec toi, dès aujourd’hui",
+    "brand": {
+      "title": "Elle apprend ta marque",
+      "text": "Logo, couleurs, polices, ton. Elle part de ton site, ou de zéro si tu n’en as pas."
+    },
+    "write": {
+      "title": "Elle écrit et monte avec toi",
+      "text": "Carrousels, stories, images et posts texte. Tu demandes, tu vois le résultat, et chaque changement s’annule.",
+      "ask": "Plus court. Et garde le sac.",
+      "done": "C’est fait, en six mots.",
+      "before": "Chez nous, beaucoup de clients arrivent avec le sac.",
+      "after": "Tout le monde a le sac."
+    },
+    "week": {
+      "title": "Elle prépare ta semaine",
+      "text": "Tu sais ce qui est prêt, ce qui t’attend et ce qui est parti.",
+      "days": [
+        "Lun.",
+        "Mar.",
+        "Mer.",
+        "Jeu.",
+        "Ven."
+      ],
+      "done": "Publié",
+      "yours": "À toi",
+      "planned": "Prévu"
+    },
+    "audit": {
+      "title": "Elle relit ton site",
+      "text": "Chaque remarque cite ta page et te donne la phrase à coller à la place.",
+      "page": "Bienvenue sur notre site.",
+      "remark": "On ne sait pas encore ce que tu vends.",
+      "fix": "Du pain de seigle, deux jours de pousse."
+    },
+    "soonTitle": "Pas encore là",
+    "soon": "La publication automatique, les vidéos et les images dessinées par l’IA arrivent. En attendant, c’est toi qui publies, et rien ne part sans toi."
+  },
+  "family": {
+    "title": "Elle ne va pas rester seule longtemps.",
+    "lead": "Un métier, un caractère, un assistant. Les trois prochains se préparent, et chacun arrivera quand il sera prêt.",
+    "hestia": {
+      "name": "Hestia",
+      "job": "Le support",
+      "status": "La prochaine",
+      "says": "On te pose toujours la même question ? La dixième fois, j’y réponds encore avec le sourire.",
+      "myth": "Dans la mythologie, elle garde le feu de la maison, et tout le monde est bien reçu."
+    },
+    "hephaistos": {
+      "name": "Héphaïstos",
+      "job": "Le code",
+      "status": "À la forge",
+      "says": "Dis-moi ce que ça doit faire. Le comment, je m’en charge.",
+      "myth": "Le forgeron des dieux. Quand il manquait un outil, il le fabriquait."
+    },
+    "apollon": {
+      "name": "Apollon",
+      "job": "La création",
+      "status": "En pleine esquisse",
+      "says": "Ton idée est encore floue ? Parfait, c’est là que ça devient amusant.",
+      "myth": "Le dieu des arts et de la lumière. Il voit l’image avant tout le monde."
+    },
+    "origin": "Nakiros, c’est nakama, le compagnon en japonais, et kairos, le bon moment en grec."
+  },
+  "start": {
+    "title": "Aujourd’hui, c’est gratuit.",
+    "solo": {
+      "title": "Dans ton navigateur",
+      "text": "Ton identité, les éditeurs, ta médiathèque et ton planning, au complet. Tu fais tout toi-même, sans IA.",
+      "facts": [
+        "Une marque, cinquante photos",
+        "Sans carte bancaire"
+      ],
+      "cta": "Créer mon compte gratuit"
+    },
+    "iris": {
+      "title": "Avec Iris, sur ton Mac",
+      "text": "Elle travaille avec ton propre abonnement Claude, depuis l’app de bureau. Tu ne nous paies rien de plus.",
+      "facts": [
+        "Un abonnement Claude payant",
+        "macOS 11.3 ou plus récent"
+      ],
+      "cta": "Télécharger l’app Mac"
+    },
+    "soon": "Bientôt : Iris sans abonnement Claude, à partir de 19 € par mois."
   },
   "faq": {
-    "label": "10 — FAQ",
-    "title": "Réponses honnêtes.",
+    "title": "Tu te demandes sûrement",
     "items": [
-      { "q": "Nakiros écrit dans mon .claude ?", "a": "Pas sans ta main. Le daemon est read-only par défaut. Chaque fix est une proposition — tu valides et Nakiros écrit un commit versionné. Tu peux annuler." },
-      { "q": "Quel spec utilisez-vous ?", "a": "La doc officielle Claude Code. Skills, sub-agents, hooks, settings, rules, output-styles — même forme, mêmes règles. On suit la doc en upstream." },
-      { "q": "Mes conversations sortent quelque part ?", "a": "Non. Indexation et scoring sont locaux. Les audits passent par ton Claude CLI local — pas de clé API, pas de facturation en plus, juste ton forfait actuel." },
-      { "q": "Ça va ralentir ma machine ?", "a": "Le scanner tourne au démarrage puis écoute les nouveaux fichiers. CPU idle ~0%. Un audit consomme un appel CLI par session analysée." },
-      { "q": "Et si je n'ai pas encore de .claude ?", "a": "Nakiros t'en bootstrappe un propre, avec trois skills exemples câblées à des evals — pour voir la boucle tourner avant de t'engager." },
-      { "q": "Ça marche sans Claude Code ?", "a": "Non. Nakiros se branche sur le format que Claude Code écrit sur disque. D'autres runtimes plus tard, si leur format est ouvert." }
+      {
+        "q": "Je n’y connais rien en IA. C’est pour moi ?",
+        "a": "Oui. Tu réponds à ses questions avec tes mots, et tu corriges ce qui ne te ressemble pas. Il n’y a rien à apprendre avant."
+      },
+      {
+        "q": "Je n’ai pas encore de site. Ça marche quand même ?",
+        "a": "Oui. Iris part de zéro avec toi : quelques questions, un réseau pour commencer, et un premier post."
+      },
+      {
+        "q": "Est-ce qu’elle publie à ma place ?",
+        "a": "Non. Elle prépare, tu relis, et tu publies toi-même. La publication automatique arrivera plus tard, et il faudra toujours ton accord."
+      },
+      {
+        "q": "Pourquoi me faut-il un abonnement Claude ?",
+        "a": "Iris réfléchit avec Claude, l’IA d’Anthropic. Pour l’instant, elle se sert du tien, sur ton ordinateur. Des offres qui s’en passent arrivent bientôt."
+      },
+      {
+        "q": "Je suis sur Windows ou sur téléphone.",
+        "a": "Le studio s’ouvre dans n’importe quel navigateur récent, et tu peux tout y faire à la main. Pour parler avec Iris, il faut l’app, qui n’existe que sur Mac pour le moment."
+      },
+      {
+        "q": "Où sont gardés mes contenus ?",
+        "a": "Dans l’Union européenne. Ce que tu demandes à Iris passe par ton propre compte Claude."
+      },
+      {
+        "q": "J’utilisais Nakiros pour Claude Code. Il devient quoi ?",
+        "a": "Ce projet open source s’arrête. Nakiros se consacre maintenant à ses assistants. Merci de l’avoir essayé."
+      }
     ]
   },
-  "cta": {
-    "title": "Arrête de deviner si ton .claude tient la route.",
-    "sub": "Lis ce qui s'y trouve. Note-le. Corrige-le. Recommence.",
-    "btn": "Récupérer Nakiros",
-    "description": "Pas de waitlist, pas d'inscription. Installe et c'est parti.",
-    "command": "npm i -g @nakirosai/nakiros",
-    "then": "puis",
-    "then2": "nakiros",
-    "github": "Star sur GitHub"
+  "end": {
+    "title": "Elle a déjà une question pour toi.",
+    "asleep": "Zzz…",
+    "awake": "Alors, tu fais quoi, toi ?",
+    "cta": "Lui répondre",
+    "note": "Gratuit, sans carte bancaire."
   },
   "footer": {
-    "tagline": "Salle de contrôle locale pour ton dossier .claude.",
-    "meta": "© 2026 Nakiros · Construit par un dev indé fatigué des .claude non gérés"
+    "line": "Des assistants qui ont chacun leur métier.",
+    "open": "Ouvrir Iris",
+    "app": "L’app Mac",
+    "top": "Revenir en haut"
   },
-  "language": {
-    "label": "Langue"
+  "legal": {
+    "label": "Textes légaux",
+    "home": "Nakiros, accueil",
+    "updated": "En vigueur depuis le {date}",
+    "contents": "Sommaire",
+    "brief": "En bref",
+    "briefNote": "Ce résumé aide à lire. Seul le texte complet compte.",
+    "links": {
+      "terms": "Conditions d’utilisation",
+      "sales": "Conditions de vente",
+      "privacy": "Confidentialité",
+      "notice": "Mentions légales"
+    },
+    "descriptions": {
+      "terms": "Les règles pour utiliser nakiros.com et Iris : ton compte, tes contenus, ce que fait l’IA et ce qui est interdit.",
+      "sales": "Prix, paiement, renouvellement, arrêt, droit de rétractation et garanties pour les offres et recharges d’Iris.",
+      "privacy": "Les données que Nakiros et Iris gardent, pourquoi, combien de temps, avec qui, et comment les effacer.",
+      "notice": "Qui édite et héberge nakiros.com et Iris, et comment nous joindre."
+    },
+    "blanks": {}
   }
 }

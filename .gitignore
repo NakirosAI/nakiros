@@ -31,6 +31,7 @@ packages/*/.wrangler/
 apps/*/.turbo/
 packages/*/.turbo/
 apps/*/dist/
+apps/*/.ssr/
 apps/*/node_modules/
 packages/*/dist/
 packages/*/node_modules/

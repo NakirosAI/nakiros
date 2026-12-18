@@ -1,22 +1,17 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import tailwindcss from '@tailwindcss/vite';
 import { resolve } from 'path';
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   root: 'src',
-  publicDir: resolve(__dirname, 'public'),
+  publicDir: isSsrBuild ? false : resolve(__dirname, 'public'),
   resolve: {
-    alias: {
-      '@': resolve(__dirname, 'src'),
-    },
+    alias: { '@': resolve(__dirname, 'src') },
   },
   build: {
     outDir: resolve(__dirname, 'dist'),
     emptyOutDir: true,
-    rollupOptions: {
-      input: { index: resolve(__dirname, 'src/index.html') },
-    },
+    target: 'es2022',
   },
-  plugins: [react(), tailwindcss()],
-});
+  plugins: [react()],
+}));

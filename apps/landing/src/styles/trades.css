@@ -1,0 +1,58 @@
+/* The messenger is a chameleon: ground, ink, accent and typeface belong to the chosen brand. */
+.trades {
+  --ground: #b34f2b; --text: #fff3e4; --chip: #3d1c0f; --chip-text: #fff3e4; --face: Fraunces, Georgia, serif; --size: 1; --cross: #3d1c0f;
+  background: var(--ground); color: var(--text); transition: background 0.6s, color 0.6s; scroll-margin-top: -64px;
+}
+.trades[data-trade='bakery'] { --ground: #f6b62c; --text: #3a1a0a; --chip: #3a1a0a; --chip-text: #ffe9c2; --face: 'Bagel Fat One', system-ui, sans-serif; --cross: #d9432a; }
+.trades[data-trade='bikes'] { --ground: #2746e0; --text: #fff8ea; --chip: #e9ff57; --chip-text: #12206e; --face: Anton, Impact, sans-serif; --size: 1.12; --cross: #ff6040; }
+.trades[data-trade='accounting'] { --ground: #f7b3c9; --text: #4a123b; --chip: #5b1a4a; --chip-text: #ffdbe7; --face: 'Instrument Serif', Georgia, serif; --size: 1.2; --cross: #d9432a; }
+
+.picker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: clamp(28px, 3.4vw, 48px) 0; font-size: clamp(20px, 2vw, 28px); font-weight: 600; letter-spacing: -0.03em; }
+.picker legend { float: left; padding: 0 8px 0 0; }
+.picker label { position: relative; cursor: pointer; }
+.picker input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.picker span { display: block; padding: 9px 20px 11px; border-radius: 99px; box-shadow: inset 0 0 0 2px currentColor; transition: background 0.3s, color 0.3s; }
+.picker label:hover span { background: color-mix(in srgb, var(--text) 14%, transparent); }
+.picker input:checked + span { background: var(--chip); color: var(--chip-text); box-shadow: none; }
+.picker input:focus-visible + span { outline: 3px solid currentColor; outline-offset: 3px; }
+
+.work { position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 32px clamp(28px, 4vw, 64px); align-items: end; }
+.talk { display: grid; gap: 12px; align-content: start; }
+.talk > * { animation: say 0.5s var(--settle) backwards; }
+.talk > :nth-child(2) { animation-delay: 0.35s; }
+.talk > :nth-child(3) { animation-delay: 0.8s; }
+.talk > :nth-child(4) { animation-delay: 1.25s; }
+.talk .bubble { background: #fffdf8; color: #1d130d; }
+.talk .mine { background: var(--chip); color: var(--chip-text); }
+.site { padding: 0 0 12px; }
+.site figcaption { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+.site blockquote { font-size: clamp(22px, 2vw, 28px); line-height: 1.24; letter-spacing: -0.025em; text-wrap: balance; }
+.site s {
+  text-decoration: none; background: linear-gradient(var(--cross), var(--cross)) 0 58% / 100% 3px no-repeat;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone; animation: cross 0.8s 0.45s var(--settle) backwards;
+}
+@keyframes cross { from { background-size: 0 3px; } }
+
+.work-iris { position: absolute; right: 3%; top: -170px; width: clamp(130px, 14vw, 210px); pointer-events: none; }
+.slides { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.slides li { position: relative; overflow: hidden; border-radius: 18px; aspect-ratio: 4 / 5; container-type: inline-size; animation: deal 0.7s var(--settle) backwards; }
+.slides li:nth-child(1) { animation-delay: 0.9s; }
+.slides li:nth-child(2) { animation-delay: 1.02s; }
+.slides li:nth-child(3) { animation-delay: 1.14s; }
+.slides svg, .deed .slide svg, .board-art svg, .post svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.slides p {
+  position: relative; padding: 8cqi 8cqi 0; font-family: var(--face); font-size: calc(11.6cqi * var(--size)); line-height: 1.06; letter-spacing: -0.015em; text-wrap: pretty;
+}
+@keyframes deal { from { opacity: 0; transform: translateX(60px) rotate(3deg); } }
+.trades > .note { margin-top: 26px; opacity: 1; }
+
+@media (max-width: 1000px) {
+  .work { grid-template-columns: minmax(0, 1fr); }
+  .work-iris { top: auto; bottom: calc(100% - 96px); right: 14px; width: 90px; }
+  .site { padding-right: 150px; }
+  .slides {
+    display: flex; gap: 10px; margin: 0 calc(var(--wide) * -1); padding: 4px var(--wide); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--wide); scrollbar-width: none;
+  }
+  .slides::-webkit-scrollbar { display: none; }
+  .slides li { flex: 0 0 min(74vw, 330px); scroll-snap-align: start; }
+}

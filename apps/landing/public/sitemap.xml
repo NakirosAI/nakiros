@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://nakiros.com/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/cgu/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/cgu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/terms/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/en/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/cgu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/terms/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/cgv/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/cgv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/sales-terms/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/en/sales-terms/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/cgv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/sales-terms/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/mentions-legales/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/legal-notice/"/>
+  </url>
+  <url>
+    <loc>https://nakiros.com/en/legal-notice/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nakiros.com/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nakiros.com/en/legal-notice/"/>
+  </url>
+</urlset>

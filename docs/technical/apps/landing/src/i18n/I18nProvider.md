@@ -2,33 +2,57 @@
 
 **Path:** `apps/landing/src/i18n/I18nProvider.tsx`
 
-i18n primitives for the landing page. Defines the `Locale` and `Messages` types, the `I18nProvider` that detects/persists the active locale, and the `useI18n` hook every section uses to pull its copy. EN/FR JSON bundles live next to this file in `./locales/`.
+Locales, their addresses, the provider and the `useI18n` hook.
 
 ## Exports
 
 ### `Locale`
 
 ```ts
-export type Locale = 'en' | 'fr'
+export type Locale = 'fr' | 'en';
 ```
 
-Locales supported by the landing page.
+Locales the landing page is published in.
 
 ### `Messages`
 
 ```ts
-export type Messages = typeof en
+export type Messages = typeof fr;
 ```
 
-Shape of the translation bundle, inferred from the English JSON file so adding a new key triggers a type error in the French file until it is translated.
+Shape of a bundle. French is the authoring language; English must match it.
+
+### `PATHS`
+
+```ts
+export const PATHS: Record<Locale, string>
+```
+
+Public address of each locale. One static page is prerendered per entry.
+
+### `localeAt`
+
+```ts
+export const localeAt = (pathname: string): Locale => …
+```
+
+Locale served at a given pathname.
+
+### `messagesOf`
+
+```ts
+export const messagesOf = (locale: Locale): Messages => …
+```
+
+Bundle of a locale, for code running outside React (the prerendered head).
 
 ### `I18nProvider`
 
 ```ts
-export function I18nProvider(props: { children: ReactNode }): JSX.Element
+export function I18nProvider({ locale, children }: { locale: Locale; children: ReactNode })
 ```
 
-Root i18n provider. Detects the initial locale from `localStorage` (`nakiros-landing-locale`) with a fallback to `navigator.language` ("fr*" → fr, otherwise en). Persists the locale to `localStorage` and reflects it on `document.documentElement.lang` whenever it changes. Mounted in `main.tsx`.
+Root provider. The address decides the locale, so a page never flips language after load.
 
 ### `useI18n`
 
@@ -36,4 +60,4 @@ Root i18n provider. Detects the initial locale from `localStorage` (`nakiros-lan
 export function useI18n(): I18nContextValue
 ```
 
-Hook returning `{ locale, messages, setLocale, availableLocales }`. Throws if called outside an `I18nProvider`.
+Active locale and its messages. Throws outside an `I18nProvider`.

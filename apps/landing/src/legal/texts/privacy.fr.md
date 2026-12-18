@@ -1,0 +1,168 @@
+# Politique de confidentialité
+
+- Pas de publicité, pas de pistage, pas de revente de données.
+- Tes projets sont gardés dans l’Union européenne.
+- Quand Iris réfléchit avec ton Claude, ce qu’elle lit part de ton ordinateur vers Anthropic.
+- Tu peux tout effacer toi-même, dans Réglages › Compte.
+
+---
+
+## 1. Qui est responsable
+
+{{owner}}, {{address}}, décide de ce qui est fait de tes données. Pour toute question : {{email}}.
+
+Ce texte vaut pour nakiros.com, pour Iris sur iris.nakiros.com et pour son app Mac.
+
+## 2. Quand tu visites nakiros.com
+
+Ce site ne dépose aucun cookie et ne mesure pas ton passage. La phrase que tu essaies sur la page d’accueil reste dans ton navigateur : elle ne nous est pas envoyée.
+
+Notre hébergeur, Cloudflare, voit ton adresse IP, comme tout site doit la voir pour te répondre. Il s’en sert pour livrer la page et bloquer les attaques.
+
+## 3. Quand tu utilises Iris
+
+Voici ce que nous gardons, pourquoi, et combien de temps.
+
+### Ton compte
+
+Ton nom, ton adresse e-mail, ton mot de passe sous une forme illisible, la date de ton dernier passage et, si tu l’actives, de quoi vérifier ta double authentification. Si tu entres avec Google, Google nous donne ton nom, ton adresse e-mail et ta photo de profil.
+
+**Pourquoi :** t’ouvrir ton compte, ce qui fait partie de notre contrat.\
+**Combien de temps :** tant que ton compte existe.
+
+### Tes connexions
+
+Ton adresse IP et le type de ton navigateur, à chaque connexion.
+
+**Pourquoi :** repérer un accès anormal et limiter les essais de mot de passe. C’est notre intérêt légitime, et le tien.\
+**Combien de temps :** une connexion dure 30 jours au plus sans visite. Ses traces s’effacent au plus tard avec ton compte.
+
+### Tes projets
+
+Ton identité de marque, tes photos, tes contenus, ton planning, et ce qu’Iris a lu sur ton site quand tu le lui as demandé.
+
+**Pourquoi :** c’est le service que tu utilises, donc notre contrat.\
+**Combien de temps :** jusqu’à ce que tu les effaces. Un contenu mis à la corbeille disparaît au bout de 30 jours.
+
+### Tes échanges avec Iris
+
+Ce que tu lui demandes et ce qu’elle te répond. Les autres membres de ton projet ne les voient pas.
+
+**Pourquoi :** que tu retrouves la conversation, donc notre contrat.\
+**Combien de temps :** tant que le projet existe.
+
+### Ton équipe
+
+L’adresse e-mail des personnes que tu invites et leur rôle.
+
+**Pourquoi :** leur ouvrir ton projet, donc notre contrat.\
+**Combien de temps :** une invitation est valable 7 jours. La liste s’efface avec le projet.
+
+### Tes réseaux reliés
+
+Le nom de ton compte, la clé que le réseau nous donne, gardée chiffrée, et tes posts avec leurs chiffres.
+
+**Pourquoi :** t’aider à faire le point, quand tu l’as choisi.\
+**Combien de temps :** les posts et les chiffres, 30 jours au plus. La clé, jusqu’à ce que tu délies le compte.
+
+### Ton abonnement
+
+Ton offre, ses dates, tes recharges et ce que tu as utilisé. Stripe garde ton moyen de paiement et tes factures. Nous ne voyons jamais ton numéro de carte.
+
+**Pourquoi :** te fournir ce que tu as payé, et respecter la loi sur la comptabilité.\
+**Combien de temps :** tant que ton compte existe, et 10 ans pour les factures, comme la loi l’impose.
+
+### Ce qu’utilise l’IA
+
+Pour chaque demande à Iris : la date, le modèle utilisé et la quantité de texte traitée. Pas le contenu.
+
+**Pourquoi :** tenir ton compteur et surveiller nos coûts, donc notre intérêt légitime.\
+**Combien de temps :** tant que ton compte existe.
+
+### Quand tu nous écris
+
+Ton message et ton adresse.
+
+**Pourquoi :** te répondre, c’est notre intérêt légitime.\
+**Combien de temps :** trois ans au plus après notre dernier échange.
+
+## 4. Iris et Claude
+
+Iris réfléchit avec Claude, l’IA d’Anthropic. Pour l’instant, elle passe par **ton propre abonnement Claude**, dans l’app sur ton Mac.
+
+Quand tu lui demandes quelque chose, ce qu’elle doit lire pour répondre part de ton ordinateur vers Anthropic : ta question, des textes de ton projet, parfois des photos. Anthropic les traite selon le contrat et les réglages de ton compte Claude. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles. Regarde [sa politique de confidentialité](https://www.anthropic.com/legal/privacy).
+
+Nous gardons dans ton projet ce qu’Iris a répondu et changé. Nous n’avons pas accès à ton compte Claude.
+
+Nous n’entraînons aucune IA avec tes données.
+
+Quand Iris pourra travailler sans ton abonnement Claude, nous mettrons cette page à jour avant, pour te dire par où passent tes demandes.
+
+## 5. Avec qui nous partageons
+
+Nous ne vendons rien à personne. Nous passons par ces prestataires, et chacun ne reçoit que ce dont il a besoin :
+
+- **Cloudflare** héberge le service, sa base de données et tes fichiers.
+- **Stripe** s’occupe des paiements et des factures, si tu achètes.
+- **Google**, si tu choisis d’entrer avec ton compte Google.
+- **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte.
+
+De notre côté, l’outil de gestion montre l’état des comptes et des chiffres, jamais tes contenus. Nous ne regardons un projet que si tu nous le demandes, ou si la loi nous y oblige.
+
+Une autorité peut nous demander des données. Nous ne les donnons que si la loi l’impose.
+
+## 6. Où sont tes données
+
+La base de données et les fichiers d’Iris sont gardés dans l’Union européenne.
+
+Cloudflare, Stripe et Google sont des groupes américains. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne.
+
+## 7. Quand tu supprimes ton compte
+
+Tes projets, tes fichiers et ton profil sont effacés tout de suite. Les copies de secours de la base disparaissent d’elles-mêmes en 30 jours au plus.
+
+Il reste les factures, que la loi nous oblige à garder, et quelques lignes dans notre journal : un changement d’offre, une suspension, la suppression. Elles n’ont ni nom ni adresse.
+
+Les contenus que tu as faits dans le projet d’une autre personne restent à elle.
+
+## 8. Les cookies
+
+Iris dépose un cookie pour que tu restes connecté. Ton navigateur garde aussi quelques réglages d’affichage, comme la dernière page ouverte.
+
+Ils sont nécessaires pour que le service marche, donc nous n’avons pas à te demander ton accord. Il n’y a aucun cookie de publicité ni de mesure d’audience.
+
+## 9. La sécurité
+
+Les échanges avec nos sites sont chiffrés. Les mots de passe sont gardés sous une forme illisible, et les clés de tes réseaux sont chiffrées. Tu peux activer la double authentification.
+
+Si une fuite te met en danger, nous te prévenons et nous prévenons la CNIL, comme la loi le demande.
+
+## 10. Tes droits
+
+Tu peux nous demander de :
+
+- te donner une copie de tes données, ou te les remettre dans un format réutilisable ;
+- les corriger ;
+- les effacer ;
+- arrêter ou limiter un usage fondé sur notre intérêt légitime ;
+- respecter ce que tu veux pour elles après ta mort.
+
+Écris à {{email}}. Nous te répondons en un mois au plus. Nous pouvons te demander de prouver que le compte est bien à toi.
+
+Aucune décision importante sur toi n’est prise par une machine seule.
+
+Si notre réponse ne te convient pas, tu peux te plaindre à la CNIL : 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, ou sur [cnil.fr](https://www.cnil.fr/fr/plaintes).
+
+## 11. Si quelqu’un parle de toi dans Iris
+
+Une personne qui utilise Iris peut y avoir mis une photo ou une information sur toi. C’est elle qui en est responsable : adresse-toi d’abord à elle. Si tu ne sais pas qui c’est, écris-nous et nous lui passerons ta demande.
+
+## 12. Les mineurs
+
+Iris s’adresse aux personnes majeures. Si un mineur a créé un compte, écris-nous et nous l’effacerons.
+
+## 13. Si ce texte change
+
+La date en haut de la page dit quand il a changé. Pour un changement important, nous te prévenons dans Iris avant qu’il s’applique.
+
+Ce texte existe aussi en anglais. En cas de différence, la version française l’emporte.

@@ -1,0 +1,149 @@
+# Terms of use
+
+- Your account is free, and you can delete it whenever you like.
+- What you put into Iris, and what you make together, stays yours.
+- Iris is an AI and can be wrong. You check, you decide, and you are the one who publishes.
+- You don’t use it to mislead, to harm, or to break the law.
+
+---
+
+## 1. What this text covers
+
+These terms of use (the “Terms”) set the rules between you and Nakiros when you use the nakiros.com site, Iris at iris.nakiros.com, or the Iris app for Mac. Together, we call them “the service”.
+
+Iris is the first Nakiros assistant. Before another one opens, these Terms will be completed to cover it.
+
+Two other texts go with this one: the [terms of sale](/en/sales-terms/), for what you buy, and the [privacy policy](/en/privacy/), for your data.
+
+## 2. Who Nakiros is
+
+Nakiros is published by {{owner}}, trading as {{trade}}, French company number (SIREN) {{siren}}, {{address}}. In this text, “we” means this publisher.
+
+To reach us: {{email}} or {{phone}}.
+
+## 3. When these rules apply
+
+You accept these Terms when you create your account. If you don’t agree, don’t create one: you can read nakiros.com without it.
+
+Iris is for adults. If you use it for a company or an association, you confirm that you are allowed to commit it.
+
+## 4. Your account
+
+- You give a correct email address and keep it up to date.
+- Your password and backup codes are for you alone. Keep them somewhere safe, and turn on two-factor authentication if you can.
+- One account is for one person. To work with others, invite them to your project.
+- If you think someone got into your account, change your password and write to us quickly.
+
+## 5. What the service does
+
+Iris helps you prepare your communication: your identity, photos, posts, carousels, stories and schedule. What each plan includes is described in Iris, under Settings › Subscription (Réglages › Abonnement).
+
+- **In your browser**, you do everything yourself, without AI. The studio is in French.
+- **In the Mac app** (macOS 11.3 or later), Iris works with you. For now she uses your own Claude subscription, which you take out with Anthropic and pay to them, on their terms.
+
+A feature marked “soon” (« bientôt ») is not there yet. Don’t count on it when you commit.
+
+Iris publishes nothing for you. If automatic publishing arrives one day, it will always ask for your approval.
+
+## 6. Read what an AI writes
+
+Iris thinks with artificial intelligence. She can be wrong, invent a figure, misunderstand your trade, or write something close to an existing text.
+
+- Always check, above all prices, dates, names and promises.
+- Iris does not replace a lawyer, an accountant, a doctor or any other professional.
+- You are responsible for what you publish: advertising law, image rights and each network’s rules apply to you.
+- When a law or a network asks you to label content made with AI, that is up to you.
+
+## 7. Your content stays yours
+
+Your texts, photos, logo and everything else you add stay yours. We claim no rights over what Iris prepares with you. Just know that copyright law does not always protect content made by an AI.
+
+To run the service, you allow us to store your content, copy it, display it and change its format. This permission is for that only, and it ends when you delete the content.
+
+We don’t use your content to train an AI, or for our own advertising.
+
+For your part, you confirm that you have the right to use what you add: photos, music, fonts, texts, and the image of people who can be recognised. You only ask Iris to read sites and accounts that are yours, or that you have permission to use.
+
+## 8. What is not allowed
+
+You agree not to use the service to:
+
+- publish or prepare content that is illegal, hateful, violent, or that harasses someone;
+- mislead people: fake reviews, false identity, scams, promises you know to be untrue;
+- use someone’s work or image without their consent;
+- send bulk messages to people who did not ask for them;
+- get into someone else’s account, get around the service’s limits or security, or overload it;
+- resell access to the service, or copy it to build another one.
+
+## 9. The accounts you link
+
+You can link an Instagram, Facebook, TikTok, YouTube or LinkedIn account when Iris offers it. It is optional. Iris then reads your posts and their figures to help you take stock.
+
+These networks have their own rules, and you still have to follow them. We don’t decide what they accept, refuse or change. You can unlink an account at any time.
+
+## 10. Working with others
+
+You can invite people to your project. They see its content and can work on it, within the role you give them. What they do there stays in your project, even if they leave. What each person writes to Iris is shown only to them.
+
+The plan that counts is the one held by the project’s owner.
+
+## 11. Other people’s data
+
+Your content may be about other people: a customer in a photo, someone on your team, a testimonial. For that data, you are the controller under the European regulation (GDPR), and we are your processor. Here is what we commit to for as long as you have an account:
+
+- **Purpose.** We store, display and prepare this data only to run the service, and only on your instructions: what you do and ask for in Iris.
+- **Access.** The few people who may need to step in are bound to secrecy.
+- **Security.** We protect it as described in the [privacy policy](/en/privacy/).
+- **Our providers.** You accept those named in that policy. They have the same duties, and we answer for them. We announce any new provider in Iris at least 30 days ahead, so you can object or delete your account.
+- **Help.** We help you answer a person who uses their rights, and meet your own duties.
+- **If there is a leak.** We tell you without delay once we have found it.
+- **At the end.** We delete this data along with your account.
+- **Proof.** On request, we give you what you need to check that we respect all this, and we accept a reasonable audit.
+
+Don’t add sensitive data to Iris, such as someone’s health, religion or political opinions.
+
+## 12. Outages and changes
+
+We do our best to keep the service running, but cannot promise it will never stop. An update or an outage may interrupt it for a while.
+
+Iris evolves. We may add, change or remove a feature. If a change takes something important away from a plan you pay for, we tell you beforehand and you can leave, as explained in the [terms of sale](/en/sales-terms/).
+
+Keep a copy of what really matters to you: the studio lets you export your content.
+
+## 13. Leaving, or being stopped
+
+**You.** You can delete your account whenever you like, under Settings › Account (Réglages › Compte). Your projects and files are erased at once, for good. If other people work on your projects, remove them first.
+
+**Us.** We may suspend or close an account that seriously breaks these rules, or does so again after a warning. We tell you why, and you can reply. We only cut access without notice in an emergency: a danger, fraud, or a legal duty.
+
+**If the service ends.** We tell you at least 30 days ahead, so you can take your content with you.
+
+## 14. What is ours
+
+The Nakiros name, Iris and the other characters, the logos, drawings, texts and software belong to us or are entrusted to us. You may use Iris for yourself, your business and your clients. You may not reuse the characters, the brand or the code.
+
+## 15. Our responsibility
+
+We answer for the service working properly, as the law provides. We don’t answer for what you publish, a network’s decisions, the Claude subscription you took out with Anthropic, use that breaks these rules, or an event nobody could have prevented.
+
+**If you use Iris for your professional activity**, we are not liable for indirect damage, such as lost sales or customers. Our total liability does not exceed what you paid us in the twelve months before the problem.
+
+This limit does not apply to consumers, in cases of serious or deliberate fault, or where the law forbids it.
+
+## 16. Reporting content
+
+Does something hosted by Nakiros look illegal to you? Write to {{email}}, in French or English. Give the address of the content, the reason, your name and your email. We confirm that we got it, look into it, and tell you what we decided and how to contest it.
+
+This address is also our contact point for the authorities.
+
+## 17. If these rules change
+
+For an important change, we tell you in Iris at least 30 days ahead. If you don’t agree, you can delete your account before that date. You can ask us for earlier versions.
+
+## 18. If we disagree
+
+Write to us first: that is often the simplest way. If you are a consumer, you can then turn, free of charge, to the mediator named in the [terms of sale](/en/sales-terms/#13-complaints).
+
+These Terms follow French law. If you are a consumer living in another country, you keep the mandatory protections of that country. The competent court is the one the law designates.
+
+This is a translation. If it differs from the French version, the French version prevails.

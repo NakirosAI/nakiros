@@ -1,66 +1,34 @@
-import { NakirosLogo } from './NakirosLogo';
-import { useI18n } from '@/i18n/I18nProvider';
+import { PATHS, useI18n } from '@/i18n/I18nProvider';
+import { LEGAL_IDS, LEGAL_PATHS, type LegalId } from '@/legal/paths';
+import { IRIS, MAC_APP } from '@/lib/links';
+import { Logo } from './Logo';
 
-const GITHUB_URL = 'https://github.com/nakirosai/nakiros';
-
-export function Footer() {
-  const { messages } = useI18n();
-  const f = messages.footer;
-
+/**
+ * Where the name comes from, the few links worth keeping at hand, and the legal
+ * texts. `legal` is the one being read, when the page is one of them.
+ */
+export function Footer({ legal }: { legal?: LegalId }) {
+  const { locale, messages } = useI18n();
+  const t = messages.footer;
+  const other = locale === 'fr' ? 'en' : 'fr';
   return (
-    <footer
-      className="relative z-10 border-t py-10"
-      style={{ borderColor: 'var(--border-subtle)' }}
-    >
-      <div className="mx-auto flex max-w-[1180px] flex-wrap items-center justify-between gap-6 px-6 md:px-9">
-        <div className="flex items-center gap-2.5">
-          <NakirosLogo className="h-5 w-5" />
-          <span
-            className="lp-mono text-[14px] tracking-[0.4px]"
-            style={{ color: 'var(--fg)' }}
-          >
-            nakiros
-          </span>
-          <span
-            className="lp-mono ml-3 text-[12.5px]"
-            style={{ color: 'var(--fg-muted)' }}
-          >
-            {f.tagline}
-          </span>
-        </div>
-
-        <div
-          className="lp-mono flex items-center gap-4 text-[11.5px]"
-          style={{ color: 'var(--fg-faint)' }}
-        >
-          <a
-            href={GITHUB_URL}
-            target="_blank"
-            rel="noreferrer"
-            className="transition-colors hover:text-[color:var(--fg)]"
-            style={{ color: 'var(--fg-muted)' }}
-          >
-            GitHub
-          </a>
-          <span>·</span>
-          <span>MIT</span>
-          <span>·</span>
-          <span className="flex items-center gap-1.5">
-            <span
-              className="inline-block h-1.5 w-1.5 rounded-full"
-              style={{ background: 'var(--healthy)' }}
-            />
-            all systems local
-          </span>
-        </div>
-      </div>
-
-      <div
-        className="mx-auto mt-6 max-w-[1180px] px-6 md:px-9 lp-mono text-[11px]"
-        style={{ color: 'var(--fg-faint)' }}
-      >
-        {f.meta}
-      </div>
+    <footer className="footer">
+      <p className="brand">
+        <Logo />
+        Nakiros
+      </p>
+      <p className="origin">{messages.family.origin}</p>
+      <nav aria-label={t.line}>
+        <a href={IRIS}>{t.open}</a>
+        <a href={MAC_APP}>{t.app}</a>
+        <a href={legal ? LEGAL_PATHS[other][legal] : PATHS[other]} hrefLang={other} lang={other}>{messages.nav.other}</a>
+        <a href="#top">{t.top}</a>
+      </nav>
+      <nav className="legal-links" aria-label={messages.legal.label}>
+        {LEGAL_IDS.map((id) => (
+          <a key={id} href={LEGAL_PATHS[locale][id]} aria-current={id === legal ? 'page' : undefined}>{messages.legal.links[id]}</a>
+        ))}
+      </nav>
     </footer>
   );
 }

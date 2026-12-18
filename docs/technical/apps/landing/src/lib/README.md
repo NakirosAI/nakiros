@@ -2,9 +2,11 @@
 
 **Path:** `apps/landing/src/lib/`
 
-Shared helpers for the landing page: classname combinator and the npm version-fetch hook used by `InstallCommand`.
+Links, the example trades, the ready-made phrase reader, and one viewport hook.
 
 ## Files
 
-- [useNpmVersion.ts](./useNpmVersion.md) — React hook fetching the latest published version of an npm package with dist-tag fallback.
-- [utils.ts](./utils.md) — Misc helpers — currently the `cn` Tailwind classname combinator.
+- [hollow.ts](./hollow.md) — Finds ready-made phrases in a sentence, locally and without AI. Used by `PhraseTest`.
+- [links.ts](./links.md) — Addresses the page links to.
+- [trades.ts](./trades.md) — Example trades of the demo, with their pictures and colours.
+- [useInView.ts](./useInView.md) — True while at least `amount` of the element is on screen.

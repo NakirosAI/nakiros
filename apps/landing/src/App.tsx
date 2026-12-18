@@ -1,76 +1,48 @@
-import { Fragment } from 'react';
-import { Navbar } from './components/Navbar';
-import { Hero } from './components/Hero';
-import { Problem } from './components/Problem';
-import { Room } from './components/Room';
-import { Standard } from './components/Standard';
-import { Audit } from './components/Audit';
-import { Fix } from './components/Fix';
-import { Factory } from './components/Factory';
-import { Local } from './components/Local';
-import { Etymology } from './components/Etymology';
-import { Install } from './components/Install';
+import { useState } from 'react';
+import { End } from './components/End';
+import { Family } from './components/Family';
 import { Faq } from './components/Faq';
-import { FinalCta } from './components/FinalCta';
 import { Footer } from './components/Footer';
+import { Hero } from './components/Hero';
+import { Nav } from './components/Nav';
+import { PhraseTest } from './components/PhraseTest';
+import { Start } from './components/Start';
+import { Today } from './components/Today';
+import { Trades } from './components/Trades';
+import type { Trade } from './lib/trades';
+
+/** Scrolls to a section without adding a step to the browser history. */
+const goTo = (id: string) => document.getElementById(id)?.scrollIntoView();
 
 /**
- * Root component of the Nakiros marketing landing page — v2 redesign.
- *
- * Section sequence mirrors the "control room" narrative:
- *   Navbar → Hero → Problem → Room → Standard → Audit → Fix → Factory →
- *   Local → Install → Etymology → Faq → FinalCta → Footer
- *
- * Install (terminal demo) caps the product narrative; Etymology is a
- * storytelling pause before the FAQ closes objections; FinalCta is the
- * final conversion block.
+ * The Nakiros landing page, written as a conversation. Iris asks what the
+ * visitor does; the answer repaints the example below in that trade's colours.
  */
-const SECTIONS = [
-  Hero,
-  Problem,
-  Room,
-  Standard,
-  Audit,
-  Fix,
-  Factory,
-  Local,
-  Install,
-  Etymology,
-  Faq,
-];
-
-function Divider() {
-  return (
-    <hr
-      aria-hidden="true"
-      className="mx-auto max-w-[1180px] border-0 px-9"
-      style={{
-        height: 1,
-        background:
-          'linear-gradient(90deg, transparent 0%, var(--border-subtle) 12%, var(--border-subtle) 88%, transparent 100%)',
-      }}
-    />
-  );
-}
-
 export default function App() {
+  const [trade, setTrade] = useState<Trade>('pottery');
   return (
-    <div
-      className="relative min-h-screen"
-      style={{ background: 'var(--bg-canvas)', color: 'var(--fg)' }}
-    >
-      <div className="lp-grid-bg" aria-hidden="true" />
-      <Navbar />
-      <main>
-        {SECTIONS.map((Section, i) => (
-          <Fragment key={Section.name}>
-            <Section />
-            {i < SECTIONS.length - 1 && <Divider />}
-          </Fragment>
-        ))}
-        <FinalCta />
+    <>
+      <Nav />
+      <main id="main">
+        <Hero
+          onTrade={(id) => {
+            setTrade(id);
+            goTo('iris');
+          }}
+          onOther={() => {
+            goTo('test');
+            document.getElementById('sentence')?.focus({ preventScroll: true });
+          }}
+        />
+        <Trades trade={trade} onTrade={setTrade} />
+        <PhraseTest />
+        <Today />
+        <Family />
+        <Start />
+        <Faq />
+        <End />
       </main>
       <Footer />
-    </div>
+    </>
   );
 }

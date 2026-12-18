@@ -284,7 +284,7 @@
     "apps/landing/src/components/Today.tsx": "a42a9cf3266db617e782ac49b1261f816d1ec173826b3f28671fe585bec78631",
     "apps/landing/src/components/Trades.tsx": "32416a706e4bcb4e6fe2eb256545989e0a00377f4e3357da2d1053b8f8a55130",
     "apps/landing/src/components/Wake.tsx": "690705125b4f53bcd29c400ec0fc2401d7b0aff047b03e3a75ed422024d70ee7",
-    "apps/landing/src/entry-server.tsx": "8130d792eaa06c7401f7b927264fa3361d1ba7ac55536a55e316f4e6a0908b33",
+    "apps/landing/src/entry-server.tsx": "d6bcdd67cfb90918b72d3502188b18bb66a899261da1501dd7c2109ca74fa6d5",
     "apps/landing/src/lib/hollow.ts": "386904010248281d2eb9ac20a9f474a30cc5e4a8b49e94c7e9c599cc15c9ea3c",
     "apps/landing/src/lib/links.ts": "5df92c7063f0785d2f272e689752d2c1e4582b7cc75d3c62662d73f089c50980",
     "apps/landing/src/lib/trades.ts": "4125d8ffd57f361371cb335d3bc16f0ed00a7bd89abac303b875a9e3b6582e4e",
@@ -294,7 +294,7 @@
     "apps/landing/src/legal/publisher.ts": "fd21450a554b2d896e128c0c8a8aa3737d77024ac2e12cff0ad2fcf855a5aec4",
     "apps/landing/src/legal/text.ts": "6fd216bd7dae7846d8c6f1c216dacc02352b4e2ceed0cf9653d664058f98e3ba"
   },
-  "updated_at": "2026-12-18T00:28:26.311Z",
+  "updated_at": "2026-12-18T00:40:39.144Z",
   "apps/nakiros/src/services/runner-core/cluster-tokens.ts": "4ab5a37506e3daa5e72b2c258de09fd2b0f1e1eb698f6a188721489f5b999846",
   "apps/nakiros/src/services/conversation-analyzer.ts": "e2b63966c77f98fefee47cc13876c971509fa227d04f80492dc1122a0702c8c0",
   "apps/nakiros/src/services/runner-core/index.ts": "0268ba33f3ff8d2a2f6045c8c8e1650a421696917dffbacce6cae23da9e78a6b",

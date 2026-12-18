@@ -65,6 +65,13 @@ The name of your account, the key the network gives us, kept encrypted, and your
 **Why:** to help you take stock, when you chose it.\
 **How long:** posts and figures, 30 days at most. The key, until you unlink the account.
 
+### What you publish
+
+When you publish from Iris to a linked network: the content and its text, the settings you chose (who can see it, what others can do with it, whether it is commercial content), the planned date, then the tracking the network sends back (its ID, its status, its address once published). Just before, Iris asks the network what she needs to show you the right account and the right choices: your name, your profile picture, the settings you can pick. She does not keep that information.
+
+**Why:** to publish what you approved, where you asked, and tell you where it stands, so our contract.\
+**How long:** the content, as long as you keep it in your project. The tracking of the post goes with it.
+
 ### Your subscription
 
 Your plan, its dates, your top-ups and what you have used. Stripe keeps your means of payment and your invoices. We never see your card number.
@@ -105,7 +112,7 @@ We sell nothing to anyone. We rely on these providers, and each one gets only wh
 - **Cloudflare** hosts the service, its database and your files.
 - **Stripe** handles payments and invoices, if you buy something.
 - **Google**, if you choose to sign in with your Google account.
-- **Meta, TikTok, YouTube or LinkedIn**, if you link an account.
+- **Meta, TikTok, YouTube or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose.
 
 On our side, the management tool shows the state of accounts and figures, never your content. We only look at a project if you ask us to, or if the law requires it.
 
@@ -116,6 +123,8 @@ An authority may ask us for data. We only give it if the law requires it.
 Iris’s database and files are kept in the European Union.
 
 Cloudflare, Stripe and Google are American groups, so some data may be processed outside the Union. These transfers are covered by the data protection agreement between the European Union and the United States, or by the European Commission’s standard clauses.
+
+What you send to a linked network is processed under that network’s own privacy policy, sometimes outside the Union.
 
 ## 7. When you delete your account
 

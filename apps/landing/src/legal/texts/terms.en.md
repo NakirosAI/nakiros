@@ -2,7 +2,7 @@
 
 - Your account is free, and you can delete it whenever you like.
 - What you put into Iris, and what you make together, stays yours.
-- Iris is an AI and can be wrong. You check, you decide, and you are the one who publishes.
+- Iris is an AI and can be wrong. You check, you decide, and nothing is published without your approval.
 - You don’t use it to mislead, to harm, or to break the law.
 
 ---
@@ -43,7 +43,16 @@ Iris helps you prepare your communication: your identity, photos, posts, carouse
 
 A feature marked “soon” (« bientôt ») is not there yet. Don’t count on it when you commit.
 
-Iris publishes nothing for you. If automatic publishing arrives one day, it will always ask for your approval.
+**Publishing to your networks.** When Iris offers it for a network, starting with TikTok, she can publish for you on the account you linked. Nothing goes out without you:
+
+- you see a preview of the content and the account it will go to;
+- you choose who can see it and what others can do with it, such as comment; nothing is chosen in advance;
+- you say whether it promotes your own brand or someone else’s;
+- then you confirm. Nothing is sent to the network before that.
+
+You can also pick a date: the content then goes out at that time, with the settings you approved. Until then, you can change or cancel it. Once published, it may take a few minutes to appear, and Iris tells you where it stands. To take it down afterwards, you do it on the network.
+
+On a network where Iris doesn’t offer this, you do the publishing.
 
 ## 6. Read what an AI writes
 
@@ -51,14 +60,14 @@ Iris thinks with artificial intelligence. She can be wrong, invent a figure, mis
 
 - Always check, above all prices, dates, names and promises.
 - Iris does not replace a lawyer, an accountant, a doctor or any other professional.
-- You are responsible for what you publish: advertising law, image rights and each network’s rules apply to you.
-- When a law or a network asks you to label content made with AI, that is up to you.
+- You are responsible for what you publish, including what Iris publishes for you after your approval: advertising law, image rights and each network’s rules apply to you.
+- When a law or a network asks you to label content made with AI, or content that promotes a brand, that is up to you.
 
 ## 7. Your content stays yours
 
 Your texts, photos, logo and everything else you add stay yours. We claim no rights over what Iris prepares with you. Just know that copyright law does not always protect content made by an AI.
 
-To run the service, you allow us to store your content, copy it, display it and change its format. This permission is for that only, and it ends when you delete the content.
+To run the service, you allow us to store your content, copy it, display it, change its format and, when you ask, send it to the network where you want to publish it. This permission is for that only, and it ends when you delete the content.
 
 We don’t use your content to train an AI, or for our own advertising.
 
@@ -77,9 +86,11 @@ You agree not to use the service to:
 
 ## 9. The accounts you link
 
-You can link an Instagram, Facebook, TikTok, YouTube or LinkedIn account when Iris offers it. It is optional. Iris then reads your posts and their figures to help you take stock.
+You can link an Instagram, Facebook, TikTok, YouTube or LinkedIn account when Iris offers it. It is optional. Iris then reads your posts and their figures to help you take stock and, on a network where she offers it, publishes what you approved (see section 5).
 
-These networks have their own rules, and you still have to follow them. We don’t decide what they accept, refuse or change. You can unlink an account at any time.
+These networks have their own rules, and you still have to follow them. We don’t decide what they accept, refuse or change: a network may limit how many posts you make a day, refuse content or take it down. When you publish to TikTok, you also agree to its [Music Usage Confirmation](https://www.tiktok.com/legal/page/global/music-usage-confirmation/en) and, for branded content, its [Branded Content Policy](https://www.tiktok.com/legal/page/global/bc-policy/en).
+
+You can unlink an account at any time. Iris then publishes nothing more on it, not even what was scheduled. What is already published stays on the network until you delete it there.
 
 ## 10. Working with others
 

@@ -65,6 +65,13 @@ Le nom de ton compte, la clé que le réseau nous donne, gardée chiffrée, et t
 **Pourquoi :** t’aider à faire le point, quand tu l’as choisi.\
 **Combien de temps :** les posts et les chiffres, 30 jours au plus. La clé, jusqu’à ce que tu délies le compte.
 
+### Ce que tu publies
+
+Quand tu publies depuis Iris sur un réseau relié : le contenu et son texte, les réglages que tu as choisis (qui peut le voir, ce que les autres peuvent faire, la mention d’un contenu commercial), la date prévue, puis le suivi que le réseau nous renvoie (son identifiant, son état, son adresse une fois publié). Juste avant, Iris demande au réseau de quoi te montrer le bon compte et les bons choix : ton nom, ta photo de profil, les réglages que tu peux choisir. Elle ne garde pas ces informations-là.
+
+**Pourquoi :** publier ce que tu as validé, là où tu l’as demandé, et te dire où il en est, donc notre contrat.\
+**Combien de temps :** le contenu, tant que tu le gardes dans ton projet. Le suivi de la publication part avec lui.
+
 ### Ton abonnement
 
 Ton offre, ses dates, tes recharges et ce que tu as utilisé. Stripe garde ton moyen de paiement et tes factures. Nous ne voyons jamais ton numéro de carte.
@@ -105,7 +112,7 @@ Nous ne vendons rien à personne. Nous passons par ces prestataires, et chacun n
 - **Cloudflare** héberge le service, sa base de données et tes fichiers.
 - **Stripe** s’occupe des paiements et des factures, si tu achètes.
 - **Google**, si tu choisis d’entrer avec ton compte Google.
-- **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte.
+- **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis.
 
 De notre côté, l’outil de gestion montre l’état des comptes et des chiffres, jamais tes contenus. Nous ne regardons un projet que si tu nous le demandes, ou si la loi nous y oblige.
 
@@ -116,6 +123,8 @@ Une autorité peut nous demander des données. Nous ne les donnons que si la loi
 La base de données et les fichiers d’Iris sont gardés dans l’Union européenne.
 
 Cloudflare, Stripe et Google sont des groupes américains. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne.
+
+Ce que tu envoies à un réseau relié, il le traite selon sa propre politique de confidentialité, parfois hors de l’Union.
 
 ## 7. Quand tu supprimes ton compte
 

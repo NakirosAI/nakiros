@@ -21,7 +21,7 @@ export const PUBLISHER = {
 export type Fact = keyof typeof PUBLISHER;
 
 /** Day the legal texts last changed. Set by hand, with the texts. */
-export const UPDATED = '2026-12-18';
+export const UPDATED = '2026-12-19';
 
 /** The facts still missing. The texts must not go live while there is one. */
 export const blanks = (): Fact[] => (Object.keys(PUBLISHER) as Fact[]).filter((k) => PUBLISHER[k] === null);

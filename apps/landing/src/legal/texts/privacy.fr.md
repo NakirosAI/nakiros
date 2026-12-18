@@ -15,9 +15,9 @@ Ce texte vaut pour nakiros.com, pour Iris sur iris.nakiros.com et pour son app M
 
 ## 2. Quand tu visites nakiros.com
 
-Ce site ne dépose aucun cookie et ne mesure pas ton passage. La phrase que tu essaies sur la page d’accueil reste dans ton navigateur : elle ne nous est pas envoyée.
+Ce site ne mesure pas ton passage. La phrase que tu essaies sur la page d’accueil reste dans ton navigateur : elle ne nous est pas envoyée.
 
-Notre hébergeur, Cloudflare, voit ton adresse IP, comme tout site doit la voir pour te répondre. Il s’en sert pour livrer la page et bloquer les attaques.
+Notre hébergeur, Cloudflare, voit ton adresse IP, comme tout site doit la voir pour te répondre. Il s’en sert pour livrer la page et bloquer les attaques. Pour reconnaître les robots, il fait un petit test dans ton navigateur et en garde le résultat dans un cookie de sécurité (voir l’[article 8](#8-les-cookies)).
 
 ## 3. Quand tu utilises Iris
 
@@ -129,7 +129,9 @@ Les contenus que tu as faits dans le projet d’une autre personne restent à el
 
 Iris dépose un cookie pour que tu restes connecté. Ton navigateur garde aussi quelques réglages d’affichage, comme la dernière page ouverte.
 
-Ils sont nécessaires pour que le service marche, donc nous n’avons pas à te demander ton accord. Il n’y a aucun cookie de publicité ni de mesure d’audience.
+Sur nakiros.com et sur Iris, notre hébergeur Cloudflare dépose aussi un cookie de sécurité, **cf_clearance**. Il garde pendant un an le résultat du test qui vérifie que tu n’es pas un robot.
+
+Ces cookies sont nécessaires pour que le service marche et reste sûr, donc nous n’avons pas à te demander ton accord. Il n’y a aucun cookie de publicité ni de mesure d’audience.
 
 ## 9. La sécurité
 

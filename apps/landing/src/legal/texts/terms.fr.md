@@ -2,7 +2,7 @@
 
 - Ton compte est gratuit, et tu le supprimes quand tu veux.
 - Ce que tu mets dans Iris, et ce que vous faites ensemble, reste à toi.
-- Iris est une IA : elle peut se tromper. Tu relis, tu décides, et c’est toi qui publies.
+- Iris est une IA : elle peut se tromper. Tu relis, tu décides, et rien n’est publié sans ton accord.
 - Tu ne t’en sers pas pour tromper, nuire ou enfreindre la loi.
 
 ---
@@ -43,7 +43,16 @@ Iris t’aide à préparer ta communication : ton identité, tes photos, tes po
 
 Une fonction marquée « bientôt » n’est pas encore là. Ne t’engage pas en comptant dessus.
 
-Iris ne publie rien à ta place. Si la publication automatique arrive un jour, elle demandera toujours ton accord.
+**Publier sur tes réseaux.** Quand Iris le propose pour un réseau, à commencer par TikTok, elle peut publier pour toi sur le compte que tu as relié. Rien ne part sans toi :
+
+- tu vois l’aperçu du contenu et le compte sur lequel il va partir ;
+- tu choisis qui pourra le voir et ce que les autres pourront faire, comme commenter ; rien n’est choisi d’avance ;
+- tu indiques s’il fait la promotion de ta marque ou de celle d’un autre ;
+- puis tu confirmes. Rien n’est envoyé au réseau avant.
+
+Tu peux aussi choisir une date : le contenu part alors à l’heure prévue, avec les réglages que tu as validés. Jusque-là, tu peux le changer ou l’annuler. Une fois publié, il peut mettre quelques minutes à apparaître, et Iris te dit où il en est. Pour le retirer ensuite, tu passes par le réseau.
+
+Sur un réseau où Iris ne le propose pas, c’est toi qui publies.
 
 ## 6. Ce qu’écrit une IA se relit
 
@@ -51,14 +60,14 @@ Iris réfléchit avec une intelligence artificielle. Elle peut se tromper, inven
 
 - Relis toujours, surtout les prix, les dates, les noms et les promesses.
 - Iris ne remplace pas un avocat, un comptable, un médecin ou un autre professionnel.
-- Tu es responsable de ce que tu publies : le droit de la publicité, le droit à l’image et les règles de chaque réseau s’appliquent à toi.
-- Quand une loi ou un réseau demande de signaler un contenu fait avec une IA, c’est à toi de le faire.
+- Tu es responsable de ce que tu publies, y compris ce qu’Iris publie pour toi après ton accord : le droit de la publicité, le droit à l’image et les règles de chaque réseau s’appliquent à toi.
+- Quand une loi ou un réseau demande de signaler un contenu fait avec une IA, ou un contenu qui fait la promotion d’une marque, c’est à toi de le faire.
 
 ## 7. Tes contenus restent à toi
 
 Tes textes, tes photos, ton logo et tout ce que tu ajoutes restent à toi. Nous ne revendiquons aucun droit sur ce qu’Iris prépare avec toi. Sache seulement que la loi ne protège pas toujours par le droit d’auteur un contenu fait par une IA.
 
-Pour faire marcher le service, tu nous autorises à enregistrer tes contenus, à les copier, à les afficher et à changer leur format. Cette autorisation ne sert qu’à cela, et elle s’arrête quand tu les effaces.
+Pour faire marcher le service, tu nous autorises à enregistrer tes contenus, à les copier, à les afficher, à changer leur format et, quand tu le demandes, à les envoyer au réseau où tu veux les publier. Cette autorisation ne sert qu’à cela, et elle s’arrête quand tu les effaces.
 
 Nous ne nous servons pas de tes contenus pour entraîner une IA, ni pour notre publicité.
 
@@ -77,9 +86,11 @@ Tu t’engages à ne pas utiliser le service pour :
 
 ## 9. Les comptes que tu relies
 
-Tu peux relier un compte Instagram, Facebook, TikTok, YouTube ou LinkedIn quand Iris le propose. C’est facultatif. Iris lit alors tes posts et leurs chiffres pour t’aider à faire le point.
+Tu peux relier un compte Instagram, Facebook, TikTok, YouTube ou LinkedIn quand Iris le propose. C’est facultatif. Iris lit alors tes posts et leurs chiffres pour t’aider à faire le point et, sur un réseau où elle le propose, publie ce que tu as validé (voir l’article 5).
 
-Ces réseaux ont leurs propres règles, et tu restes tenu de les suivre. Nous ne décidons pas de ce qu’ils acceptent, refusent ou changent. Tu peux délier un compte à tout moment.
+Ces réseaux ont leurs propres règles, et tu restes tenu de les suivre. Nous ne décidons pas de ce qu’ils acceptent, refusent ou changent : un réseau peut limiter le nombre de publications par jour, refuser un contenu ou le retirer. Quand tu publies sur TikTok, tu acceptes aussi sa [confirmation d’utilisation de la musique](https://www.tiktok.com/legal/page/global/music-usage-confirmation/fr) et, pour un contenu de marque, sa [politique sur le contenu de marque](https://www.tiktok.com/legal/page/global/bc-policy/fr).
+
+Tu peux délier un compte à tout moment. Iris n’y publie alors plus rien, même ce qui était programmé. Ce qui est déjà publié reste sur le réseau tant que tu ne l’y effaces pas.
 
 ## 10. Travailler à plusieurs
 

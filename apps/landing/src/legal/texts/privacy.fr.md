@@ -2,7 +2,7 @@
 
 - Pas de publicité, pas de pistage, pas de revente de données.
 - Tes projets sont gardés dans l’Union européenne.
-- Quand Iris réfléchit avec ton Claude, ce qu’elle lit part de ton ordinateur vers Anthropic.
+- Quand Iris réfléchit, ce qu’elle doit lire part chez Anthropic, qui fait Claude : depuis ton ordinateur avec ton propre Claude, ou depuis notre service avec le nôtre.
 - Tu peux tout effacer toi-même, dans Réglages › Compte.
 
 ---
@@ -81,10 +81,19 @@ Ton offre, ses dates, tes recharges et ce que tu as utilisé. Stripe garde ton m
 
 ### Ce qu’utilise l’IA
 
-Pour chaque demande à Iris : la date, le modèle utilisé et la quantité de texte traitée. Pas le contenu.
+Pour chaque demande à Iris : la date, le modèle utilisé, la quantité de texte traitée et, sur notre Claude, ce qu’elle a coûté. Pas le contenu.
 
-**Pourquoi :** tenir ton compteur et surveiller nos coûts, donc notre intérêt légitime.\
-**Combien de temps :** tant que ton compte existe.
+Quand Iris travaille sur notre Claude, la demande que notre service prépare pour elle (ta question et ce qu’elle doit lire de ton projet) est gardée le temps qu’elle écrive, puis effacée au bout de 24 heures au plus.
+
+**Pourquoi :** tenir ton compteur, faire respecter le budget de ton offre et surveiller nos coûts, donc notre contrat et notre intérêt légitime.\
+**Combien de temps :** les chiffres, tant que ton compte existe. Les demandes, 24 heures au plus.
+
+### Tes accords
+
+Les cases que tu coches : celle des conditions d’utilisation quand tu crées ton compte, celle des conditions de vente quand tu paies et, si tu le choisis, celle qui fait commencer ton abonnement tout de suite. Nous gardons le texte de la case, la version des conditions, la date et la commande concernée. Nous t’envoyons aussi par e-mail la confirmation de chaque commande.
+
+**Pourquoi :** prouver ton accord et te confirmer ta commande, comme la loi nous le demande, et pouvoir le prouver encore en cas de litige. C’est notre obligation légale et notre intérêt légitime.\
+**Combien de temps :** tant que ton compte existe, puis cinq ans après sa suppression, avec ton adresse e-mail : le temps pendant lequel un litige peut encore naître. Ensuite, elles sont effacées.
 
 ### Quand tu nous écris
 
@@ -95,21 +104,22 @@ Ton message et ton adresse.
 
 ## 4. Iris et Claude
 
-Iris réfléchit avec Claude, l’IA d’Anthropic. Pour l’instant, elle passe par **ton propre abonnement Claude**, dans l’app sur ton Mac.
+Iris réfléchit avec Claude, l’IA d’Anthropic. Elle le fait seulement quand tu le lui demandes, de l’une de ces deux façons.
 
-Quand tu lui demandes quelque chose, ce qu’elle doit lire pour répondre part de ton ordinateur vers Anthropic : ta question, des textes de ton projet, parfois des photos. Anthropic les traite selon le contrat et les réglages de ton compte Claude. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles. Regarde [sa politique de confidentialité](https://www.anthropic.com/legal/privacy).
+**Avec ton propre abonnement Claude**, dans l’app sur ton Mac. Ce qu’elle doit lire pour répondre part de ton ordinateur vers Anthropic : ta question, des textes de ton projet, parfois des photos. Anthropic les traite selon le contrat et les réglages de ton compte Claude. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles. Nous n’avons pas accès à ton compte Claude.
 
-Nous gardons dans ton projet ce qu’Iris a répondu et changé. Nous n’avons pas accès à ton compte Claude.
+**Avec notre Claude**, compris dans les offres payantes. Ce qu’Iris doit lire part alors de notre service vers Anthropic, en passant par la passerelle IA de Cloudflare : ta question, des textes de ton projet, parfois des photos. Anthropic et Cloudflare sont nos sous-traitants : ils traitent ces données pour nous, seulement pour te répondre, et pas pour entraîner leurs modèles. De chaque demande, nous demandons à Cloudflare de ne garder que la date, le modèle et ce qu’elle a coûté, sans son contenu, avec le numéro de ton compte, sans nom ni adresse, pour qu’aucun compte ne dépasse son budget.
+
+Dans les deux cas, regarde aussi [la politique de confidentialité d’Anthropic](https://www.anthropic.com/legal/privacy). Nous gardons dans ton projet ce qu’Iris a répondu et changé.
 
 Nous n’entraînons aucune IA avec tes données.
-
-Quand Iris pourra travailler sans ton abonnement Claude, nous mettrons cette page à jour avant, pour te dire par où passent tes demandes.
 
 ## 5. Avec qui nous partageons
 
 Nous ne vendons rien à personne. Nous passons par ces prestataires, et chacun ne reçoit que ce dont il a besoin :
 
-- **Cloudflare** héberge le service, sa base de données et tes fichiers.
+- **Cloudflare** héberge le service, sa base de données et tes fichiers, envoie nos e-mails, et fait passer à Anthropic les demandes d’Iris sur notre Claude.
+- **Anthropic**, quand Iris travaille sur notre Claude : il reçoit ce qu’elle doit lire pour répondre (voir l’article 4).
 - **Stripe** s’occupe des paiements et des factures, si tu achètes.
 - **Google**, si tu choisis d’entrer avec ton compte Google.
 - **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis.
@@ -122,7 +132,7 @@ Une autorité peut nous demander des données. Nous ne les donnons que si la loi
 
 La base de données et les fichiers d’Iris sont gardés dans l’Union européenne.
 
-Cloudflare, Stripe et Google sont des groupes américains. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne.
+Cloudflare, Stripe, Google et Anthropic sont des groupes américains. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne.
 
 Ce que tu envoies à un réseau relié, il le traite selon sa propre politique de confidentialité, parfois hors de l’Union.
 
@@ -130,7 +140,7 @@ Ce que tu envoies à un réseau relié, il le traite selon sa propre politique d
 
 Tes projets, tes fichiers et ton profil sont effacés tout de suite. Les copies de secours de la base disparaissent d’elles-mêmes en 30 jours au plus.
 
-Il reste les factures, que la loi nous oblige à garder, et quelques lignes dans notre journal : un changement d’offre, une suspension, la suppression. Elles n’ont ni nom ni adresse.
+Il reste les factures, que la loi nous oblige à garder, et quelques lignes dans notre journal : un changement d’offre, une suspension, la suppression. Elles n’ont ni nom ni adresse. Restent aussi, pendant cinq ans, les cases que tu as cochées, avec ton adresse e-mail (voir « Tes accords »).
 
 Les contenus que tu as faits dans le projet d’une autre personne restent à elle.
 

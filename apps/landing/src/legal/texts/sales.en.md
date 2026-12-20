@@ -9,7 +9,7 @@
 
 ## 1. What this text covers
 
-These terms of sale apply when you buy a subscription or a top-up for Iris. You accept them before paying. The version that counts is the one online on the day you order.
+These terms of sale apply when you buy a subscription or a top-up for Iris. You accept them before paying, by ticking the box for it. We keep the date and the version you accepted. The version that counts is the one online on the day you order.
 
 They complete the [terms of use](/en/terms/).
 
@@ -34,19 +34,22 @@ These are the prices, all taxes included, on the date of this text.
 - **Pro, €39 per month or €390 per year.** Three projects. Everything in Essentiel, plus 8 videos per month.
 - **Top-up of 10 pieces of content, €10**, or **of 30, €25**. It adds to a paid plan.
 
+**Iris on our Claude.** The paid plans include Iris on the Claude we pay for, within a budget each month. Iris shows you what is left of it under Settings › Iris (Réglages › Iris). A top-up adds to it, in the month you buy it. During the 14-day withdrawal period this budget is smaller, unless you asked for your subscription to start right away (section 10).
+
 The details of each plan are in Iris, under Settings › Subscription (Réglages › Abonnement). The price and contents shown when you order are the ones that count.
 
 A feature marked “soon” (« bientôt ») is not part of what you buy today.
 
-These prices do not include your Internet access, your equipment, or the Claude subscription you may have taken out with Anthropic to use Iris in the Mac app.
+These prices do not include your Internet access, your equipment, or the Claude subscription you may have taken out with Anthropic to use Iris with your own Claude, in the Mac app.
 
 ## 4. Ordering
 
 1. You choose your plan or top-up under Settings › Subscription.
-2. The payment page shows what you are taking, the price and the duration. You can still correct it or go back.
-3. You pay. The sale is made once the payment is confirmed, and your plan opens right away.
+2. You tick the box for these terms. For a subscription, you can also tick the one that starts it right away, before the 14-day withdrawal period ends (section 10). That one is optional.
+3. The payment page shows what you are taking, the price and the duration. You can still correct it or go back.
+4. You pay. The sale is made once the payment is confirmed, and your plan opens right away.
 
-We send you a confirmation by email. Your invoices stay in Iris, in the same place.
+We send you a confirmation by email: what you took, the price, the dates, the version of these terms, whether you asked to start right away, and how to withdraw. Your invoices stay in Iris, in the same place.
 
 ## 5. Paying
 
@@ -102,7 +105,18 @@ We confirm in writing that we received it, with the date and time.
 
 **Your refund.** We refund you within 14 days of receiving your decision, by the same means of payment, at no cost to you.
 
-**If you have already started.** We refund everything, even if you have already used your plan or your top-up.
+**If you did not ask to start right away.** We refund everything, even if you have already used your plan or your top-up. That is why, during these 14 days, Iris on our Claude has a reduced trial budget: one dollar of Claude per order.
+
+**If you asked for your subscription to start right away**, by ticking the box before paying, you can still withdraw within 14 days. You then pay for the part of the service already provided up to your withdrawal, and we refund the rest. That part is the sum of:
+
+- 70% of the price paid, for the days started since your order, out of all the days of the paid period. A new day starts every 24 hours, at the time of your order;
+- 30% of the price of one month (a twelfth of the price if you pay yearly), for the share of Iris’s monthly budget you used, rounded up to the next percent.
+
+**An example.** You take Essentiel monthly, €19, on 1 March at 10:00, and withdraw on 3 March at 15:00. You started 3 days out of 31: 70% × €19 × 3/31 = €1.29. You used 10% of Iris’s budget for the month: 30% × €19 × 10% = €0.57. You pay €1.86, and we refund €17.14.
+
+Our acknowledgement of your withdrawal gives you this calculation for your order.
+
+**A top-up** is always refunded in full, even if you used it: that is why, during its 14 days, it adds only one dollar of Claude to Iris’s budget.
 
 ## 11. The legal guarantee of conformity
 

@@ -3,6 +3,7 @@
 - Le prix que tu vois est le prix que tu paies, sans engagement.
 - Ton abonnement se renouvelle tout seul, et tu l’arrêtes quand tu veux. Tu gardes ton offre jusqu’à la fin de la période payée.
 - Si tu es un consommateur, tu as 14 jours pour changer d’avis.
+- Les offres payantes comprennent Iris, dans une limite d’utilisation par mois en proportion de ce que tu paies.
 - Une recharge reste valable 12 mois.
 
 ---
@@ -30,11 +31,13 @@ Certaines règles ne valent que pour un **consommateur** : une personne qui ach
 Voici les prix, toutes taxes comprises, à la date de ce texte.
 
 - **Gratuit, 0 €.** Un projet, 50 photos, 10 publications programmées par mois. Tu fais tes posts toi-même, sans IA.
-- **Essentiel, 19 € par mois ou 190 € par an.** Un projet. Chaque mois avec Iris : 10 carrousels ou stories, 10 posts texte, un audit complet et une mise à jour de ta stratégie.
-- **Pro, 39 € par mois ou 390 € par an.** Trois projets. Tout l’Essentiel, et 8 vidéos par mois.
-- **Recharge de 10 contenus, 10 €**, ou **de 30 contenus, 25 €**. Elle complète une offre payante.
+- **Essentiel, 19 € par mois ou 190 € par an.** Trois projets. Iris sur notre Claude, dans la limite d’utilisation du mois.
+- **Pro, 39 € par mois ou 390 € par an.** Six projets. Tout l’Essentiel, les vidéos, et environ deux fois plus d’utilisation d’Iris.
+- **Recharge, 10 € ou 25 €.** Elle ajoute de l’utilisation d’Iris à une offre payante (article 9).
 
-**Iris sur notre Claude.** Les offres payantes comprennent Iris sur le Claude que nous payons, dans la limite d’un budget chaque mois. Iris te montre ce qu’il en reste dans Réglages › Iris. Une recharge l’agrandit, le mois où tu l’achètes. Pendant les 14 jours de rétractation, ce budget est réduit, sauf si tu as demandé que ton abonnement commence tout de suite (article 10).
+**Les réseaux.** Toutes les offres, Gratuit compris, ont les mêmes réseaux : tous ceux qu’Iris relie, listés dans Réglages › Abonnement.
+
+**Iris sur notre Claude.** Les offres payantes comprennent Iris sur le Claude que nous payons, dans une limite d’utilisation chaque mois. Cette limite est en proportion de ce que tu paies : le Pro en a environ deux fois plus que l’Essentiel. Nous ne promettons pas un nombre de posts ou de vidéos : ce qu’Iris fait dans cette limite dépend de ce que tu lui demandes. Une vidéo ou beaucoup de retours en utilisent plus qu’un post texte. Iris te montre dans Réglages › Iris la part utilisée, en pourcentage, et la date où la limite repart. Pendant les 14 jours de rétractation, elle a un budget d’essai réduit, sauf si tu as demandé que ton abonnement commence tout de suite (article 10).
 
 Le détail de chaque offre est dans Iris, page Réglages › Abonnement. Le prix et le contenu montrés au moment où tu commandes sont ceux qui comptent.
 
@@ -67,7 +70,7 @@ Ton abonnement repart tout seul pour un mois ou pour un an, selon ce que tu as c
 
 ## 7. Changer d’offre
 
-- **Pour une offre plus grande**, le changement est immédiat. Tu ne paies que la différence, pour les jours qui restent.
+- **Pour une offre plus grande**, le changement est immédiat. Tu ne paies que la différence, pour les jours qui restent. La limite d’utilisation d’Iris grandit aussitôt, pour les jours qui restent elle aussi.
 - **Pour une offre plus petite, ou pour passer de l’année au mois**, le changement se fait à la fin de la période déjà payée.
 
 Si tu dépasses les limites de ta nouvelle offre, rien n’est effacé. Tu ne peux simplement plus rien ajouter tant que tu es au-dessus.
@@ -82,13 +85,15 @@ La période entamée n’est pas remboursée, sauf quand la loi ou ces CGV le pr
 
 **Attention :** supprimer ton compte arrête l’abonnement tout de suite. Si tu veux profiter de la période payée, attends sa fin.
 
-## 9. Contenus du mois et recharges
+## 9. L’utilisation d’Iris et les recharges
 
-- Le compteur repart à chaque mois d’abonnement, même si tu paies à l’année.
-- Ce que tu n’utilises pas passe au mois suivant, pendant un mois.
-- Une recharge sert aux carrousels, aux stories et aux posts texte, une fois les contenus du mois utilisés.
+- La limite d’utilisation repart à chaque mois d’abonnement, le jour du paiement, même si tu paies à l’année.
+- Ce que tu n’utilises pas dans le mois ne passe pas au mois suivant.
+- Quand la limite du mois est atteinte, Iris sur notre Claude s’arrête jusqu’à ce que la limite reparte. Le reste du service marche : l’atelier, la médiathèque, la publication. Pour continuer tout de suite, prends une recharge ou l’offre au-dessus.
+- Une recharge ajoute de l’utilisation d’Iris en proportion de son prix : 10 €, c’est environ la moitié d’un mois d’Essentiel ; 25 €, environ un mois et un tiers.
+- Elle ne sert qu’une fois la limite du mois atteinte. Si tu en as plusieurs, la plus ancienne sert d’abord.
 - Elle reste valable 12 mois après l’achat. Après, ce qui n’a pas servi est perdu.
-- Si tu reviens au Gratuit, ta recharge attend. Elle resservira si tu reprends une offre payante avant sa date de fin.
+- Elle complète une offre payante. Si tu reviens au Gratuit, ta recharge attend. Elle resservira si tu reprends une offre payante avant sa date de fin.
 - Elle ne s’échange pas contre de l’argent, sauf dans les cas prévus aux articles 10, 11 et 14.
 
 ## 10. Changer d’avis : 14 jours si tu es un consommateur
@@ -110,13 +115,13 @@ Nous te confirmons la réception par écrit, avec la date et l’heure.
 **Si tu as demandé que ton abonnement commence tout de suite**, en cochant la case avant de payer, tu peux quand même te rétracter pendant 14 jours. Tu paies alors la part du service déjà fournie jusqu’à ta rétractation, et nous te remboursons le reste. Cette part est la somme de :
 
 - 70 % du prix payé, pour les jours commencés depuis ta commande, sur tous les jours de la période payée. Un nouveau jour commence toutes les 24 heures, à l’heure de ta commande ;
-- 30 % du prix d’un mois (un douzième du prix si tu paies à l’année), pour la part du budget d’Iris du mois que tu as utilisée, arrondie au pour cent au-dessus.
+- 30 % du prix d’un mois (un douzième du prix si tu paies à l’année), pour la part de la limite d’utilisation du mois que tu as utilisée, arrondie au pour cent au-dessus.
 
-**Un exemple.** Tu prends l’Essentiel au mois, 19 €, le 1er mars à 10 h, et tu te rétractes le 3 mars à 15 h. Tu as commencé 3 jours sur 31 : 70 % × 19 € × 3/31 = 1,29 €. Tu as utilisé 10 % du budget d’Iris du mois : 30 % × 19 € × 10 % = 0,57 €. Tu paies 1,86 €, et nous te remboursons 17,14 €.
+**Un exemple.** Tu prends l’Essentiel au mois, 19 €, le 1er mars à 10 h, et tu te rétractes le 3 mars à 15 h. Tu as commencé 3 jours sur 31 : 70 % × 19 € × 3/31 = 1,29 €. Tu as utilisé 10 % de la limite d’utilisation du mois : 30 % × 19 € × 10 % = 0,57 €. Tu paies 1,86 €, et nous te remboursons 17,14 €.
 
 Notre accusé de réception de ta rétractation te donne ce calcul pour ta commande.
 
-**Une recharge** se rembourse toujours en entier, même si tu t’en es servi : c’est pourquoi, pendant ses 14 jours, elle n’ajoute qu’un dollar de Claude au budget d’Iris.
+**Une recharge** se rembourse toujours en entier, même si tu t’en es servi : c’est pourquoi, pendant ses 14 jours, elle n’ajoute qu’un dollar de Claude à l’utilisation d’Iris.
 
 ## 11. La garantie légale de conformité
 
@@ -172,7 +177,7 @@ Si tu es un consommateur et que notre réponse ne te convient pas, ou si tu n’
 
 **Le prix.** Un nouveau prix vaut pour les nouvelles commandes. Si le prix de ton abonnement en cours devait changer, nous te préviendrions au moins 30 jours avant, et tu pourrais l’arrêter avant la date du changement.
 
-**Le service.** Si un changement t’enlève quelque chose d’important dans l’offre que tu paies, nous te prévenons au moins 30 jours avant. Tu peux alors arrêter tout de suite, et nous te remboursons la période qui reste.
+**Le service.** Si un changement t’enlève quelque chose d’important dans l’offre que tu paies, nous te prévenons au moins 30 jours avant. Une baisse de la limite d’utilisation d’Iris en est un, et nous ne la faisons jamais pendant une période déjà payée. Tu peux alors arrêter tout de suite, et nous te remboursons la période qui reste.
 
 **L’arrêt.** Si Iris devait fermer, nous te préviendrions au moins 30 jours avant. Nous te rembourserions la période payée mais non fournie, et ce qui reste de tes recharges.
 

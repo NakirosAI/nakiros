@@ -214,7 +214,7 @@
       ],
       "cta": "Télécharger l’app Mac"
     },
-    "soon": "Bientôt : Iris sans abonnement Claude, à partir de 19 € par mois."
+    "soon": "Sans abonnement Claude : Iris à partir de 19 € par mois, rien à installer."
   },
   "faq": {
     "title": "Tu te demandes sûrement",
@@ -232,8 +232,8 @@
         "a": "Non. Elle prépare, tu relis, et tu publies toi-même. La publication automatique arrivera plus tard, et il faudra toujours ton accord."
       },
       {
-        "q": "Pourquoi me faut-il un abonnement Claude ?",
-        "a": "Iris réfléchit avec Claude, l’IA d’Anthropic. Pour l’instant, elle se sert du tien, sur ton ordinateur. Des offres qui s’en passent arrivent bientôt."
+        "q": "Faut-il un abonnement Claude ?",
+        "a": "Non. Iris réfléchit avec Claude, l’IA d’Anthropic. Avec l’Essentiel ou le Pro, à partir de 19 € par mois, elle se sert du Claude que nous payons. Si tu as déjà un abonnement Claude, elle peut aussi se servir du tien, dans l’app pour Mac."
       },
       {
         "q": "Je suis sur Windows ou sur téléphone.",

@@ -214,7 +214,7 @@
       ],
       "cta": "Download the Mac app"
     },
-    "soon": "Soon: Iris without a Claude subscription, from €19 a month."
+    "soon": "No Claude subscription: Iris from €19 a month, nothing to install."
   },
   "faq": {
     "title": "You’re probably wondering",
@@ -236,8 +236,8 @@
         "a": "No. She prepares, you review, and you publish yourself. Automatic publishing will come later, and it will always need your approval."
       },
       {
-        "q": "Why do I need a Claude subscription?",
-        "a": "Iris thinks with Claude, the AI made by Anthropic. For now she uses yours, on your computer. Plans that don’t need it are coming soon."
+        "q": "Do I need a Claude subscription?",
+        "a": "No. Iris thinks with Claude, the AI made by Anthropic. With Essentiel or Pro, from €19 a month, she uses the Claude we pay for. If you already have a Claude subscription, she can also use yours, in the Mac app."
       },
       {
         "q": "I’m on Windows, or on my phone.",

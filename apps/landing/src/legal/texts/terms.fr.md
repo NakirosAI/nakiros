@@ -23,7 +23,7 @@ Pour nous joindre : {{email}} ou {{phone}}.
 
 ## 3. Quand ces règles s’appliquent
 
-Tu acceptes ces CGU en créant ton compte. Si tu n’es pas d’accord, ne crée pas de compte : le site nakiros.com se lit sans.
+Tu acceptes ces CGU en créant ton compte, en cochant la case prévue. Nous gardons la date et la version que tu as acceptées. Si tu n’es pas d’accord, ne crée pas de compte : le site nakiros.com se lit sans.
 
 Iris s’adresse aux personnes majeures. Si tu l’utilises pour une entreprise ou une association, tu confirmes que tu as le droit de t’engager en son nom.
 
@@ -38,8 +38,12 @@ Iris s’adresse aux personnes majeures. Si tu l’utilises pour une entreprise 
 
 Iris t’aide à préparer ta communication : ton identité, tes photos, tes posts, tes carrousels, tes stories et ton planning. Ce que comprend chaque offre est décrit dans Iris, page Réglages › Abonnement.
 
-- **Dans ton navigateur**, tu fais tout toi-même, sans IA. Le studio est en français.
-- **Dans l’app pour Mac** (macOS 11.3 ou plus récent), Iris travaille avec toi. Elle se sert pour l’instant de ton propre abonnement Claude, que tu prends et paies chez Anthropic, à ses conditions.
+- **Dans ton navigateur**, tu fais tout toi-même. Avec une offre payante, Iris peut aussi y travailler avec toi, sur notre Claude. Le studio est en français.
+- **Dans l’app pour Mac** (macOS 11.3 ou plus récent), Iris travaille avec toi. Elle se sert de ton propre abonnement Claude, que tu prends et paies chez Anthropic, à ses conditions, ou de notre Claude si ton offre le comprend.
+
+**Notre Claude.** Avec une offre payante, Iris peut réfléchir avec le Claude que nous payons, sans que tu aies d’abonnement Claude. Elle ne travaille que quand tu le lui demandes. Chaque mois, ton offre lui donne un budget, et Iris te montre ce qu’il en reste dans Réglages › Iris. Quand il est épuisé, elle attend le mois suivant, ou une recharge. Pendant les 14 jours où tu peux te rétracter, ce budget est réduit, sauf si tu as demandé que ton abonnement commence tout de suite (voir l’article 10 des [conditions générales de vente](/cgv/)). Elle peut aussi faire une pause quand le service est très demandé.
+
+Pour te servir de notre Claude, tu dois avoir accepté la dernière version de ces CGU, et la personne à qui le projet appartient aussi.
 
 Une fonction marquée « bientôt » n’est pas encore là. Ne t’engage pas en comptant dessus.
 
@@ -81,7 +85,7 @@ Tu t’engages à ne pas utiliser le service pour :
 - tromper : faux avis, fausse identité, arnaque, promesse que tu sais fausse ;
 - utiliser le travail ou l’image d’une personne sans son accord ;
 - envoyer des messages en masse à des gens qui n’ont rien demandé ;
-- entrer dans le compte d’un autre, contourner les limites ou la sécurité du service, ou le surcharger ;
+- entrer dans le compte d’un autre, contourner les limites ou la sécurité du service, comme le budget de notre Claude, ou le surcharger ;
 - revendre l’accès au service, ou le copier pour en faire un autre.
 
 ## 9. Les comptes que tu relies
@@ -105,7 +109,7 @@ Tes contenus peuvent parler d’autres personnes : un client sur une photo, un 
 - **Pour quoi faire.** Nous enregistrons, affichons et préparons ces données uniquement pour faire marcher le service, et seulement sur tes instructions : ce que tu fais et demandes dans Iris.
 - **Qui y accède.** Les rares personnes qui doivent intervenir sont tenues au secret.
 - **Sécurité.** Nous les protégeons comme l’explique la [politique de confidentialité](/confidentialite/).
-- **Nos prestataires.** Tu acceptes ceux que cette politique nomme. Ils ont les mêmes obligations, et nous répondons d’eux. Nous t’annonçons dans Iris tout nouveau prestataire au moins 30 jours avant, pour que tu puisses t’y opposer ou supprimer ton compte.
+- **Nos prestataires.** Tu acceptes ceux que cette politique nomme. Ils ont les mêmes obligations, et nous répondons d’eux. Anthropic, qui fait Claude, ne reçoit ces données que quand Iris travaille sur notre Claude. Nous t’annonçons dans Iris tout nouveau prestataire au moins 30 jours avant, pour que tu puisses t’y opposer ou supprimer ton compte.
 - **De l’aide.** Nous t’aidons à répondre à une personne qui exerce ses droits, et à remplir tes propres obligations.
 - **En cas de fuite.** Nous te prévenons sans attendre après l’avoir découverte.
 - **À la fin.** Nous effaçons ces données avec ton compte.
@@ -149,7 +153,7 @@ Cette adresse est aussi notre point de contact pour les autorités.
 
 ## 17. Si ces règles changent
 
-Pour un changement important, nous te prévenons dans Iris au moins 30 jours avant. Si tu n’es pas d’accord, tu peux supprimer ton compte avant cette date. Tu peux nous demander les versions précédentes.
+Pour un changement important, nous te prévenons dans Iris au moins 30 jours avant. Si tu n’es pas d’accord, tu peux supprimer ton compte avant cette date. Quand une nouvelle version ouvre une fonction, comme notre Claude, tu l’acceptes dans Iris avant de t’en servir. Tu peux nous demander les versions précédentes.
 
 ## 18. En cas de désaccord
 

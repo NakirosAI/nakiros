@@ -2,7 +2,7 @@
 
 - No advertising, no tracking, no selling of data.
 - Your projects are kept in the European Union.
-- When Iris thinks with your Claude, what she reads goes from your computer to Anthropic.
+- When Iris thinks, what she has to read goes to Anthropic, who makes Claude: from your computer with your own Claude, or from our service with ours.
 - You can erase everything yourself, under Settings › Account.
 
 ---
@@ -81,10 +81,19 @@ Your plan, its dates, your top-ups and what you have used. Stripe keeps your mea
 
 ### What the AI uses
 
-For each request to Iris: the date, the model used and the amount of text processed. Not the content.
+For each request to Iris: the date, the model used, the amount of text processed and, on our Claude, what it cost. Not the content.
 
-**Why:** to keep your counter and watch our costs, so our legitimate interest.\
-**How long:** as long as your account exists.
+When Iris works on our Claude, the request our service prepares for her (your question and what she has to read from your project) is kept while she writes, then erased within 24 hours.
+
+**Why:** to keep your counter, hold your plan to its budget and watch our costs, so our contract and our legitimate interest.\
+**How long:** the figures, as long as your account exists. The requests, 24 hours at most.
+
+### Your agreements
+
+The boxes you tick: the Terms of Use one when you create your account, the Terms of Sale one when you pay and, if you choose it, the one that starts your subscription right away. We keep the wording of the box, the version of the terms, the date and the order it belongs to. We also send you an email confirming each order.
+
+**Why:** to prove your agreement and confirm your order, as the law requires, and to still be able to prove it in a dispute. That is our legal obligation and our legitimate interest.\
+**How long:** as long as your account exists, then five years after it is deleted, with your email address: the time in which a dispute can still arise. After that, they are erased.
 
 ### When you write to us
 
@@ -95,21 +104,22 @@ Your message and your address.
 
 ## 4. Iris and Claude
 
-Iris thinks with Claude, Anthropic’s AI. For now she goes through **your own Claude subscription**, in the app on your Mac.
+Iris thinks with Claude, Anthropic’s AI. She does so only when you ask her, in one of these two ways.
 
-When you ask her something, what she has to read to answer goes from your computer to Anthropic: your question, texts from your project, sometimes photos. Anthropic processes them under the contract and settings of your Claude account. That is where you choose whether your exchanges can help improve their models. See [their privacy policy](https://www.anthropic.com/legal/privacy).
+**With your own Claude subscription**, in the app on your Mac. What she has to read to answer goes from your computer to Anthropic: your question, texts from your project, sometimes photos. Anthropic processes them under the contract and settings of your Claude account. That is where you choose whether your exchanges can help improve their models. We have no access to your Claude account.
 
-We keep in your project what Iris answered and changed. We have no access to your Claude account.
+**With our Claude**, included in the paid plans. What Iris has to read then goes from our service to Anthropic, through Cloudflare’s AI gateway: your question, texts from your project, sometimes photos. Anthropic and Cloudflare are our processors: they handle this data for us, only to answer you, and not to train their models. Of each request, we ask Cloudflare to keep only the date, the model and what it cost, without its content, along with your account number, with no name or address, so that no account goes over its budget.
+
+Either way, see also [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy). We keep in your project what Iris answered and changed.
 
 We don’t train any AI with your data.
-
-When Iris can work without your Claude subscription, we will update this page beforehand, to tell you where your requests go.
 
 ## 5. Who we share with
 
 We sell nothing to anyone. We rely on these providers, and each one gets only what it needs:
 
-- **Cloudflare** hosts the service, its database and your files.
+- **Cloudflare** hosts the service, its database and your files, sends our emails, and passes Iris’s requests on our Claude to Anthropic.
+- **Anthropic**, when Iris works on our Claude: it receives what she has to read to answer (see section 4).
 - **Stripe** handles payments and invoices, if you buy something.
 - **Google**, if you choose to sign in with your Google account.
 - **Meta, TikTok, YouTube or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose.
@@ -122,7 +132,7 @@ An authority may ask us for data. We only give it if the law requires it.
 
 Iris’s database and files are kept in the European Union.
 
-Cloudflare, Stripe and Google are American groups, so some data may be processed outside the Union. These transfers are covered by the data protection agreement between the European Union and the United States, or by the European Commission’s standard clauses.
+Cloudflare, Stripe, Google and Anthropic are American groups, so some data may be processed outside the Union. These transfers are covered by the data protection agreement between the European Union and the United States, or by the European Commission’s standard clauses.
 
 What you send to a linked network is processed under that network’s own privacy policy, sometimes outside the Union.
 
@@ -130,7 +140,7 @@ What you send to a linked network is processed under that network’s own privac
 
 Your projects, files and profile are erased at once. Backup copies of the database disappear by themselves within 30 days.
 
-What remains is the invoices, which the law requires us to keep, and a few lines in our log: a change of plan, a suspension, the deletion. They carry no name or address.
+What remains is the invoices, which the law requires us to keep, and a few lines in our log: a change of plan, a suspension, the deletion. They carry no name or address. For five years, the boxes you ticked also remain, with your email address (see “Your agreements”).
 
 Content you made in someone else’s project stays theirs.
 

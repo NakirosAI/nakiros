@@ -9,7 +9,7 @@
 
 ## 1. De quoi parle ce texte
 
-Ces conditions générales de vente (les « CGV ») s’appliquent quand tu achètes un abonnement ou une recharge pour Iris. Tu les acceptes avant de payer. La version qui compte est celle en ligne le jour de ta commande.
+Ces conditions générales de vente (les « CGV ») s’appliquent quand tu achètes un abonnement ou une recharge pour Iris. Tu les acceptes avant de payer, en cochant la case prévue. Nous gardons la date et la version que tu as acceptées. La version qui compte est celle en ligne le jour de ta commande.
 
 Elles complètent les [conditions générales d’utilisation](/cgu/).
 
@@ -34,19 +34,22 @@ Voici les prix, toutes taxes comprises, à la date de ce texte.
 - **Pro, 39 € par mois ou 390 € par an.** Trois projets. Tout l’Essentiel, et 8 vidéos par mois.
 - **Recharge de 10 contenus, 10 €**, ou **de 30 contenus, 25 €**. Elle complète une offre payante.
 
+**Iris sur notre Claude.** Les offres payantes comprennent Iris sur le Claude que nous payons, dans la limite d’un budget chaque mois. Iris te montre ce qu’il en reste dans Réglages › Iris. Une recharge l’agrandit, le mois où tu l’achètes. Pendant les 14 jours de rétractation, ce budget est réduit, sauf si tu as demandé que ton abonnement commence tout de suite (article 10).
+
 Le détail de chaque offre est dans Iris, page Réglages › Abonnement. Le prix et le contenu montrés au moment où tu commandes sont ceux qui comptent.
 
 Une fonction marquée « bientôt » ne fait pas partie de ce que tu achètes aujourd’hui.
 
-Ces prix ne comprennent ni ton accès à Internet, ni ton matériel, ni l’abonnement Claude que tu peux avoir pris chez Anthropic pour te servir d’Iris dans l’app pour Mac.
+Ces prix ne comprennent ni ton accès à Internet, ni ton matériel, ni l’abonnement Claude que tu peux avoir pris chez Anthropic pour te servir d’Iris avec ton propre Claude, dans l’app pour Mac.
 
 ## 4. Commander
 
 1. Tu choisis ton offre ou ta recharge dans Réglages › Abonnement.
-2. La page de paiement te montre ce que tu prends, le prix et la durée. Tu peux encore corriger ou revenir en arrière.
-3. Tu paies. La vente est faite quand le paiement est confirmé, et ton offre s’ouvre aussitôt.
+2. Tu coches la case des CGV. Pour un abonnement, tu peux aussi cocher celle qui le fait commencer tout de suite, avant la fin des 14 jours de rétractation (article 10). Elle est facultative.
+3. La page de paiement te montre ce que tu prends, le prix et la durée. Tu peux encore corriger ou revenir en arrière.
+4. Tu paies. La vente est faite quand le paiement est confirmé, et ton offre s’ouvre aussitôt.
 
-Nous t’envoyons une confirmation par e-mail. Tes factures restent dans Iris, au même endroit.
+Nous t’envoyons une confirmation par e-mail : ce que tu as pris, le prix, les dates, la version de ces CGV, si tu as demandé à commencer tout de suite, et comment te rétracter. Tes factures restent dans Iris, au même endroit.
 
 ## 5. Payer
 
@@ -102,7 +105,18 @@ Nous te confirmons la réception par écrit, avec la date et l’heure.
 
 **Ton remboursement.** Nous te remboursons au plus tard 14 jours après avoir reçu ta décision, par le même moyen de paiement, sans frais pour toi.
 
-**Si tu as déjà commencé.** Nous te remboursons tout, même si tu as déjà utilisé ton offre ou ta recharge.
+**Si tu n’as pas demandé à commencer tout de suite.** Nous te remboursons tout, même si tu as déjà utilisé ton offre ou ta recharge. C’est pourquoi, pendant ces 14 jours, Iris sur notre Claude a un budget d’essai réduit : un dollar de Claude par commande.
+
+**Si tu as demandé que ton abonnement commence tout de suite**, en cochant la case avant de payer, tu peux quand même te rétracter pendant 14 jours. Tu paies alors la part du service déjà fournie jusqu’à ta rétractation, et nous te remboursons le reste. Cette part est la somme de :
+
+- 70 % du prix payé, pour les jours commencés depuis ta commande, sur tous les jours de la période payée. Un nouveau jour commence toutes les 24 heures, à l’heure de ta commande ;
+- 30 % du prix d’un mois (un douzième du prix si tu paies à l’année), pour la part du budget d’Iris du mois que tu as utilisée, arrondie au pour cent au-dessus.
+
+**Un exemple.** Tu prends l’Essentiel au mois, 19 €, le 1er mars à 10 h, et tu te rétractes le 3 mars à 15 h. Tu as commencé 3 jours sur 31 : 70 % × 19 € × 3/31 = 1,29 €. Tu as utilisé 10 % du budget d’Iris du mois : 30 % × 19 € × 10 % = 0,57 €. Tu paies 1,86 €, et nous te remboursons 17,14 €.
+
+Notre accusé de réception de ta rétractation te donne ce calcul pour ta commande.
+
+**Une recharge** se rembourse toujours en entier, même si tu t’en es servi : c’est pourquoi, pendant ses 14 jours, elle n’ajoute qu’un dollar de Claude au budget d’Iris.
 
 ## 11. La garantie légale de conformité
 

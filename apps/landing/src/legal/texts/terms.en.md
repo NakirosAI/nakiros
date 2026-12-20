@@ -23,7 +23,7 @@ To reach us: {{email}} or {{phone}}.
 
 ## 3. When these rules apply
 
-You accept these Terms when you create your account. If you don’t agree, don’t create one: you can read nakiros.com without it.
+You accept these Terms when you create your account, by ticking the box for it. We keep the date and the version you accepted. If you don’t agree, don’t create one: you can read nakiros.com without it.
 
 Iris is for adults. If you use it for a company or an association, you confirm that you are allowed to commit it.
 
@@ -38,8 +38,12 @@ Iris is for adults. If you use it for a company or an association, you confirm t
 
 Iris helps you prepare your communication: your identity, photos, posts, carousels, stories and schedule. What each plan includes is described in Iris, under Settings › Subscription (Réglages › Abonnement).
 
-- **In your browser**, you do everything yourself, without AI. The studio is in French.
-- **In the Mac app** (macOS 11.3 or later), Iris works with you. For now she uses your own Claude subscription, which you take out with Anthropic and pay to them, on their terms.
+- **In your browser**, you do everything yourself. With a paid plan, Iris can also work with you there, on our Claude. The studio is in French.
+- **In the Mac app** (macOS 11.3 or later), Iris works with you. She uses your own Claude subscription, which you take out with Anthropic and pay to them, on their terms, or our Claude if your plan includes it.
+
+**Our Claude.** With a paid plan, Iris can think with the Claude we pay for, without you having a Claude subscription. She only works when you ask her to. Each month your plan gives her a budget, and Iris shows you what is left of it under Settings › Iris (Réglages › Iris). Once it is used up, she waits for the next month, or for a top-up. During the 14 days in which you can withdraw, this budget is smaller, unless you asked for your subscription to start right away (see section 10 of the [terms of sale](/cgv/)). She may also pause when the service is very busy.
+
+To use our Claude, you must have accepted the latest version of these Terms, and so must the person who owns the project.
 
 A feature marked “soon” (« bientôt ») is not there yet. Don’t count on it when you commit.
 
@@ -81,7 +85,7 @@ You agree not to use the service to:
 - mislead people: fake reviews, false identity, scams, promises you know to be untrue;
 - use someone’s work or image without their consent;
 - send bulk messages to people who did not ask for them;
-- get into someone else’s account, get around the service’s limits or security, or overload it;
+- get into someone else’s account, get around the service’s limits or security, such as the budget of our Claude, or overload it;
 - resell access to the service, or copy it to build another one.
 
 ## 9. The accounts you link
@@ -105,7 +109,7 @@ Your content may be about other people: a customer in a photo, someone on your t
 - **Purpose.** We store, display and prepare this data only to run the service, and only on your instructions: what you do and ask for in Iris.
 - **Access.** The few people who may need to step in are bound to secrecy.
 - **Security.** We protect it as described in the [privacy policy](/en/privacy/).
-- **Our providers.** You accept those named in that policy. They have the same duties, and we answer for them. We announce any new provider in Iris at least 30 days ahead, so you can object or delete your account.
+- **Our providers.** You accept those named in that policy. They have the same duties, and we answer for them. Anthropic, who makes Claude, receives this data only when Iris works on our Claude. We announce any new provider in Iris at least 30 days ahead, so you can object or delete your account.
 - **Help.** We help you answer a person who uses their rights, and meet your own duties.
 - **If there is a leak.** We tell you without delay once we have found it.
 - **At the end.** We delete this data along with your account.
@@ -149,7 +153,7 @@ This address is also our contact point for the authorities.
 
 ## 17. If these rules change
 
-For an important change, we tell you in Iris at least 30 days ahead. If you don’t agree, you can delete your account before that date. You can ask us for earlier versions.
+For an important change, we tell you in Iris at least 30 days ahead. If you don’t agree, you can delete your account before that date. When a new version opens a feature, such as our Claude, you accept it in Iris before using it. You can ask us for earlier versions.
 
 ## 18. If we disagree
 

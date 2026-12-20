@@ -3,6 +3,7 @@
 - The price you see is the price you pay, with no commitment.
 - Your subscription renews by itself, and you stop it whenever you like. You keep your plan until the end of the period you paid for.
 - If you are a consumer, you have 14 days to change your mind.
+- Paid plans include Iris, within a monthly usage limit in proportion to what you pay.
 - A top-up stays valid for 12 months.
 
 ---
@@ -30,11 +31,13 @@ Some rules apply only to a **consumer**: a person buying for themselves, outside
 These are the prices, all taxes included, on the date of this text.
 
 - **Free (Gratuit), €0.** One project, 50 photos, 10 scheduled posts per month. You make your posts yourself, without AI.
-- **Essentiel, €19 per month or €190 per year.** One project. Each month with Iris: 10 carousels or stories, 10 text posts, one full audit and one update of your strategy.
-- **Pro, €39 per month or €390 per year.** Three projects. Everything in Essentiel, plus 8 videos per month.
-- **Top-up of 10 pieces of content, €10**, or **of 30, €25**. It adds to a paid plan.
+- **Essentiel, €19 per month or €190 per year.** Three projects. Iris on our Claude, within the month’s usage limit.
+- **Pro, €39 per month or €390 per year.** Six projects. Everything in Essentiel, videos, and about twice as much use of Iris.
+- **Top-up, €10 or €25.** It adds use of Iris to a paid plan (section 9).
 
-**Iris on our Claude.** The paid plans include Iris on the Claude we pay for, within a budget each month. Iris shows you what is left of it under Settings › Iris (Réglages › Iris). A top-up adds to it, in the month you buy it. During the 14-day withdrawal period this budget is smaller, unless you asked for your subscription to start right away (section 10).
+**Networks.** Every plan, Free included, has the same networks: all those Iris connects to, listed in Settings › Subscription.
+
+**Iris on our Claude.** The paid plans include Iris on the Claude we pay for, within a usage limit each month. This limit is in proportion to what you pay: Pro has about twice as much as Essentiel. We do not promise a number of posts or videos: what Iris does within this limit depends on what you ask her. A video or many rounds of changes use more of it than a text post. Iris shows you the share used, as a percentage, and the date the limit starts again, under Settings › Iris (Réglages › Iris). During the 14-day withdrawal period she has a smaller trial budget, unless you asked for your subscription to start right away (section 10).
 
 The details of each plan are in Iris, under Settings › Subscription (Réglages › Abonnement). The price and contents shown when you order are the ones that count.
 
@@ -67,7 +70,7 @@ Your subscription starts again by itself for a month or a year, depending on wha
 
 ## 7. Changing plan
 
-- **To a larger plan**, the change is immediate. You only pay the difference, for the days left.
+- **To a larger plan**, the change is immediate. You only pay the difference, for the days left. Iris’s usage limit grows at once, for the days left too.
 - **To a smaller plan, or from yearly to monthly**, the change happens at the end of the period already paid.
 
 If you are over your new plan’s limits, nothing is erased. You simply cannot add anything while you are above them.
@@ -82,13 +85,15 @@ The current period is not refunded, except where the law or these terms provide 
 
 **Careful:** deleting your account stops the subscription at once. If you want to use the period you paid for, wait until it ends.
 
-## 9. Monthly content and top-ups
+## 9. Using Iris and top-ups
 
-- The counter starts again with each month of your subscription, even if you pay by the year.
-- What you don’t use moves to the next month, for one month.
-- A top-up is for carousels, stories and text posts, once the month’s content is used.
+- The usage limit starts again with each month of your subscription, on the payment day, even if you pay by the year.
+- What you don’t use in a month does not move to the next month.
+- When the month’s limit is reached, Iris on our Claude stops until the limit starts again. The rest of the service still works: the workshop, the media library, publishing. To go on right away, take a top-up or the plan above.
+- A top-up adds use of Iris in proportion to its price: €10 is about half a month of Essentiel; €25, about a month and a third.
+- It is only used once the month’s limit is reached. If you have several, the oldest is used first.
 - It stays valid for 12 months after purchase. After that, whatever is unused is lost.
-- If you go back to Free, your top-up waits. It works again if you take a paid plan before its end date.
+- It adds to a paid plan. If you go back to Free, your top-up waits. It works again if you take a paid plan before its end date.
 - It cannot be exchanged for money, except in the cases set out in sections 10, 11 and 14.
 
 ## 10. Changing your mind: 14 days if you are a consumer
@@ -110,13 +115,13 @@ We confirm in writing that we received it, with the date and time.
 **If you asked for your subscription to start right away**, by ticking the box before paying, you can still withdraw within 14 days. You then pay for the part of the service already provided up to your withdrawal, and we refund the rest. That part is the sum of:
 
 - 70% of the price paid, for the days started since your order, out of all the days of the paid period. A new day starts every 24 hours, at the time of your order;
-- 30% of the price of one month (a twelfth of the price if you pay yearly), for the share of Iris’s monthly budget you used, rounded up to the next percent.
+- 30% of the price of one month (a twelfth of the price if you pay yearly), for the share of the month’s usage limit you used, rounded up to the next percent.
 
-**An example.** You take Essentiel monthly, €19, on 1 March at 10:00, and withdraw on 3 March at 15:00. You started 3 days out of 31: 70% × €19 × 3/31 = €1.29. You used 10% of Iris’s budget for the month: 30% × €19 × 10% = €0.57. You pay €1.86, and we refund €17.14.
+**An example.** You take Essentiel monthly, €19, on 1 March at 10:00, and withdraw on 3 March at 15:00. You started 3 days out of 31: 70% × €19 × 3/31 = €1.29. You used 10% of the month’s usage limit: 30% × €19 × 10% = €0.57. You pay €1.86, and we refund €17.14.
 
 Our acknowledgement of your withdrawal gives you this calculation for your order.
 
-**A top-up** is always refunded in full, even if you used it: that is why, during its 14 days, it adds only one dollar of Claude to Iris’s budget.
+**A top-up** is always refunded in full, even if you used it: that is why, during its 14 days, it adds only one dollar of Claude to your use of Iris.
 
 ## 11. The legal guarantee of conformity
 
@@ -156,7 +161,7 @@ If you are a consumer and our answer does not suit you, or if you have had none 
 
 **The price.** A new price applies to new orders. If the price of your current subscription had to change, we would tell you at least 30 days ahead, and you could stop it before the change.
 
-**The service.** If a change takes away something important in the plan you pay for, we tell you at least 30 days ahead. You can then stop at once, and we refund the remaining period.
+**The service.** If a change takes away something important in the plan you pay for, we tell you at least 30 days ahead. Lowering Iris’s usage limit is one, and we never do it during a period already paid. You can then stop at once, and we refund the remaining period.
 
 **The end.** If Iris had to close, we would tell you at least 30 days ahead. We would refund the period paid for but not provided, and whatever is left of your top-ups.
 

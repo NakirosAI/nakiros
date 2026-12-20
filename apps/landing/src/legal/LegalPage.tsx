@@ -27,7 +27,7 @@ export function LegalPage({ id }: { id: LegalId }) {
   const t = messages.legal;
   const { title, brief, body, articles } = legalText(id, locale, t.blanks);
   const other = locale === 'fr' ? 'en' : 'fr';
-  const date = new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${UPDATED}T00:00:00Z`));
+  const date = new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${UPDATED[id]}T00:00:00Z`));
   return (
     <>
       <header className="nav" id="top">

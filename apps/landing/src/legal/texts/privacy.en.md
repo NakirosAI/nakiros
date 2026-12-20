@@ -92,8 +92,10 @@ When Iris works on our Claude, the request our service prepares for her (your qu
 
 The boxes you tick: the Terms of Use one when you create your account, the Terms of Sale one when you pay and, if you choose it, the one that starts your subscription right away. We keep the wording of the box, the version of the terms, the date and the order it belongs to. We also send you an email confirming each order.
 
-**Why:** to prove your agreement and confirm your order, as the law requires, and to still be able to prove it in a dispute. That is our legal obligation and our legitimate interest.\
-**How long:** as long as your account exists, then five years after it is deleted, with your email address: the time in which a dispute can still arise. After that, they are erased.
+If you withdraw, we keep your request: the contract, the name and email address you gave, the time, and the refund.
+
+**Why:** to prove your agreement and confirm your order and your withdrawal, as the law requires, and to still be able to prove it in a dispute. That is our legal obligation and our legitimate interest.\
+**How long:** as long as your account exists, then five years after it is deleted, with your email address: the time in which a dispute can still arise. After that, all of it is erased.
 
 ### When you write to us
 
@@ -140,7 +142,7 @@ What you send to a linked network is processed under that network’s own privac
 
 Your projects, files and profile are erased at once. Backup copies of the database disappear by themselves within 30 days.
 
-What remains is the invoices, which the law requires us to keep, and a few lines in our log: a change of plan, a suspension, the deletion. They carry no name or address. For five years, the boxes you ticked also remain, with your email address (see “Your agreements”).
+What remains is the invoices, which the law requires us to keep, and a few lines in our log: a change of plan, a suspension, the deletion. They carry no name or address. For five years, the boxes you ticked and your withdrawals also remain, with your email address (see “Your agreements”).
 
 Content you made in someone else’s project stays theirs.
 

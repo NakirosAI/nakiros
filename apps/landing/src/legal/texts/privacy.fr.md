@@ -92,8 +92,10 @@ Quand Iris travaille sur notre Claude, la demande que notre service prépare pou
 
 Les cases que tu coches : celle des conditions d’utilisation quand tu crées ton compte, celle des conditions de vente quand tu paies et, si tu le choisis, celle qui fait commencer ton abonnement tout de suite. Nous gardons le texte de la case, la version des conditions, la date et la commande concernée. Nous t’envoyons aussi par e-mail la confirmation de chaque commande.
 
-**Pourquoi :** prouver ton accord et te confirmer ta commande, comme la loi nous le demande, et pouvoir le prouver encore en cas de litige. C’est notre obligation légale et notre intérêt légitime.\
-**Combien de temps :** tant que ton compte existe, puis cinq ans après sa suppression, avec ton adresse e-mail : le temps pendant lequel un litige peut encore naître. Ensuite, elles sont effacées.
+Si tu te rétractes, nous gardons ta demande : le contrat, le nom et l’adresse e-mail que tu as donnés, l’heure, et le remboursement.
+
+**Pourquoi :** prouver ton accord, te confirmer ta commande et ta rétractation, comme la loi nous le demande, et pouvoir le prouver encore en cas de litige. C’est notre obligation légale et notre intérêt légitime.\
+**Combien de temps :** tant que ton compte existe, puis cinq ans après sa suppression, avec ton adresse e-mail : le temps pendant lequel un litige peut encore naître. Ensuite, tout cela est effacé.
 
 ### Quand tu nous écris
 
@@ -140,7 +142,7 @@ Ce que tu envoies à un réseau relié, il le traite selon sa propre politique d
 
 Tes projets, tes fichiers et ton profil sont effacés tout de suite. Les copies de secours de la base disparaissent d’elles-mêmes en 30 jours au plus.
 
-Il reste les factures, que la loi nous oblige à garder, et quelques lignes dans notre journal : un changement d’offre, une suspension, la suppression. Elles n’ont ni nom ni adresse. Restent aussi, pendant cinq ans, les cases que tu as cochées, avec ton adresse e-mail (voir « Tes accords »).
+Il reste les factures, que la loi nous oblige à garder, et quelques lignes dans notre journal : un changement d’offre, une suspension, la suppression. Elles n’ont ni nom ni adresse. Restent aussi, pendant cinq ans, les cases que tu as cochées et tes rétractations, avec ton adresse e-mail (voir « Tes accords »).
 
 Les contenus que tu as faits dans le projet d’une autre personne restent à elle.
 

@@ -47,10 +47,10 @@ Ton identité de marque, tes photos, tes contenus, ton planning, ce qu’Iris a 
 
 ### Tes échanges avec Iris
 
-Ce que tu lui demandes et ce qu’elle te répond. Les autres membres de ton projet ne les voient pas.
+Ce que tu lui demandes, ce qu’elle te répond et les fichiers que tu joins à la conversation : images, PDF, textes. Les autres membres de ton projet ne les voient pas. Si tu demandes à Iris de ranger une image jointe dans la médiathèque, cette copie-là fait partie du projet : son équipe la voit.
 
-**Pourquoi :** que tu retrouves la conversation, donc notre contrat.\
-**Combien de temps :** tant que le projet existe.
+**Pourquoi :** que tu retrouves la conversation et qu’Iris puisse lire tes fichiers, donc notre contrat.\
+**Combien de temps :** tant que le projet existe, ou jusqu’à ce que tu effaces la conversation : ses fichiers partent avec elle. Un fichier joint mais jamais envoyé s’efface au bout de deux jours au plus.
 
 ### Ton équipe
 
@@ -68,10 +68,19 @@ Le nom de ton compte, la clé que le réseau nous donne, gardée chiffrée, et t
 
 ### Ce que tu publies
 
-Quand tu publies depuis Iris sur un réseau relié : le contenu et son texte, les réglages que tu as choisis (qui peut le voir, ce que les autres peuvent faire, la mention d’un contenu commercial), la date prévue, puis le suivi que le réseau nous renvoie (son identifiant, son état, son adresse une fois publié). Juste avant, Iris demande au réseau de quoi te montrer le bon compte et les bons choix : ton nom, ta photo de profil, les réglages que tu peux choisir. Elle ne garde pas ces informations-là.
+Quand tu publies depuis Iris sur un réseau relié, ou que tu y envoies un brouillon : le contenu et son texte, les réglages que tu as choisis (qui peut le voir, ce que les autres peuvent faire, la mention d’un contenu commercial), la date prévue, puis le suivi que le réseau nous renvoie (son identifiant, son état, son adresse une fois publié). Juste avant, Iris demande au réseau de quoi te montrer le bon compte et les bons choix : ton nom, ta photo de profil, les réglages que tu peux choisir. Elle ne garde pas ces informations-là.
 
 **Pourquoi :** publier ce que tu as validé, là où tu l’as demandé, et te dire où il en est, donc notre contrat.\
 **Combien de temps :** le contenu, tant que tu le gardes dans ton projet. Le suivi de la publication part avec lui.
+
+### Ce que tu finis sur ton téléphone
+
+Avec « Finir sur mon téléphone », Iris prépare les images ou la vidéo d’un contenu et te donne un lien, à viser avec ton téléphone ou à recevoir par e-mail. La page qu’il ouvre montre ce contenu : ses images ou sa vidéo, son texte, ce qu’il reste à y ajouter (la musique, les stickers), son titre et le nom du projet. Rien d’autre de ton projet ne s’y voit.
+
+Le lien marche 24 heures, sans mot de passe : toute personne qui l’a peut ouvrir la page et indiquer que le contenu est publié. Garde-le pour toi. L’e-mail ne part qu’à l’adresse de ton compte.
+
+**Pourquoi :** te laisser finir ton post dans l’app du réseau, donc notre contrat.\
+**Combien de temps :** la vidéo, 24 heures. Les images, un peu plus d’un jour après ton dernier lien ou, si le contenu a une date de publication, après cette date.
 
 ### Ton abonnement
 
@@ -115,9 +124,11 @@ Iris se sert de l’IA seulement quand tu le lui demandes. Nous n’entraînons 
 
 Iris réfléchit avec Claude, l’IA d’Anthropic, de l’une de ces deux façons.
 
-**Avec notre Claude**, compris dans les offres payantes. Ce qu’Iris doit lire part de notre service vers Anthropic, en passant par la passerelle IA de Cloudflare : ta question, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic et Cloudflare sont nos sous-traitants : ils traitent ces données pour nous, seulement pour te répondre, et pas pour entraîner leurs modèles.
+**Avec notre Claude**, compris dans les offres payantes. Ce qu’Iris doit lire part de notre service vers Anthropic, en passant par la passerelle IA de Cloudflare : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic et Cloudflare sont nos sous-traitants : ils traitent ces données pour nous, seulement pour te répondre, et pas pour entraîner leurs modèles.
 
-**Avec ton propre abonnement Claude**, dans l’app sur ton Mac, si nous avons ouvert cette option sur ton compte. Ce qu’elle doit lire pour répondre part alors de ton ordinateur vers Anthropic : ta question, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic les traite selon le contrat et les réglages de ton compte Claude. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles. Nous n’avons pas accès à ton compte Claude.
+**Avec ton propre abonnement Claude**, dans l’app sur ton Mac, si nous avons ouvert cette option sur ton compte. Ce qu’elle doit lire pour répondre part alors de ton ordinateur vers Anthropic : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic les traite selon le contrat et les réglages de ton compte Claude. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles. Nous n’avons pas accès à ton compte Claude.
+
+**Les fichiers que tu joins.** D’une image, Claude reçoit une copie réduite. D’un PDF ou d’un texte, il reçoit ce qui y est écrit, ou seulement le début si c’est long. Les fichiers de tes derniers messages repartent avec tes questions suivantes, pour qu’Iris puisse y revenir.
 
 Dans les deux cas, regarde aussi [la politique de confidentialité d’Anthropic](https://www.anthropic.com/legal/privacy). Nous gardons dans ton projet ce qu’Iris a répondu et changé.
 

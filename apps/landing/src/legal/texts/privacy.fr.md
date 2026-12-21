@@ -2,7 +2,8 @@
 
 - Pas de publicité, pas de pistage, pas de revente de données.
 - Tes projets sont gardés dans l’Union européenne.
-- Quand Iris réfléchit, ce qu’elle doit lire part chez Anthropic, qui fait Claude : depuis ton ordinateur avec ton propre Claude, ou depuis notre service avec le nôtre.
+- Quand Iris réfléchit, ce qu’elle doit lire part chez Anthropic, qui fait Claude.
+- Quand tu lui demandes une image, une voix, une musique ou un clip, ta demande part chez l’entreprise qui fait le modèle, parfois avec tes photos. Cette entreprise peut s’en servir pour améliorer ses modèles (voir l’article 4).
 - Tu peux tout effacer toi-même, dans Réglages › Compte.
 
 ---
@@ -39,7 +40,7 @@ Ton adresse IP et le type de ton navigateur, à chaque connexion.
 
 ### Tes projets
 
-Ton identité de marque, tes photos, tes contenus, ton planning, et ce qu’Iris a lu sur ton site quand tu le lui as demandé.
+Ton identité de marque, tes photos, tes contenus, ton planning, ce qu’Iris a lu sur ton site quand tu le lui as demandé, et les images, les voix, les musiques et les clips qu’elle a créés pour toi.
 
 **Pourquoi :** c’est le service que tu utilises, donc notre contrat.\
 **Combien de temps :** jusqu’à ce que tu les effaces. Un contenu mis à la corbeille disparaît au bout de 30 jours.
@@ -81,12 +82,14 @@ Ton offre, ses dates, tes recharges et ce que tu as utilisé. Stripe garde ton m
 
 ### Ce qu’utilise l’IA
 
-Pour chaque demande à Iris : la date, le modèle utilisé, la quantité de texte traitée et, sur notre Claude, ce qu’elle a coûté. Pas le contenu.
+Pour chaque demande à Iris : la date, le modèle utilisé, la quantité de texte traitée et, quand c’est nous qui la payons, ce qu’elle a coûté. Pas le contenu.
 
 Quand Iris travaille sur notre Claude, la demande que notre service prépare pour elle (ta question et ce qu’elle doit lire de ton projet) est gardée le temps qu’elle écrive, puis effacée au bout de 24 heures au plus.
 
+Quand elle crée une image, une voix, une musique ou un clip, nous gardons la demande et son résultat, pour mener le travail au bout et te dire ce qu’il a donné. La demande s’efface au bout de 30 jours. Le résultat reste dans ton projet.
+
 **Pourquoi :** tenir ton compteur, faire respecter le budget de ton offre et surveiller nos coûts, donc notre contrat et notre intérêt légitime.\
-**Combien de temps :** les chiffres, tant que ton compte existe. Les demandes, 24 heures au plus.
+**Combien de temps :** les chiffres, tant que ton compte existe. Les demandes, 24 heures au plus, ou 30 jours pour une image, une voix, une musique ou un clip.
 
 ### Tes accords
 
@@ -104,24 +107,43 @@ Ton message et ton adresse.
 **Pourquoi :** te répondre, c’est notre intérêt légitime.\
 **Combien de temps :** trois ans au plus après notre dernier échange.
 
-## 4. Iris et Claude
+## 4. Iris et l’IA
 
-Iris réfléchit avec Claude, l’IA d’Anthropic. Elle le fait seulement quand tu le lui demandes, de l’une de ces deux façons.
+Iris se sert de l’IA seulement quand tu le lui demandes. Nous n’entraînons aucune IA avec tes données. Voici où part ce que tu lui confies, et ce que chacun peut en faire.
 
-**Avec ton propre abonnement Claude**, dans l’app sur ton Mac. Ce qu’elle doit lire pour répondre part de ton ordinateur vers Anthropic : ta question, des textes de ton projet, parfois des photos. Anthropic les traite selon le contrat et les réglages de ton compte Claude. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles. Nous n’avons pas accès à ton compte Claude.
+### Quand elle réfléchit et écrit
 
-**Avec notre Claude**, compris dans les offres payantes. Ce qu’Iris doit lire part alors de notre service vers Anthropic, en passant par la passerelle IA de Cloudflare : ta question, des textes de ton projet, parfois des photos. Anthropic et Cloudflare sont nos sous-traitants : ils traitent ces données pour nous, seulement pour te répondre, et pas pour entraîner leurs modèles. De chaque demande, nous demandons à Cloudflare de ne garder que la date, le modèle et ce qu’elle a coûté, sans son contenu, avec le numéro de ton compte, sans nom ni adresse, pour qu’aucun compte ne dépasse son budget.
+Iris réfléchit avec Claude, l’IA d’Anthropic, de l’une de ces deux façons.
+
+**Avec notre Claude**, compris dans les offres payantes. Ce qu’Iris doit lire part de notre service vers Anthropic, en passant par la passerelle IA de Cloudflare : ta question, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic et Cloudflare sont nos sous-traitants : ils traitent ces données pour nous, seulement pour te répondre, et pas pour entraîner leurs modèles.
+
+**Avec ton propre abonnement Claude**, dans l’app sur ton Mac, si nous avons ouvert cette option sur ton compte. Ce qu’elle doit lire pour répondre part alors de ton ordinateur vers Anthropic : ta question, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic les traite selon le contrat et les réglages de ton compte Claude. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles. Nous n’avons pas accès à ton compte Claude.
 
 Dans les deux cas, regarde aussi [la politique de confidentialité d’Anthropic](https://www.anthropic.com/legal/privacy). Nous gardons dans ton projet ce qu’Iris a répondu et changé.
 
-Nous n’entraînons aucune IA avec tes données.
+### Quand elle crée une image, une voix, une musique ou un clip
+
+Ta demande part de notre service, en passant par la passerelle IA de Cloudflare, vers l’entreprise qui fait le modèle :
+
+- **Black Forest Labs**, pour les images : ce que l’image doit montrer, le texte qu’elle accompagne, le nom, l’activité et le style de ton projet, et des photos de ton projet : celle à retoucher, ou celles qui montrent le style à suivre, choisies par toi, par Iris ou dans ton identité de marque. [Sa politique de confidentialité](https://bfl.ai/legal/privacy-policy).
+- **ElevenLabs**, pour les voix et les musiques : le texte à dire, ou la description de la musique avec le nom et l’activité de ton projet. Les voix sont les siennes : nous ne copions la voix de personne. [Sa politique de confidentialité](https://elevenlabs.io/privacy-policy).
+- **Lightricks**, pour les clips : la photo à animer et ce qui doit s’y passer. [Sa politique de confidentialité](https://static.lightricks.com/legal/Privacy%20Policy%20-%20LTX%20Platform.pdf).
+
+Black Forest Labs et Lightricks lisent tes photos à une adresse temporaire, qui ne marche plus au bout de deux jours.
+
+**Ce qu’elles peuvent en faire.** Leurs politiques prévoient qu’elles peuvent se servir de ce qu’elles reçoivent, et de ce qu’elles créent, pour améliorer et entraîner leurs modèles. Nous ne pouvons pas te garantir le contraire. Avant de demander une image ou un clip, assure-toi que tu peux leur confier les photos de ton projet : pas de photo d’une personne qui n’est pas d’accord, pas de document confidentiel. Tu peux te servir d’Iris sans jamais créer d’image, de voix, de musique ni de clip.
+
+### Ce que garde la passerelle
+
+De chaque demande que nous payons, nous demandons à Cloudflare de ne garder que la date, le modèle et ce qu’elle a coûté, sans son contenu, avec le numéro de ton compte, sans nom ni adresse, pour qu’aucun compte ne dépasse son budget.
 
 ## 5. Avec qui nous partageons
 
 Nous ne vendons rien à personne. Nous passons par ces prestataires, et chacun ne reçoit que ce dont il a besoin :
 
-- **Cloudflare** héberge le service, sa base de données et tes fichiers, envoie nos e-mails, et fait passer à Anthropic les demandes d’Iris sur notre Claude.
+- **Cloudflare** héberge le service, sa base de données et tes fichiers, envoie nos e-mails, et fait passer les demandes d’Iris que nous payons à l’entreprise qui fait le modèle.
 - **Anthropic**, quand Iris travaille sur notre Claude : il reçoit ce qu’elle doit lire pour répondre (voir l’article 4).
+- **Black Forest Labs, ElevenLabs et Lightricks**, quand tu demandes à Iris une image, une voix, une musique ou un clip : chacun reçoit ta demande et, pour une image ou un clip, les photos qui vont avec (voir l’article 4).
 - **Stripe** s’occupe des paiements et des factures, si tu achètes.
 - **Google**, si tu choisis d’entrer avec ton compte Google.
 - **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis.
@@ -134,7 +156,7 @@ Une autorité peut nous demander des données. Nous ne les donnons que si la loi
 
 La base de données et les fichiers d’Iris sont gardés dans l’Union européenne.
 
-Cloudflare, Stripe, Google et Anthropic sont des groupes américains. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne.
+Cloudflare, Stripe, Google, Anthropic et ElevenLabs sont des groupes américains. Black Forest Labs est établi en Allemagne et aux États-Unis, et Lightricks en Israël. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne. Black Forest Labs, ElevenLabs et Lightricks disent dans leurs politiques encadrer les leurs par cet accord, par ces clauses ou par un autre moyen que l’Union approuve.
 
 Ce que tu envoies à un réseau relié, il le traite selon sa propre politique de confidentialité, parfois hors de l’Union.
 

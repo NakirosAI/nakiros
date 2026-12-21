@@ -47,10 +47,10 @@ Your brand identity, photos, content, schedule, what Iris read on your site when
 
 ### Your conversations with Iris
 
-What you ask her and what she answers. The other members of your project don’t see them.
+What you ask her, what she answers and the files you attach to the conversation: images, PDFs, text files. The other members of your project don’t see them. If you ask Iris to put an attached image in the media library, that copy becomes part of the project: its team can see it.
 
-**Why:** so you can find the conversation again, so our contract.\
-**How long:** as long as the project exists.
+**Why:** so you can find the conversation again and Iris can read your files, so our contract.\
+**How long:** as long as the project exists, or until you delete the conversation: its files go with it. A file you attach but never send is deleted within two days.
 
 ### Your team
 
@@ -68,10 +68,19 @@ The name of your account, the key the network gives us, kept encrypted, and your
 
 ### What you publish
 
-When you publish from Iris to a linked network: the content and its text, the settings you chose (who can see it, what others can do with it, whether it is commercial content), the planned date, then the tracking the network sends back (its ID, its status, its address once published). Just before, Iris asks the network what she needs to show you the right account and the right choices: your name, your profile picture, the settings you can pick. She does not keep that information.
+When you publish from Iris to a linked network, or send a draft there: the content and its text, the settings you chose (who can see it, what others can do with it, whether it is commercial content), the planned date, then the tracking the network sends back (its ID, its status, its address once published). Just before, Iris asks the network what she needs to show you the right account and the right choices: your name, your profile picture, the settings you can pick. She does not keep that information.
 
 **Why:** to publish what you approved, where you asked, and tell you where it stands, so our contract.\
 **How long:** the content, as long as you keep it in your project. The tracking of the post goes with it.
+
+### What you finish on your phone
+
+With “Finir sur mon téléphone” (finish on my phone), Iris prepares the images or the video of a piece of content and gives you a link, to scan with your phone or receive by email. The page it opens shows that content: its images or video, its text, what is left to add (the music, the stickers), its title and the name of the project. Nothing else from your project can be seen there.
+
+The link works for 24 hours, without a password: anyone who has it can open the page and mark the content as published. Keep it to yourself. The email only goes to the address of your account.
+
+**Why:** to let you finish your post in the network’s app, so our contract.\
+**How long:** the video, 24 hours. The images, a little more than a day after your last link or, if the content has a publication date, after that date.
 
 ### Your subscription
 
@@ -115,9 +124,11 @@ Iris uses AI only when you ask her to. We don’t train any AI with your data. H
 
 Iris thinks with Claude, Anthropic’s AI, in one of these two ways.
 
-**With our Claude**, included in the paid plans. What Iris has to read goes from our service to Anthropic, through Cloudflare’s AI gateway: your question, texts from your project, your posts and their figures, sometimes photos. Anthropic and Cloudflare are our processors: they handle this data for us, only to answer you, and not to train their models.
+**With our Claude**, included in the paid plans. What Iris has to read goes from our service to Anthropic, through Cloudflare’s AI gateway: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. Anthropic and Cloudflare are our processors: they handle this data for us, only to answer you, and not to train their models.
 
-**With your own Claude subscription**, in the app on your Mac, if we have opened this option on your account. What she has to read to answer then goes from your computer to Anthropic: your question, texts from your project, your posts and their figures, sometimes photos. Anthropic processes them under the contract and settings of your Claude account. That is where you choose whether your exchanges can help improve their models. We have no access to your Claude account.
+**With your own Claude subscription**, in the app on your Mac, if we have opened this option on your account. What she has to read to answer then goes from your computer to Anthropic: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. Anthropic processes them under the contract and settings of your Claude account. That is where you choose whether your exchanges can help improve their models. We have no access to your Claude account.
+
+**The files you attach.** Of an image, Claude receives a reduced copy. Of a PDF or a text file, it receives what is written in it, or only the beginning if it is long. The files of your latest messages go out again with your next questions, so Iris can come back to them.
 
 Either way, see also [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy). We keep in your project what Iris answered and changed.
 

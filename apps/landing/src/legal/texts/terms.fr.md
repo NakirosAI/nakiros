@@ -36,14 +36,18 @@ Iris s’adresse aux personnes majeures. Si tu l’utilises pour une entreprise 
 
 ## 5. Ce que fait le service
 
-Iris t’aide à préparer ta communication : ton identité, tes photos, tes posts, tes carrousels, tes stories et ton planning. Ce que comprend chaque offre est décrit dans Iris, page Réglages › Abonnement.
+Iris t’aide à préparer ta communication : ton identité, tes photos, tes posts, tes carrousels, tes stories, tes vidéos et ton planning. Ce que comprend chaque offre est décrit dans Iris, page Réglages › Abonnement.
 
-- **Dans ton navigateur**, tu fais tout toi-même. Avec une offre payante, Iris peut aussi y travailler avec toi, sur notre Claude. Le studio est en français.
-- **Dans l’app pour Mac** (macOS 11.3 ou plus récent), Iris travaille avec toi. Elle se sert de ton propre abonnement Claude, que tu prends et paies chez Anthropic, à ses conditions, ou de notre Claude si ton offre le comprend.
+- **Avec le compte gratuit**, tu fais tout toi-même, sans IA.
+- **Avec une offre payante**, Iris travaille avec toi, sur l’IA que nous payons.
 
-**Notre Claude.** Avec une offre payante, Iris peut réfléchir avec le Claude que nous payons, sans que tu aies d’abonnement Claude. Elle ne travaille que quand tu le lui demandes. Chaque mois, ton offre lui donne un budget, et Iris te montre ce qu’il en reste dans Réglages › Iris. Quand il est épuisé, elle attend le mois suivant, ou une recharge. Pendant les 14 jours où tu peux te rétracter, ce budget est réduit, sauf si tu as demandé que ton abonnement commence tout de suite (voir l’article 10 des [conditions générales de vente](/cgv/)). Elle peut aussi faire une pause quand le service est très demandé.
+Tu te sers du studio dans ton navigateur ou dans l’app pour Mac (macOS 11.3 ou plus récent). Il est en français.
 
-Pour te servir de notre Claude, tu dois avoir accepté la dernière version de ces CGU, et la personne à qui le projet appartient aussi.
+**L’IA d’Iris.** Elle réfléchit et écrit avec Claude, l’IA d’Anthropic. Pour créer des images, des voix, des musiques et des clips, elle se sert d’autres modèles, que nomme la [politique de confidentialité](/confidentialite/). Elle ne travaille que quand tu le lui demandes. Chaque mois, ton offre lui donne une limite d’utilisation, et Iris te montre la part utilisée dans Réglages › Iris. Une fois la limite atteinte, elle attend le mois suivant, ou une recharge. Pendant les 14 jours où tu peux te rétracter, cette limite est réduite, sauf si tu as demandé que ton abonnement commence tout de suite (voir l’article 10 des [conditions générales de vente](/cgv/)). Elle peut aussi faire une pause quand le service est très demandé.
+
+Pour qu’Iris travaille sur l’IA que nous payons, tu dois avoir accepté la dernière version de ces CGU, et la personne à qui le projet appartient aussi.
+
+**Ton propre abonnement Claude.** Nous pouvons ouvrir cette option sur certains comptes. Iris se sert alors, dans l’app pour Mac, de l’abonnement que tu prends et paies chez Anthropic, à ses conditions. Cette option ne fait partie d’aucune offre. Si nous devons la retirer, nous te prévenons avant.
 
 Une fonction marquée « bientôt » n’est pas encore là. Ne t’engage pas en comptant dessus.
 
@@ -60,7 +64,7 @@ Sur un réseau où Iris ne le propose pas, c’est toi qui publies.
 
 ## 6. Ce qu’écrit une IA se relit
 
-Iris réfléchit avec une intelligence artificielle. Elle peut se tromper, inventer un chiffre, mal comprendre ton métier, ou écrire quelque chose qui ressemble à un texte existant.
+Iris réfléchit avec une intelligence artificielle. Elle peut se tromper, inventer un chiffre, mal comprendre ton métier, ou faire un texte, une image ou une musique qui ressemble à une œuvre existante.
 
 - Relis toujours, surtout les prix, les dates, les noms et les promesses.
 - Iris ne remplace pas un avocat, un comptable, un médecin ou un autre professionnel.
@@ -71,9 +75,9 @@ Iris réfléchit avec une intelligence artificielle. Elle peut se tromper, inven
 
 Tes textes, tes photos, ton logo et tout ce que tu ajoutes restent à toi. Nous ne revendiquons aucun droit sur ce qu’Iris prépare avec toi. Sache seulement que la loi ne protège pas toujours par le droit d’auteur un contenu fait par une IA.
 
-Pour faire marcher le service, tu nous autorises à enregistrer tes contenus, à les copier, à les afficher, à changer leur format et, quand tu le demandes, à les envoyer au réseau où tu veux les publier. Cette autorisation ne sert qu’à cela, et elle s’arrête quand tu les effaces.
+Pour faire marcher le service, tu nous autorises à enregistrer tes contenus, à les copier, à les afficher, à changer leur format et, quand tu le demandes, à les envoyer au réseau où tu veux les publier ou à l’IA dont Iris se sert pour te répondre. Cette autorisation ne sert qu’à cela, et elle s’arrête quand tu les effaces.
 
-Nous ne nous servons pas de tes contenus pour entraîner une IA, ni pour notre publicité.
+Nous ne nous servons pas de tes contenus pour entraîner une IA, ni pour notre publicité. Les entreprises qui créent les images, les voix, les musiques et les clips peuvent, elles, se servir de ce qu’elles reçoivent pour améliorer leurs modèles (voir l’article 11).
 
 De ton côté, tu confirmes que tu as le droit d’utiliser ce que tu ajoutes : les photos, les musiques, les polices, les textes, et l’image des personnes que l’on reconnaît. Tu ne fais lire à Iris que des sites et des comptes qui sont à toi, ou dont tu as l’accord.
 
@@ -85,7 +89,7 @@ Tu t’engages à ne pas utiliser le service pour :
 - tromper : faux avis, fausse identité, arnaque, promesse que tu sais fausse ;
 - utiliser le travail ou l’image d’une personne sans son accord ;
 - envoyer des messages en masse à des gens qui n’ont rien demandé ;
-- entrer dans le compte d’un autre, contourner les limites ou la sécurité du service, comme le budget de notre Claude, ou le surcharger ;
+- entrer dans le compte d’un autre, contourner les limites ou la sécurité du service, comme la limite d’utilisation d’Iris, ou le surcharger ;
 - revendre l’accès au service, ou le copier pour en faire un autre.
 
 ## 9. Les comptes que tu relies
@@ -109,7 +113,9 @@ Tes contenus peuvent parler d’autres personnes : un client sur une photo, un 
 - **Pour quoi faire.** Nous enregistrons, affichons et préparons ces données uniquement pour faire marcher le service, et seulement sur tes instructions : ce que tu fais et demandes dans Iris.
 - **Qui y accède.** Les rares personnes qui doivent intervenir sont tenues au secret.
 - **Sécurité.** Nous les protégeons comme l’explique la [politique de confidentialité](/confidentialite/).
-- **Nos prestataires.** Tu acceptes ceux que cette politique nomme. Ils ont les mêmes obligations, et nous répondons d’eux. Anthropic, qui fait Claude, ne reçoit ces données que quand Iris travaille sur notre Claude. Nous t’annonçons dans Iris tout nouveau prestataire au moins 30 jours avant, pour que tu puisses t’y opposer ou supprimer ton compte.
+- **Nos prestataires.** Tu acceptes ceux que cette politique nomme, et chacun ne reçoit que ce dont il a besoin. Cloudflare, qui héberge le service, et Anthropic, qui fait Claude, traitent ces données pour nous, avec les mêmes obligations que nous, et nous répondons d’eux. Anthropic ne les reçoit que quand Iris travaille sur l’IA que nous payons.
+- **Les images, les voix, les musiques et les clips.** Les entreprises qui les créent, Black Forest Labs, ElevenLabs et Lightricks, n’ont pas ces mêmes obligations : leurs politiques prévoient qu’elles peuvent se servir de ce qu’elles reçoivent pour améliorer leurs modèles. Rien ne part chez elles tant que tu ne demandes ni image, ni voix, ni musique, ni clip. Avec une demande d’image, Iris peut joindre des photos de ton projet pour en suivre le style. Avant d’en demander, assure-toi que les personnes que l’on reconnaît sur tes photos sont d’accord. Ce que ces entreprises ont déjà reçu suit leurs propres règles, même après la fin de ton compte.
+- **Un nouveau prestataire.** Nous te l’annonçons dans Iris au moins 30 jours avant qu’il reçoive ces données, pour que tu puisses t’y opposer ou supprimer ton compte. S’il ne sert qu’à une nouvelle fonction, nous pouvons à la place te demander ton accord dans Iris avant que tu t’en serves.
 - **De l’aide.** Nous t’aidons à répondre à une personne qui exerce ses droits, et à remplir tes propres obligations.
 - **En cas de fuite.** Nous te prévenons sans attendre après l’avoir découverte.
 - **À la fin.** Nous effaçons ces données avec ton compte.
@@ -153,7 +159,7 @@ Cette adresse est aussi notre point de contact pour les autorités.
 
 ## 17. Si ces règles changent
 
-Pour un changement important, nous te prévenons dans Iris au moins 30 jours avant. Si tu n’es pas d’accord, tu peux supprimer ton compte avant cette date. Quand une nouvelle version ouvre une fonction, comme notre Claude, tu l’acceptes dans Iris avant de t’en servir. Tu peux nous demander les versions précédentes.
+Pour un changement important, nous te prévenons dans Iris au moins 30 jours avant. Si tu n’es pas d’accord, tu peux supprimer ton compte avant cette date. Quand une nouvelle version ouvre une fonction, comme la création d’images, tu l’acceptes dans Iris avant de t’en servir. Tu peux nous demander les versions précédentes.
 
 ## 18. En cas de désaccord
 

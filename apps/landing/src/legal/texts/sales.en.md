@@ -31,19 +31,19 @@ Some rules apply only to a **consumer**: a person buying for themselves, outside
 These are the prices, all taxes included, on the date of this text.
 
 - **Free (Gratuit), €0.** One project, 50 photos, 10 scheduled posts per month. You make your posts yourself, without AI.
-- **Essentiel, €19 per month or €190 per year.** Three projects. Iris on our Claude, within the month’s usage limit.
+- **Essentiel, €19 per month or €190 per year.** Three projects. Iris, within the month’s usage limit.
 - **Pro, €39 per month or €390 per year.** Six projects. Everything in Essentiel, videos, and about twice as much use of Iris.
 - **Top-up, €10 or €25.** It adds use of Iris to a paid plan (section 9).
 
 **Networks.** Every plan, Free included, has the same networks: all those Iris connects to, listed in Settings › Subscription.
 
-**Iris on our Claude.** The paid plans include Iris on the Claude we pay for, within a usage limit each month. This limit is in proportion to what you pay: Pro has about twice as much as Essentiel. We do not promise a number of posts or videos: what Iris does within this limit depends on what you ask her. A video or many rounds of changes use more of it than a text post. Iris shows you the share used, as a percentage, and the date the limit starts again, under Settings › Iris (Réglages › Iris). During the 14-day withdrawal period she has a smaller trial budget, unless you asked for your subscription to start right away (section 10).
+**Iris.** The paid plans include Iris, on the AI we pay for, within a usage limit each month. You have no other subscription to take out. This limit is in proportion to what you pay: Pro has about twice as much as Essentiel. We do not promise a number of posts or videos: what Iris does within this limit depends on what you ask her. An image, some music, a clip or many rounds of changes use more of it than a text post. Iris shows you the share used, as a percentage, and the date the limit starts again, under Settings › Iris (Réglages › Iris). During the 14-day withdrawal period she has a smaller trial budget, unless you asked for your subscription to start right away (section 10).
 
 The details of each plan are in Iris, under Settings › Subscription (Réglages › Abonnement). The price and contents shown when you order are the ones that count.
 
 A feature marked “soon” (« bientôt ») is not part of what you buy today.
 
-These prices do not include your Internet access, your equipment, or the Claude subscription you may have taken out with Anthropic to use Iris with your own Claude, in the Mac app.
+These prices do not include your Internet access or your equipment.
 
 ## 4. Ordering
 
@@ -89,7 +89,7 @@ The current period is not refunded, except where the law or these terms provide 
 
 - The usage limit starts again with each month of your subscription, on the payment day, even if you pay by the year.
 - What you don’t use in a month does not move to the next month.
-- When the month’s limit is reached, Iris on our Claude stops until the limit starts again. The rest of the service still works: the workshop, the media library, publishing. To go on right away, take a top-up or the plan above.
+- When the month’s limit is reached, Iris stops until the limit starts again. The rest of the service still works: the workshop, the media library, publishing. To go on right away, take a top-up or the plan above.
 - A top-up adds use of Iris in proportion to its price: €10 is about half a month of Essentiel; €25, about a month and a third.
 - It is only used once the month’s limit is reached. If you have several, the oldest is used first.
 - It stays valid for 12 months after purchase. After that, whatever is unused is lost.
@@ -110,7 +110,7 @@ We confirm in writing that we received it, with the date and time.
 
 **Your refund.** We refund you within 14 days of receiving your decision, by the same means of payment, at no cost to you.
 
-**If you did not ask to start right away.** We refund everything, even if you have already used your plan or your top-up. That is why, during these 14 days, Iris on our Claude has a reduced trial budget: one dollar of Claude per order.
+**If you did not ask to start right away.** We refund everything, even if you have already used your plan or your top-up. That is why, during these 14 days, Iris has a reduced trial budget: one dollar of AI per order.
 
 **If you asked for your subscription to start right away**, by ticking the box before paying, you can still withdraw within 14 days. You then pay for the part of the service already provided up to your withdrawal, and we refund the rest. That part is the sum of:
 
@@ -121,7 +121,7 @@ We confirm in writing that we received it, with the date and time.
 
 Our acknowledgement of your withdrawal gives you this calculation for your order.
 
-**A top-up** is always refunded in full, even if you used it: that is why, during its 14 days, it adds only one dollar of Claude to your use of Iris.
+**A top-up** is always refunded in full, even if you used it: that is why, during its 14 days, it adds only one dollar of AI to your use of Iris.
 
 ## 11. The legal guarantee of conformity
 

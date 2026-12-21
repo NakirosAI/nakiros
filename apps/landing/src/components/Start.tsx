@@ -2,13 +2,13 @@ import { useI18n } from '@/i18n/I18nProvider';
 import { MAC_APP, SIGN_UP } from '@/lib/links';
 import { Assistant } from './Assistant';
 
-/** The two ways to use Iris today, what each one needs, and what comes next. */
+/** The two ways to use Iris today and what each one costs, then the Mac app. */
 export function Start() {
   const { messages } = useI18n();
   const t = messages.start;
   const ways = [
     { key: 'solo', href: SIGN_UP, ...t.solo },
-    { key: 'iris', href: MAC_APP, ...t.iris },
+    { key: 'iris', href: SIGN_UP, ...t.iris },
   ];
   return (
     <section className="start" id="start">
@@ -28,7 +28,7 @@ export function Start() {
           </article>
         ))}
       </div>
-      <p className="note">{t.soon}</p>
+      <p className="note">{t.mac.text} <a href={MAC_APP}>{t.mac.link}</a></p>
     </section>
   );
 }

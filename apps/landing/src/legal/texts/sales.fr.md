@@ -31,19 +31,19 @@ Certaines règles ne valent que pour un **consommateur** : une personne qui ach
 Voici les prix, toutes taxes comprises, à la date de ce texte.
 
 - **Gratuit, 0 €.** Un projet, 50 photos, 10 publications programmées par mois. Tu fais tes posts toi-même, sans IA.
-- **Essentiel, 19 € par mois ou 190 € par an.** Trois projets. Iris sur notre Claude, dans la limite d’utilisation du mois.
+- **Essentiel, 19 € par mois ou 190 € par an.** Trois projets. Iris, dans la limite d’utilisation du mois.
 - **Pro, 39 € par mois ou 390 € par an.** Six projets. Tout l’Essentiel, les vidéos, et environ deux fois plus d’utilisation d’Iris.
 - **Recharge, 10 € ou 25 €.** Elle ajoute de l’utilisation d’Iris à une offre payante (article 9).
 
 **Les réseaux.** Toutes les offres, Gratuit compris, ont les mêmes réseaux : tous ceux qu’Iris relie, listés dans Réglages › Abonnement.
 
-**Iris sur notre Claude.** Les offres payantes comprennent Iris sur le Claude que nous payons, dans une limite d’utilisation chaque mois. Cette limite est en proportion de ce que tu paies : le Pro en a environ deux fois plus que l’Essentiel. Nous ne promettons pas un nombre de posts ou de vidéos : ce qu’Iris fait dans cette limite dépend de ce que tu lui demandes. Une vidéo ou beaucoup de retours en utilisent plus qu’un post texte. Iris te montre dans Réglages › Iris la part utilisée, en pourcentage, et la date où la limite repart. Pendant les 14 jours de rétractation, elle a un budget d’essai réduit, sauf si tu as demandé que ton abonnement commence tout de suite (article 10).
+**Iris.** Les offres payantes comprennent Iris, sur l’IA que nous payons, dans une limite d’utilisation chaque mois. Tu n’as aucun autre abonnement à prendre. Cette limite est en proportion de ce que tu paies : le Pro en a environ deux fois plus que l’Essentiel. Nous ne promettons pas un nombre de posts ou de vidéos : ce qu’Iris fait dans cette limite dépend de ce que tu lui demandes. Une image, une musique, un clip ou beaucoup de retours en utilisent plus qu’un post texte. Iris te montre dans Réglages › Iris la part utilisée, en pourcentage, et la date où la limite repart. Pendant les 14 jours de rétractation, elle a un budget d’essai réduit, sauf si tu as demandé que ton abonnement commence tout de suite (article 10).
 
 Le détail de chaque offre est dans Iris, page Réglages › Abonnement. Le prix et le contenu montrés au moment où tu commandes sont ceux qui comptent.
 
 Une fonction marquée « bientôt » ne fait pas partie de ce que tu achètes aujourd’hui.
 
-Ces prix ne comprennent ni ton accès à Internet, ni ton matériel, ni l’abonnement Claude que tu peux avoir pris chez Anthropic pour te servir d’Iris avec ton propre Claude, dans l’app pour Mac.
+Ces prix ne comprennent ni ton accès à Internet, ni ton matériel.
 
 ## 4. Commander
 
@@ -89,7 +89,7 @@ La période entamée n’est pas remboursée, sauf quand la loi ou ces CGV le pr
 
 - La limite d’utilisation repart à chaque mois d’abonnement, le jour du paiement, même si tu paies à l’année.
 - Ce que tu n’utilises pas dans le mois ne passe pas au mois suivant.
-- Quand la limite du mois est atteinte, Iris sur notre Claude s’arrête jusqu’à ce que la limite reparte. Le reste du service marche : l’atelier, la médiathèque, la publication. Pour continuer tout de suite, prends une recharge ou l’offre au-dessus.
+- Quand la limite du mois est atteinte, Iris s’arrête jusqu’à ce que la limite reparte. Le reste du service marche : l’atelier, la médiathèque, la publication. Pour continuer tout de suite, prends une recharge ou l’offre au-dessus.
 - Une recharge ajoute de l’utilisation d’Iris en proportion de son prix : 10 €, c’est environ la moitié d’un mois d’Essentiel ; 25 €, environ un mois et un tiers.
 - Elle ne sert qu’une fois la limite du mois atteinte. Si tu en as plusieurs, la plus ancienne sert d’abord.
 - Elle reste valable 12 mois après l’achat. Après, ce qui n’a pas servi est perdu.
@@ -110,7 +110,7 @@ Nous te confirmons la réception par écrit, avec la date et l’heure.
 
 **Ton remboursement.** Nous te remboursons au plus tard 14 jours après avoir reçu ta décision, par le même moyen de paiement, sans frais pour toi.
 
-**Si tu n’as pas demandé à commencer tout de suite.** Nous te remboursons tout, même si tu as déjà utilisé ton offre ou ta recharge. C’est pourquoi, pendant ces 14 jours, Iris sur notre Claude a un budget d’essai réduit : un dollar de Claude par commande.
+**Si tu n’as pas demandé à commencer tout de suite.** Nous te remboursons tout, même si tu as déjà utilisé ton offre ou ta recharge. C’est pourquoi, pendant ces 14 jours, Iris a un budget d’essai réduit : un dollar d’IA par commande.
 
 **Si tu as demandé que ton abonnement commence tout de suite**, en cochant la case avant de payer, tu peux quand même te rétracter pendant 14 jours. Tu paies alors la part du service déjà fournie jusqu’à ta rétractation, et nous te remboursons le reste. Cette part est la somme de :
 
@@ -121,7 +121,7 @@ Nous te confirmons la réception par écrit, avec la date et l’heure.
 
 Notre accusé de réception de ta rétractation te donne ce calcul pour ta commande.
 
-**Une recharge** se rembourse toujours en entier, même si tu t’en es servi : c’est pourquoi, pendant ses 14 jours, elle n’ajoute qu’un dollar de Claude à l’utilisation d’Iris.
+**Une recharge** se rembourse toujours en entier, même si tu t’en es servi : c’est pourquoi, pendant ses 14 jours, elle n’ajoute qu’un dollar d’IA à l’utilisation d’Iris.
 
 ## 11. La garantie légale de conformité
 

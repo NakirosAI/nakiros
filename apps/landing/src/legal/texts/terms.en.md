@@ -36,14 +36,18 @@ Iris is for adults. If you use it for a company or an association, you confirm t
 
 ## 5. What the service does
 
-Iris helps you prepare your communication: your identity, photos, posts, carousels, stories and schedule. What each plan includes is described in Iris, under Settings › Subscription (Réglages › Abonnement).
+Iris helps you prepare your communication: your identity, photos, posts, carousels, stories, videos and schedule. What each plan includes is described in Iris, under Settings › Subscription (Réglages › Abonnement).
 
-- **In your browser**, you do everything yourself. With a paid plan, Iris can also work with you there, on our Claude. The studio is in French.
-- **In the Mac app** (macOS 11.3 or later), Iris works with you. She uses your own Claude subscription, which you take out with Anthropic and pay to them, on their terms, or our Claude if your plan includes it.
+- **With the free account**, you do everything yourself, without AI.
+- **With a paid plan**, Iris works with you, on the AI we pay for.
 
-**Our Claude.** With a paid plan, Iris can think with the Claude we pay for, without you having a Claude subscription. She only works when you ask her to. Each month your plan gives her a budget, and Iris shows you what is left of it under Settings › Iris (Réglages › Iris). Once it is used up, she waits for the next month, or for a top-up. During the 14 days in which you can withdraw, this budget is smaller, unless you asked for your subscription to start right away (see section 10 of the [terms of sale](/cgv/)). She may also pause when the service is very busy.
+You use the studio in your browser or in the Mac app (macOS 11.3 or later). It is in French.
 
-To use our Claude, you must have accepted the latest version of these Terms, and so must the person who owns the project.
+**Iris’s AI.** She thinks and writes with Claude, Anthropic’s AI. To create images, voices, music and clips, she uses other models, named in the [privacy policy](/en/privacy/). She only works when you ask her to. Each month your plan gives her a usage limit, and Iris shows you the share used under Settings › Iris (Réglages › Iris). Once the limit is reached, she waits for the next month, or for a top-up. During the 14 days in which you can withdraw, this limit is smaller, unless you asked for your subscription to start right away (see section 10 of the [terms of sale](/cgv/)). She may also pause when the service is very busy.
+
+For Iris to work on the AI we pay for, you must have accepted the latest version of these Terms, and so must the person who owns the project.
+
+**Your own Claude subscription.** We may open this option on some accounts. Iris then uses, in the Mac app, the subscription you take out with Anthropic and pay to them, on their terms. This option is not part of any plan. If we have to remove it, we tell you beforehand.
 
 A feature marked “soon” (« bientôt ») is not there yet. Don’t count on it when you commit.
 
@@ -60,7 +64,7 @@ On a network where Iris doesn’t offer this, you do the publishing.
 
 ## 6. Read what an AI writes
 
-Iris thinks with artificial intelligence. She can be wrong, invent a figure, misunderstand your trade, or write something close to an existing text.
+Iris thinks with artificial intelligence. She can be wrong, invent a figure, misunderstand your trade, or make a text, an image or some music close to an existing work.
 
 - Always check, above all prices, dates, names and promises.
 - Iris does not replace a lawyer, an accountant, a doctor or any other professional.
@@ -71,9 +75,9 @@ Iris thinks with artificial intelligence. She can be wrong, invent a figure, mis
 
 Your texts, photos, logo and everything else you add stay yours. We claim no rights over what Iris prepares with you. Just know that copyright law does not always protect content made by an AI.
 
-To run the service, you allow us to store your content, copy it, display it, change its format and, when you ask, send it to the network where you want to publish it. This permission is for that only, and it ends when you delete the content.
+To run the service, you allow us to store your content, copy it, display it, change its format and, when you ask, send it to the network where you want to publish it or to the AI Iris uses to answer you. This permission is for that only, and it ends when you delete the content.
 
-We don’t use your content to train an AI, or for our own advertising.
+We don’t use your content to train an AI, or for our own advertising. The companies that create the images, voices, music and clips, however, may use what they receive to improve their models (see section 11).
 
 For your part, you confirm that you have the right to use what you add: photos, music, fonts, texts, and the image of people who can be recognised. You only ask Iris to read sites and accounts that are yours, or that you have permission to use.
 
@@ -85,7 +89,7 @@ You agree not to use the service to:
 - mislead people: fake reviews, false identity, scams, promises you know to be untrue;
 - use someone’s work or image without their consent;
 - send bulk messages to people who did not ask for them;
-- get into someone else’s account, get around the service’s limits or security, such as the budget of our Claude, or overload it;
+- get into someone else’s account, get around the service’s limits or security, such as Iris’s usage limit, or overload it;
 - resell access to the service, or copy it to build another one.
 
 ## 9. The accounts you link
@@ -109,7 +113,9 @@ Your content may be about other people: a customer in a photo, someone on your t
 - **Purpose.** We store, display and prepare this data only to run the service, and only on your instructions: what you do and ask for in Iris.
 - **Access.** The few people who may need to step in are bound to secrecy.
 - **Security.** We protect it as described in the [privacy policy](/en/privacy/).
-- **Our providers.** You accept those named in that policy. They have the same duties, and we answer for them. Anthropic, who makes Claude, receives this data only when Iris works on our Claude. We announce any new provider in Iris at least 30 days ahead, so you can object or delete your account.
+- **Our providers.** You accept those named in that policy, and each one receives only what it needs. Cloudflare, who hosts the service, and Anthropic, who makes Claude, process this data for us, with the same duties as ours, and we answer for them. Anthropic receives it only when Iris works on the AI we pay for.
+- **Images, voices, music and clips.** The companies that create them, Black Forest Labs, ElevenLabs and Lightricks, do not have these same duties: their policies say they may use what they receive to improve their models. Nothing goes to them as long as you ask for no image, voice, music or clip. With a request for an image, Iris may attach photos from your project to follow their style. Before asking for one, make sure the people who can be recognised in your photos agree. What these companies have already received follows their own rules, even after your account ends.
+- **A new provider.** We announce it in Iris at least 30 days before it receives this data, so you can object or delete your account. If it only serves a new feature, we may instead ask for your agreement in Iris before you use that feature.
 - **Help.** We help you answer a person who uses their rights, and meet your own duties.
 - **If there is a leak.** We tell you without delay once we have found it.
 - **At the end.** We delete this data along with your account.
@@ -153,7 +159,7 @@ This address is also our contact point for the authorities.
 
 ## 17. If these rules change
 
-For an important change, we tell you in Iris at least 30 days ahead. If you don’t agree, you can delete your account before that date. When a new version opens a feature, such as our Claude, you accept it in Iris before using it. You can ask us for earlier versions.
+For an important change, we tell you in Iris at least 30 days ahead. If you don’t agree, you can delete your account before that date. When a new version opens a feature, such as creating images, you accept it in Iris before using it. You can ask us for earlier versions.
 
 ## 18. If we disagree
 

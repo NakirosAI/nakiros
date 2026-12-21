@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nakiros: assistants who each have a job",
-    "description": "Iris reads your website, asks the right questions and prepares posts with you that nobody else could sign. She’s here, and she’s free. Hestia, Hephaestus and Apollo are on their way.",
+    "description": "Iris reads your website, asks the right questions and prepares posts with you that nobody else could sign. The account is free, and Iris works with you from €19 a month.",
     "ogAlt": "Iris, the Nakiros assistant, and her wake of light"
   },
   "nav": {
@@ -24,7 +24,7 @@
     "lead": "She reads your website, asks you the right questions, and prepares posts with you that nobody else could sign.",
     "cta": "Create my free account",
     "app": "Download the Mac app",
-    "note": "Free, no credit card. The studio is in French for now.",
+    "note": "Free account, no credit card. With Iris, from €19 a month. The studio is in French for now.",
     "hello": "Hi, I’m Iris. So, what do you do?",
     "other": "Something else",
     "poke": "Make Iris react",
@@ -138,7 +138,7 @@
     },
     "write": {
       "title": "She writes and designs with you",
-      "text": "Carousels, stories, images and text posts. You ask, you see the result, and every change can be undone.",
+      "text": "Carousels, stories, images, videos and text posts. You ask, you see the result, and every change can be undone.",
       "ask": "Shorter. And keep the bag.",
       "done": "Done, in four words.",
       "before": "Here, a lot of our clients show up with the bag.",
@@ -166,7 +166,7 @@
       "fix": "Rye bread, two days in the making."
     },
     "soonTitle": "Not there yet",
-    "soon": "Automatic publishing, videos and AI-drawn images are on their way. Until then you do the publishing, and nothing goes out without you."
+    "soon": "Publishing at the planned time on all your networks. LinkedIn is open, the others follow one by one. Until then you do the publishing there, and nothing goes out without you."
   },
   "family": {
     "title": "She won’t be alone for long.",
@@ -195,9 +195,9 @@
     "origin": "Nakiros is nakama, companion in Japanese, and kairos, the right moment in Greek."
   },
   "start": {
-    "title": "Today, it’s free.",
+    "title": "Without AI, it’s free. With Iris, from €19 a month.",
     "solo": {
-      "title": "In your browser",
+      "title": "The free account",
       "text": "Your identity, the editors, your media library and your calendar, in full. You do everything yourself, without AI.",
       "facts": [
         "One brand, fifty photos",
@@ -206,15 +206,19 @@
       "cta": "Create my free account"
     },
     "iris": {
-      "title": "With Iris, on your Mac",
-      "text": "She works with your own Claude subscription, from the desktop app. You pay us nothing on top.",
+      "title": "With Iris",
+      "text": "She reads, writes and creates with you: posts, images, and videos with the Pro plan. It’s all included, within a usage limit each month.",
       "facts": [
-        "A paid Claude subscription",
-        "macOS 11.3 or later"
+        "From €19 a month, no commitment",
+        "No other subscription to take out",
+        "In your browser, nothing to install"
       ],
-      "cta": "Download the Mac app"
+      "cta": "Start with Iris"
     },
-    "soon": "No Claude subscription: Iris from €19 a month, nothing to install."
+    "mac": {
+      "text": "Prefer an app? Iris also exists for Mac, from macOS 11.3.",
+      "link": "Download the Mac app"
+    }
   },
   "faq": {
     "title": "You’re probably wondering",
@@ -233,19 +237,19 @@
       },
       {
         "q": "Does she publish for me?",
-        "a": "No. She prepares, you review, and you publish yourself. Automatic publishing will come later, and it will always need your approval."
+        "a": "Only with your approval. On LinkedIn, she publishes the posts you approved at the planned time. The other networks are opening one by one: until then you publish there yourself, and she reminds you."
       },
       {
         "q": "Do I need a Claude subscription?",
-        "a": "No. Iris thinks with Claude, the AI made by Anthropic. With Essentiel or Pro, from €19 a month, she uses the Claude we pay for. If you already have a Claude subscription, she can also use yours, in the Mac app."
+        "a": "No. Iris is included in Essentiel and Pro, from €19 a month: there is nothing else to pay for. With the free account, you do everything yourself, without AI."
       },
       {
         "q": "I’m on Windows, or on my phone.",
-        "a": "The studio opens in any recent browser, and you can do everything by hand there. To talk with Iris you need the app, which is Mac-only for the moment."
+        "a": "The studio opens in any recent browser, and Iris works with you there if your plan includes her. For the editors, a computer is still more comfortable than a phone."
       },
       {
         "q": "Where is my content kept?",
-        "a": "In the European Union. What you ask Iris goes through your own Claude account."
+        "a": "In the European Union. What Iris has to read to do what you ask goes through the AIs she uses, sometimes outside the Union: the privacy policy names them all."
       },
       {
         "q": "I used Nakiros for Claude Code. What happens to it?",
@@ -258,7 +262,7 @@
     "asleep": "Zzz…",
     "awake": "So, what do you do?",
     "cta": "Answer her",
-    "note": "Free, no credit card."
+    "note": "Free account, no credit card. With Iris, from €19 a month."
   },
   "footer": {
     "line": "Assistants who each have a job.",

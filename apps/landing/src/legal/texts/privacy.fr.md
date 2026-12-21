@@ -125,13 +125,13 @@ Dans les deux cas, regarde aussi [la politique de confidentialité d’Anthropic
 
 Ta demande part de notre service, en passant par la passerelle IA de Cloudflare, vers l’entreprise qui fait le modèle :
 
-- **Black Forest Labs**, pour les images : ce que l’image doit montrer, le texte qu’elle accompagne, le nom, l’activité et le style de ton projet, et des photos de ton projet : celle à retoucher, ou celles qui montrent le style à suivre, choisies par toi, par Iris ou dans ton identité de marque. [Sa politique de confidentialité](https://bfl.ai/legal/privacy-policy).
+- **OpenAI**, pour les images : ce que l’image doit montrer, le texte qu’elle accompagne, le nom, l’activité et le style de ton projet, et des photos de ton projet : celle à retoucher, ou celles qui montrent le style à suivre, choisies par toi, par Iris ou dans ton identité de marque. [Ce qu’il fait des données](https://developers.openai.com/api/docs/guides/your-data) et [sa politique de confidentialité](https://openai.com/policies/eu-privacy-policy/).
 - **ElevenLabs**, pour les voix et les musiques : le texte à dire, ou la description de la musique avec le nom et l’activité de ton projet. Les voix sont les siennes : nous ne copions la voix de personne. [Sa politique de confidentialité](https://elevenlabs.io/privacy-policy).
 - **Lightricks**, pour les clips : la photo à animer et ce qui doit s’y passer. [Sa politique de confidentialité](https://static.lightricks.com/legal/Privacy%20Policy%20-%20LTX%20Platform.pdf).
 
-Black Forest Labs et Lightricks lisent tes photos à une adresse temporaire, qui ne marche plus au bout de deux jours.
+OpenAI reçoit tes photos avec la demande. Lightricks les lit à une adresse temporaire, qui ne marche plus au bout de deux jours.
 
-**Ce qu’elles peuvent en faire.** Leurs politiques prévoient qu’elles peuvent se servir de ce qu’elles reçoivent, et de ce qu’elles créent, pour améliorer et entraîner leurs modèles. Nous ne pouvons pas te garantir le contraire. Avant de demander une image ou un clip, assure-toi que tu peux leur confier les photos de ton projet : pas de photo d’une personne qui n’est pas d’accord, pas de document confidentiel. Tu peux te servir d’Iris sans jamais créer d’image, de voix, de musique ni de clip.
+**Ce qu’elles peuvent en faire.** OpenAI dit ne pas entraîner ses modèles avec ce qu’il reçoit ainsi. Il en garde une trace 30 jours au plus, pour repérer les abus, sauf si la loi ou la sécurité demande plus. ElevenLabs et Lightricks prévoient dans leurs politiques qu’elles peuvent se servir de ce qu’elles reçoivent, et de ce qu’elles créent, pour améliorer et entraîner leurs modèles. Nous ne pouvons pas te garantir le contraire. Avant de demander une image ou un clip, assure-toi que tu peux leur confier les photos de ton projet : pas de photo d’une personne qui n’est pas d’accord, pas de document confidentiel. Tu peux te servir d’Iris sans jamais créer d’image, de voix, de musique ni de clip.
 
 ### Ce que garde la passerelle
 
@@ -143,7 +143,7 @@ Nous ne vendons rien à personne. Nous passons par ces prestataires, et chacun n
 
 - **Cloudflare** héberge le service, sa base de données et tes fichiers, envoie nos e-mails, et fait passer les demandes d’Iris que nous payons à l’entreprise qui fait le modèle.
 - **Anthropic**, quand Iris travaille sur notre Claude : il reçoit ce qu’elle doit lire pour répondre (voir l’article 4).
-- **Black Forest Labs, ElevenLabs et Lightricks**, quand tu demandes à Iris une image, une voix, une musique ou un clip : chacun reçoit ta demande et, pour une image ou un clip, les photos qui vont avec (voir l’article 4).
+- **OpenAI, ElevenLabs et Lightricks**, quand tu demandes à Iris une image, une voix, une musique ou un clip : chacun reçoit ta demande et, pour une image ou un clip, les photos qui vont avec (voir l’article 4).
 - **Stripe** s’occupe des paiements et des factures, si tu achètes.
 - **Google**, si tu choisis d’entrer avec ton compte Google.
 - **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis.
@@ -156,7 +156,7 @@ Une autorité peut nous demander des données. Nous ne les donnons que si la loi
 
 La base de données et les fichiers d’Iris sont gardés dans l’Union européenne.
 
-Cloudflare, Stripe, Google, Anthropic et ElevenLabs sont des groupes américains. Black Forest Labs est établi en Allemagne et aux États-Unis, et Lightricks en Israël. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne. Black Forest Labs, ElevenLabs et Lightricks disent dans leurs politiques encadrer les leurs par cet accord, par ces clauses ou par un autre moyen que l’Union approuve.
+Cloudflare, Stripe, Google, Anthropic, OpenAI et ElevenLabs sont des groupes américains. Lightricks est établi en Israël. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne. OpenAI, ElevenLabs et Lightricks disent dans leurs politiques encadrer les leurs par cet accord, par ces clauses ou par un autre moyen que l’Union approuve.
 
 Ce que tu envoies à un réseau relié, il le traite selon sa propre politique de confidentialité, parfois hors de l’Union.
 

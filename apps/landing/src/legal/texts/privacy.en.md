@@ -125,13 +125,13 @@ Either way, see also [Anthropic’s privacy policy](https://www.anthropic.com/le
 
 Your request goes from our service, through Cloudflare’s AI gateway, to the company that makes the model:
 
-- **Black Forest Labs**, for images: what the image should show, the text it goes with, the name, line of business and style of your project, and photos from your project: the one to retouch, or those that show the style to follow, chosen by you, by Iris or in your brand identity. [Its privacy policy](https://bfl.ai/legal/privacy-policy).
+- **OpenAI**, for images: what the image should show, the text it goes with, the name, line of business and style of your project, and photos from your project: the one to retouch, or those that show the style to follow, chosen by you, by Iris or in your brand identity. [What it does with data](https://developers.openai.com/api/docs/guides/your-data) and [its privacy policy](https://openai.com/policies/eu-privacy-policy/).
 - **ElevenLabs**, for voices and music: the text to say, or the description of the music with the name and line of business of your project. The voices are its own: we don’t copy anyone’s voice. [Its privacy policy](https://elevenlabs.io/privacy-policy).
 - **Lightricks**, for clips: the photo to animate and what should happen in it. [Its privacy policy](https://static.lightricks.com/legal/Privacy%20Policy%20-%20LTX%20Platform.pdf).
 
-Black Forest Labs and Lightricks read your photos at a temporary address, which stops working within two days.
+OpenAI receives your photos with the request. Lightricks reads them at a temporary address, which stops working within two days.
 
-**What they may do with it.** Their policies say they may use what they receive, and what they create, to improve and train their models. We can’t promise you otherwise. Before asking for an image or a clip, make sure you can entrust them with the photos in your project: no photo of someone who hasn’t agreed, no confidential document. You can use Iris without ever creating an image, a voice, some music or a clip.
+**What they may do with it.** OpenAI says it does not train its models on what it receives this way. It keeps a record for 30 days at most, to spot abuse, unless the law or safety calls for longer. ElevenLabs and Lightricks say in their policies that they may use what they receive, and what they create, to improve and train their models. We can’t promise you otherwise. Before asking for an image or a clip, make sure you can entrust them with the photos in your project: no photo of someone who hasn’t agreed, no confidential document. You can use Iris without ever creating an image, a voice, some music or a clip.
 
 ### What the gateway keeps
 
@@ -143,7 +143,7 @@ We sell nothing to anyone. We rely on these providers, and each one gets only wh
 
 - **Cloudflare** hosts the service, its database and your files, sends our emails, and passes the Iris requests we pay for to the company that makes the model.
 - **Anthropic**, when Iris works on our Claude: it receives what she has to read to answer (see section 4).
-- **Black Forest Labs, ElevenLabs and Lightricks**, when you ask Iris for an image, a voice, some music or a clip: each one receives your request and, for an image or a clip, the photos that go with it (see section 4).
+- **OpenAI, ElevenLabs and Lightricks**, when you ask Iris for an image, a voice, some music or a clip: each one receives your request and, for an image or a clip, the photos that go with it (see section 4).
 - **Stripe** handles payments and invoices, if you buy something.
 - **Google**, if you choose to sign in with your Google account.
 - **Meta, TikTok, YouTube or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose.
@@ -156,7 +156,7 @@ An authority may ask us for data. We only give it if the law requires it.
 
 Iris’s database and files are kept in the European Union.
 
-Cloudflare, Stripe, Google, Anthropic and ElevenLabs are American groups. Black Forest Labs is established in Germany and the United States, and Lightricks in Israel. Some data may therefore be processed outside the Union. These transfers are covered by the data protection agreement between the European Union and the United States, or by the European Commission’s standard clauses. Black Forest Labs, ElevenLabs and Lightricks say in their policies that theirs are covered by this agreement, by these clauses or by another means the Union approves.
+Cloudflare, Stripe, Google, Anthropic, OpenAI and ElevenLabs are American groups. Lightricks is established in Israel. Some data may therefore be processed outside the Union. These transfers are covered by the data protection agreement between the European Union and the United States, or by the European Commission’s standard clauses. OpenAI, ElevenLabs and Lightricks say in their policies that theirs are covered by this agreement, by these clauses or by another means the Union approves.
 
 What you send to a linked network is processed under that network’s own privacy policy, sometimes outside the Union.
 

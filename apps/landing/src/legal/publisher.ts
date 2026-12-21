@@ -26,7 +26,7 @@ export type Fact = keyof typeof PUBLISHER;
  * Day each legal text last changed. Set by hand, with the text. The terms of sale carry
  * their own day: it is the version Iris records when someone accepts them.
  */
-export const UPDATED: Record<LegalId, string> = { notice: '2026-12-20', terms: '2026-12-22', privacy: '2026-12-21', sales: '2026-12-22' };
+export const UPDATED: Record<LegalId, string> = { notice: '2026-12-20', terms: '2026-12-23', privacy: '2026-12-23', sales: '2026-12-22' };
 
 /** The facts still missing. The texts must not go live while there is one. */
 export const blanks = (): Fact[] => (Object.keys(PUBLISHER) as Fact[]).filter((k) => PUBLISHER[k] === null);

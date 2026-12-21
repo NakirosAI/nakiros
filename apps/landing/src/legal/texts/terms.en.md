@@ -77,7 +77,7 @@ Your texts, photos, logo and everything else you add stay yours. We claim no rig
 
 To run the service, you allow us to store your content, copy it, display it, change its format and, when you ask, send it to the network where you want to publish it or to the AI Iris uses to answer you. This permission is for that only, and it ends when you delete the content.
 
-We don’t use your content to train an AI, or for our own advertising. The companies that create the images, voices, music and clips, however, may use what they receive to improve their models (see section 11).
+We don’t use your content to train an AI, or for our own advertising. The companies that create the voices, music and clips, however, may use what they receive to improve their models (see section 11).
 
 For your part, you confirm that you have the right to use what you add: photos, music, fonts, texts, and the image of people who can be recognised. You only ask Iris to read sites and accounts that are yours, or that you have permission to use.
 
@@ -114,7 +114,7 @@ Your content may be about other people: a customer in a photo, someone on your t
 - **Access.** The few people who may need to step in are bound to secrecy.
 - **Security.** We protect it as described in the [privacy policy](/en/privacy/).
 - **Our providers.** You accept those named in that policy, and each one receives only what it needs. Cloudflare, who hosts the service, and Anthropic, who makes Claude, process this data for us, with the same duties as ours, and we answer for them. Anthropic receives it only when Iris works on the AI we pay for.
-- **Images, voices, music and clips.** The companies that create them, Black Forest Labs, ElevenLabs and Lightricks, do not have these same duties: their policies say they may use what they receive to improve their models. Nothing goes to them as long as you ask for no image, voice, music or clip. With a request for an image, Iris may attach photos from your project to follow their style. Before asking for one, make sure the people who can be recognised in your photos agree. What these companies have already received follows their own rules, even after your account ends.
+- **Images, voices, music and clips.** The companies that create them, OpenAI, ElevenLabs and Lightricks, do not have these same duties. The policies of ElevenLabs and Lightricks say they may use what they receive to improve their models. OpenAI says it does not train its own on what it receives this way. Nothing goes to them as long as you ask for no image, voice, music or clip. With a request for an image, Iris may attach photos from your project to follow their style. Before asking for one, make sure the people who can be recognised in your photos agree. What these companies have already received follows their own rules, even after your account ends.
 - **A new provider.** We announce it in Iris at least 30 days before it receives this data, so you can object or delete your account. If it only serves a new feature, we may instead ask for your agreement in Iris before you use that feature.
 - **Help.** We help you answer a person who uses their rights, and meet your own duties.
 - **If there is a leak.** We tell you without delay once we have found it.

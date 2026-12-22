@@ -64,8 +64,10 @@ L’adresse e-mail des personnes que tu invites et leur rôle.
 
 Le nom de ton compte, la clé que le réseau nous donne, gardée chiffrée, et tes posts avec leurs chiffres.
 
+Sur Instagram et Facebook, nous lisons aussi les commentaires sous tes posts récents : leur texte, le nom de qui les a écrits et leur date. Ils servent à te les montrer et à t’aider à y répondre.
+
 **Pourquoi :** t’aider à faire le point, quand tu l’as choisi.\
-**Combien de temps :** les posts et les chiffres, 30 jours au plus. La clé, jusqu’à ce que tu délies le compte.
+**Combien de temps :** les posts et les chiffres, 30 jours au plus. Les commentaires, 60 jours au plus. La clé, jusqu’à ce que tu délies le compte.
 
 ### Ton Claude et ton ChatGPT reliés
 
@@ -149,6 +151,8 @@ Iris réfléchit de l’une de ces deux façons.
 
 **Les fichiers que tu joins.** D’une image, l’IA reçoit une copie réduite. D’un PDF ou d’un texte, elle reçoit ce qui y est écrit, ou seulement le début si c’est long. Les fichiers de tes derniers messages repartent avec tes questions suivantes, pour qu’Iris puisse y revenir.
 
+Quand tu lui demandes une réponse à un commentaire, Iris lit le commentaire, le nom de son auteur et le post.
+
 Regarde aussi [la politique de confidentialité d’Anthropic](https://www.anthropic.com/legal/privacy) et [celle d’OpenAI](https://openai.com/policies/eu-privacy-policy/). Nous gardons dans ton projet ce qu’Iris a répondu et changé.
 
 ### Quand ton Claude ou ton ChatGPT travaille dans tes projets
@@ -186,7 +190,7 @@ Nous ne vendons rien à personne. Nous passons par ces prestataires, et chacun n
 - **Anthropic ou OpenAI, avec ton propre compte chez eux**, si tu y fais travailler Iris ou si tu relies ton Claude ou ton ChatGPT : ils reçoivent ce qu’il faut lire pour faire ce que tu demandes (voir l’article 4).
 - **Stripe** s’occupe des paiements et des factures, si tu achètes.
 - **Google**, si tu choisis d’entrer avec ton compte Google.
-- **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis.
+- **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis. Quand tu réponds à un commentaire, Meta reçoit ta réponse.
 
 De notre côté, l’outil de gestion montre l’état des comptes et des chiffres, jamais tes contenus. Nous ne regardons un projet que si tu nous le demandes, ou si la loi nous y oblige.
 

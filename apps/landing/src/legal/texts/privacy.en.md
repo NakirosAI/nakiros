@@ -64,8 +64,10 @@ The email addresses of the people you invite, and their role.
 
 The name of your account, the key the network gives us, kept encrypted, and your posts with their figures.
 
+On Instagram and Facebook, we also read the comments under your recent posts: their text, the name of whoever wrote them and their date. We use them to show them to you and help you reply.
+
 **Why:** to help you take stock, when you chose it.\
-**How long:** posts and figures, 30 days at most. The key, until you unlink the account.
+**How long:** posts and figures, 30 days at most. Comments, 60 days at most. The key, until you unlink the account.
 
 ### Your connected Claude and ChatGPT
 
@@ -149,6 +151,8 @@ Iris thinks in one of these two ways.
 
 **The files you attach.** Of an image, the AI receives a reduced copy. Of a PDF or a text file, it receives what is written in it, or only the beginning if it is long. The files of your latest messages go out again with your next questions, so Iris can come back to them.
 
+When you ask her for a reply to a comment, Iris reads the comment, its author’s name and the post.
+
 See also [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy) and [OpenAI’s](https://openai.com/policies/eu-privacy-policy/). We keep in your project what Iris answered and changed.
 
 ### When your Claude or your ChatGPT works in your projects
@@ -186,7 +190,7 @@ We sell nothing to anyone. We rely on these providers, and each one gets only wh
 - **Anthropic or OpenAI, with your own account there**, if you have Iris work on it or if you connect your Claude or your ChatGPT: they receive what must be read to do what you ask (see section 4).
 - **Stripe** handles payments and invoices, if you buy something.
 - **Google**, if you choose to sign in with your Google account.
-- **Meta, TikTok, YouTube or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose.
+- **Meta, TikTok, YouTube or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose. When you reply to a comment, Meta receives your reply.
 
 On our side, the management tool shows the state of accounts and figures, never your content. We only look at a project if you ask us to, or if the law requires it.
 

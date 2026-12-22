@@ -16,9 +16,9 @@ This text covers nakiros.com, Iris at iris.nakiros.com and its Mac app.
 
 ## 2. When you visit nakiros.com
 
-This site sets no cookies and does not measure your visit. The sentence you try on the home page stays in your browser: it is not sent to us.
+This site does not measure your visit. The sentence you try on the home page stays in your browser: it is not sent to us.
 
-Our host, Cloudflare, sees your IP address, as any site must in order to answer you. It uses it to deliver the page and block attacks.
+Our host, Cloudflare, sees your IP address, as any site must in order to answer you. It uses it to deliver the page and block attacks. To tell people from bots, it runs a small test in your browser and keeps the result in a security cookie (see [section 8](#8-cookies)).
 
 ## 3. When you use Iris
 
@@ -183,7 +183,9 @@ Content you made in someone else’s project stays theirs.
 
 Iris sets one cookie so you stay signed in. Your browser also keeps a few display settings, such as the last page you opened.
 
-They are needed for the service to work, so we don’t have to ask for your consent. There are no advertising or audience measurement cookies.
+On nakiros.com and on Iris, our host Cloudflare also sets a security cookie, **cf_clearance**. It keeps the result of the test that checks you are not a bot, for one year.
+
+These cookies are needed for the service to work and stay safe, so we don’t have to ask for your consent. There are no advertising or audience measurement cookies.
 
 ## 9. Security
 

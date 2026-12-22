@@ -2,7 +2,8 @@
 
 - No advertising, no tracking, no selling of data.
 - Your projects are kept in the European Union.
-- When Iris thinks, what she has to read goes to Anthropic, who makes Claude.
+- When Iris thinks, what she has to read goes to Anthropic, who makes Claude, or to OpenAI if she works with your own ChatGPT.
+- You can connect your Claude or your ChatGPT to your projects: it reads and changes what you ask it to, until you disconnect it.
 - When you ask her for an image, a voice, some music or a clip, your request goes to the company that makes the model, sometimes with your photos. That company may use it to improve its models (see section 4).
 - You can erase everything yourself, under Settings › Account.
 
@@ -16,9 +17,9 @@ This text covers nakiros.com, Iris at iris.nakiros.com and its Mac app.
 
 ## 2. When you visit nakiros.com
 
-This site sets no cookies and does not measure your visit. The sentence you try on the home page stays in your browser: it is not sent to us.
+This site does not measure your visit. The sentence you try on the home page stays in your browser: it is not sent to us.
 
-Our host, Cloudflare, sees your IP address, as any site must in order to answer you. It uses it to deliver the page and block attacks.
+Our host, Cloudflare, sees your IP address, as any site must in order to answer you. It uses it to deliver the page and block attacks. To tell people from bots, it runs a small test in your browser and keeps the result in a security cookie (see [section 8](#8-cookies)).
 
 ## 3. When you use Iris
 
@@ -65,6 +66,24 @@ The name of your account, the key the network gives us, kept encrypted, and your
 
 **Why:** to help you take stock, when you chose it.\
 **How long:** posts and figures, 30 days at most. The key, until you unlink the account.
+
+### Your connected Claude and ChatGPT
+
+When you connect your Claude or your ChatGPT to Iris, we keep the name of the app, the date you authorised it, the last time it renewed its access, and the key that lets it in, in unreadable form. What it changes is noted in your project: you read it again and undo it under Discuter (Chat).
+
+With the free account, we also keep the dates of the content it created, to count those of the month. And so that only one free account can be connected per browser, we store in yours a number drawn at random, which says nothing about you (see [section 8](#8-cookies)). On our side, we only keep an unreadable version of it.
+
+**Why:** to let in the app you chose, so our contract, and to keep the limits of the free account from being worked around, which is our legitimate interest.\
+**How long:** the authorisation and the key, until you disconnect the app. The browser’s number, as long as an app is connected to your free account. The creation dates, two months.
+
+### What you send through an upload link
+
+Your connected Claude or ChatGPT can give you a link to drop photos and videos into a project’s media library. The page it opens shows the name of the project, of the folder and of the app. Nothing else from your project can be seen there.
+
+The link works for 30 minutes, without a password, for 60 files at most: anyone who has it can add some. Keep it to yourself. Disconnecting the app also cuts its links.
+
+**Why:** to put the files you want to use into your project, so our contract.\
+**How long:** we don’t keep the link. The files stay in your project until you erase them.
 
 ### What you publish
 
@@ -118,19 +137,28 @@ Your message and your address.
 
 ## 4. Iris and AI
 
-Iris uses AI only when you ask her to. We don’t train any AI with your data. Here is where what you give her goes, and what each company may do with it.
+Iris uses AI only when you ask her to, and your connected Claude or ChatGPT only enters your projects if you authorised it. We don’t train any AI with your data. Here is where what you give her goes, and what each company may do with it.
 
 ### When she thinks and writes
 
-Iris thinks with Claude, Anthropic’s AI, in one of these two ways.
+Iris thinks in one of these two ways.
 
-**With our Claude**, included in the paid plans. What Iris has to read goes from our service to Anthropic, through Cloudflare’s AI gateway: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. Anthropic and Cloudflare are our processors: they handle this data for us, only to answer you, and not to train their models.
+**With our Claude**, Anthropic’s AI, included in the paid plans. What Iris has to read goes from our service to Anthropic, through Cloudflare’s AI gateway: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. Anthropic and Cloudflare are our processors: they handle this data for us, only to answer you, and not to train their models.
 
-**With your own Claude subscription**, in the app on your Mac, if we have opened this option on your account. What she has to read to answer then goes from your computer to Anthropic: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. Anthropic processes them under the contract and settings of your Claude account. That is where you choose whether your exchanges can help improve their models. We have no access to your Claude account.
+**With your own Claude or ChatGPT subscription**, in the app on your Mac, if you connect it there. The app uses Claude Code, Anthropic’s program, or Codex, OpenAI’s, installed on your computer. You sign in on their page: we see neither your password nor your session, and the name of that account stays on your computer. What Iris has to read to answer then goes from your computer to Anthropic or OpenAI: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. The company processes them under the contract you have with it and the settings of your account. That is where you choose whether your exchanges can help improve its models.
 
-**The files you attach.** Of an image, Claude receives a reduced copy. Of a PDF or a text file, it receives what is written in it, or only the beginning if it is long. The files of your latest messages go out again with your next questions, so Iris can come back to them.
+**The files you attach.** Of an image, the AI receives a reduced copy. Of a PDF or a text file, it receives what is written in it, or only the beginning if it is long. The files of your latest messages go out again with your next questions, so Iris can come back to them.
 
-Either way, see also [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy). We keep in your project what Iris answered and changed.
+See also [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy) and [OpenAI’s](https://openai.com/policies/eu-privacy-policy/). We keep in your project what Iris answered and changed.
+
+### When your Claude or your ChatGPT works in your projects
+
+You can also talk to your Claude or your ChatGPT, on its own site or app, and let it work in Iris. You are the one who connects it, on a page that tells you what it will be able to do.
+
+- **What it can read**, to do what you ask: your projects and those you are invited to, their identity, strategy, content, schedule, media library, posts and figures.
+- **What it can do**: create and change content, change a project’s strategy, identity and settings, create a project, add photos and videos. It approves nothing, publishes nothing and erases nothing.
+
+What it reads goes to Anthropic or OpenAI, at your request and with your account. The company processes it under the contract you have with it and the settings of your account: for this, it does not work for us. “Déconnecter” (disconnect), under Settings › Iris, shuts it out right away. What it has already read follows that company’s rules.
 
 ### When she creates an image, a voice, some music or a clip
 
@@ -155,6 +183,7 @@ We sell nothing to anyone. We rely on these providers, and each one gets only wh
 - **Cloudflare** hosts the service, its database and your files, sends our emails, and passes the Iris requests we pay for to the company that makes the model.
 - **Anthropic**, when Iris works on our Claude: it receives what she has to read to answer (see section 4).
 - **OpenAI, ElevenLabs and Lightricks**, when you ask Iris for an image, a voice, some music or a clip: each one receives your request and, for an image or a clip, the photos that go with it (see section 4).
+- **Anthropic or OpenAI, with your own account there**, if you have Iris work on it or if you connect your Claude or your ChatGPT: they receive what must be read to do what you ask (see section 4).
 - **Stripe** handles payments and invoices, if you buy something.
 - **Google**, if you choose to sign in with your Google account.
 - **Meta, TikTok, YouTube or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose.
@@ -169,7 +198,7 @@ Iris’s database and files are kept in the European Union.
 
 Cloudflare, Stripe, Google, Anthropic, OpenAI and ElevenLabs are American groups. Lightricks is established in Israel. Some data may therefore be processed outside the Union. These transfers are covered by the data protection agreement between the European Union and the United States, or by the European Commission’s standard clauses. OpenAI, ElevenLabs and Lightricks say in their policies that theirs are covered by this agreement, by these clauses or by another means the Union approves.
 
-What you send to a linked network is processed under that network’s own privacy policy, sometimes outside the Union.
+What you send to a linked network, or to your own Claude or ChatGPT account, is processed under that company’s own privacy policy, sometimes outside the Union.
 
 ## 7. When you delete your account
 
@@ -183,7 +212,11 @@ Content you made in someone else’s project stays theirs.
 
 Iris sets one cookie so you stay signed in. Your browser also keeps a few display settings, such as the last page you opened.
 
-They are needed for the service to work, so we don’t have to ask for your consent. There are no advertising or audience measurement cookies.
+If you connect your Claude or your ChatGPT with a free account, Iris also sets the cookie **iris_navigateur**. For one year, it keeps a number drawn at random, which only serves to connect a single free account per browser.
+
+On nakiros.com and on Iris, our host Cloudflare also sets a security cookie, **cf_clearance**. It keeps the result of the test that checks you are not a bot, for one year.
+
+These cookies are needed for the service to work and stay safe, so we don’t have to ask for your consent. There are no advertising or audience measurement cookies.
 
 ## 9. Security
 

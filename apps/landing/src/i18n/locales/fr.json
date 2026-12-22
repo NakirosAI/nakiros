@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nakiros : des assistants qui ont chacun leur métier",
-    "description": "Iris lit ton site, te pose les bonnes questions et prépare avec toi des posts que personne d’autre ne pourrait signer. Le compte est gratuit, et Iris travaille avec toi à partir de 19 € par mois.",
+    "description": "Iris lit ton site, te pose les bonnes questions et prépare avec toi des posts que personne d’autre ne pourrait signer. Le compte est gratuit, et Iris est comprise à partir de 19 € par mois.",
     "ogAlt": "Iris, l’assistante de Nakiros, et son sillage de lumière"
   },
   "nav": {
@@ -24,7 +24,7 @@
     "lead": "Elle lit ton site, te pose les bonnes questions, et prépare avec toi des posts que personne d’autre ne pourrait signer.",
     "cta": "Créer mon compte gratuit",
     "app": "Télécharger l’app Mac",
-    "note": "Compte gratuit, sans carte bancaire. Avec Iris, à partir de 19 € par mois.",
+    "note": "Compte gratuit, sans carte bancaire. Iris comprise, à partir de 19 € par mois.",
     "hello": "Bonjour, moi c’est Iris. Et toi, tu fais quoi ?",
     "other": "Autre chose",
     "poke": "Faire réagir Iris",
@@ -195,10 +195,10 @@
     "origin": "Nakiros, c’est nakama, le compagnon en japonais, et kairos, le bon moment en grec."
   },
   "start": {
-    "title": "Sans IA, c’est gratuit. Avec Iris, c’est dès 19 € par mois.",
+    "title": "Le compte est gratuit. Iris comprise, c’est dès 19 € par mois.",
     "solo": {
       "title": "Le compte gratuit",
-      "text": "Ton identité, les éditeurs, ta médiathèque et ton planning, au complet. Tu fais tout toi-même, sans IA.",
+      "text": "Ton identité, les éditeurs, ta médiathèque et ton planning, au complet. Tu fais tout toi-même, ou avec ton propre Claude ou ChatGPT.",
       "facts": [
         "Une marque, cinquante photos",
         "Sans carte bancaire"
@@ -236,8 +236,8 @@
         "a": "Seulement avec ton accord. Sur LinkedIn, elle publie à l’heure prévue les posts que tu as validés. Les autres réseaux ouvrent un par un : en attendant, tu y publies toi-même, et elle te le rappelle."
       },
       {
-        "q": "Faut-il un abonnement Claude ?",
-        "a": "Non. Iris est comprise dans l’Essentiel et le Pro, à partir de 19 € par mois : tu n’as rien d’autre à payer. Avec le compte gratuit, tu fais tout toi-même, sans IA."
+        "q": "Faut-il un abonnement Claude ou ChatGPT ?",
+        "a": "Non. Iris est comprise dans l’Essentiel et le Pro, à partir de 19 € par mois : tu n’as rien d’autre à payer. Tu en as déjà un ? Iris travaille aussi avec lui dans l’app pour Mac, même avec le compte gratuit, et tu peux le relier à tes projets pour lui demander des posts depuis chez lui."
       },
       {
         "q": "Je suis sur Windows ou sur téléphone.",
@@ -258,7 +258,7 @@
     "asleep": "Zzz…",
     "awake": "Alors, tu fais quoi, toi ?",
     "cta": "Lui répondre",
-    "note": "Compte gratuit, sans carte bancaire. Avec Iris, à partir de 19 € par mois."
+    "note": "Compte gratuit, sans carte bancaire. Iris comprise, à partir de 19 € par mois."
   },
   "footer": {
     "line": "Des assistants qui ont chacun leur métier.",

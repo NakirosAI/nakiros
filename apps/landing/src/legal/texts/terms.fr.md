@@ -38,16 +38,27 @@ Iris s’adresse aux personnes majeures. Si tu l’utilises pour une entreprise 
 
 Iris t’aide à préparer ta communication : ton identité, tes photos, tes posts, tes carrousels, tes stories, tes vidéos et ton planning. Ce que comprend chaque offre est décrit dans Iris, page Réglages › Abonnement.
 
-- **Avec le compte gratuit**, tu fais tout toi-même, sans IA.
-- **Avec une offre payante**, Iris travaille avec toi, sur l’IA que nous payons.
+- **Avec le compte gratuit**, tu fais tout toi-même, ou avec ton propre abonnement Claude ou ChatGPT.
+- **Avec une offre payante**, Iris travaille aussi avec toi sur l’IA que nous payons, sans autre abonnement à prendre.
 
 Tu te sers du studio dans ton navigateur ou dans l’app pour Mac (macOS 11.3 ou plus récent). Il est en français.
 
-**L’IA d’Iris.** Elle réfléchit et écrit avec Claude, l’IA d’Anthropic. Pour créer des images, des voix, des musiques et des clips, elle se sert d’autres modèles, que nomme la [politique de confidentialité](/confidentialite/). Elle ne travaille que quand tu le lui demandes. Chaque mois, ton offre lui donne une limite d’utilisation, et Iris te montre la part utilisée dans Réglages › Iris. Une fois la limite atteinte, elle attend le mois suivant, ou une recharge. Pendant les 14 jours où tu peux te rétracter, cette limite est réduite, sauf si tu as demandé que ton abonnement commence tout de suite (voir l’article 10 des [conditions générales de vente](/cgv/)). Elle peut aussi faire une pause quand le service est très demandé.
+**L’IA que nous payons.** Iris réfléchit et écrit avec Claude, l’IA d’Anthropic. Pour créer des images, des voix, des musiques et des clips, elle se sert d’autres modèles, que nomme la [politique de confidentialité](/confidentialite/). Elle ne travaille que quand tu le lui demandes. Chaque mois, ton offre lui donne une limite d’utilisation, et Iris te montre la part utilisée dans Réglages › Iris. Une fois la limite atteinte, elle attend le mois suivant, ou une recharge. Pendant les 14 jours où tu peux te rétracter, cette limite est réduite, sauf si tu as demandé que ton abonnement commence tout de suite (voir l’article 10 des [conditions générales de vente](/cgv/)). Elle peut aussi faire une pause quand le service est très demandé.
 
 Pour qu’Iris travaille sur l’IA que nous payons, tu dois avoir accepté la dernière version de ces CGU, et la personne à qui le projet appartient aussi.
 
-**Ton propre abonnement Claude.** Nous pouvons ouvrir cette option sur certains comptes. Iris se sert alors, dans l’app pour Mac, de l’abonnement que tu prends et paies chez Anthropic, à ses conditions. Cette option ne fait partie d’aucune offre. Si nous devons la retirer, nous te prévenons avant.
+**Ton propre abonnement Claude ou ChatGPT.** Tous les comptes peuvent s’en servir, de deux façons :
+
+- **Dans l’app pour Mac**, tu connectes ton abonnement, et Iris réfléchit et écrit avec lui.
+- **Chez Claude ou ChatGPT**, tu relies ton compte Iris. Ton Claude ou ton ChatGPT lit alors tes projets, et il crée ou change ce que tu lui demandes. Il ne peut ni valider, ni publier, ni effacer. Ce qu’il a changé se relit et s’annule dans Discuter, et tu le déconnectes quand tu veux dans Réglages › Iris.
+
+Tu peux relier ton Claude et ton ChatGPT en même temps. Avec le compte gratuit, ils créent ensemble 5 contenus par mois au plus, et un seul compte gratuit peut être relié depuis un même navigateur. Ces deux limites n’existent pas avec une offre payante.
+
+Les images, les voix, les musiques et les clips créés par l’IA sont faits sur l’IA que nous payons : ils demandent une offre payante, même si tu as ton propre abonnement.
+
+Cet abonnement, tu le prends et tu le paies chez Anthropic ou OpenAI, à leurs conditions, et il a ses propres limites. Ce sont eux qui décident de ce qu’il permet. S’ils changent leurs règles, ces façons de travailler peuvent changer ou s’arrêter : nous te prévenons dès que nous le savons. Ce que comprend une offre payante n’en dépend pas.
+
+Tu es responsable de ce que tu demandes à ton Claude ou à ton ChatGPT dans tes projets, comme de ce que tu y fais toi-même.
 
 Une fonction marquée « bientôt » n’est pas encore là. Ne t’engage pas en comptant dessus.
 
@@ -89,7 +100,7 @@ Tu t’engages à ne pas utiliser le service pour :
 - tromper : faux avis, fausse identité, arnaque, promesse que tu sais fausse ;
 - utiliser le travail ou l’image d’une personne sans son accord ;
 - envoyer des messages en masse à des gens qui n’ont rien demandé ;
-- entrer dans le compte d’un autre, contourner les limites ou la sécurité du service, comme la limite d’utilisation d’Iris, ou le surcharger ;
+- entrer dans le compte d’un autre, contourner les limites ou la sécurité du service, comme la limite d’utilisation d’Iris, ou celles du compte gratuit en ouvrant plusieurs comptes, ou le surcharger ;
 - revendre l’accès au service, ou le copier pour en faire un autre.
 
 ## 9. Les comptes que tu relies
@@ -102,7 +113,7 @@ Tu peux délier un compte à tout moment. Iris n’y publie alors plus rien, mê
 
 ## 10. Travailler à plusieurs
 
-Tu peux inviter des personnes dans ton projet. Elles voient ses contenus et peuvent y travailler selon le rôle que tu leur donnes. Ce qu’elles y font reste dans ton projet, même si elles le quittent. Ce que chacun écrit à Iris n’est montré qu’à lui.
+Tu peux inviter des personnes dans ton projet. Elles voient ses contenus et peuvent y travailler selon le rôle que tu leur donnes. Ce qu’elles y font reste dans ton projet, même si elles le quittent. Ce que chacun écrit à Iris n’est montré qu’à lui. Une personne invitée peut aussi y travailler avec son propre Claude ou ChatGPT, dans la limite de son rôle.
 
 L’offre qui compte est celle de la personne à qui le projet appartient.
 
@@ -113,7 +124,8 @@ Tes contenus peuvent parler d’autres personnes : un client sur une photo, un 
 - **Pour quoi faire.** Nous enregistrons, affichons et préparons ces données uniquement pour faire marcher le service, et seulement sur tes instructions : ce que tu fais et demandes dans Iris.
 - **Qui y accède.** Les rares personnes qui doivent intervenir sont tenues au secret.
 - **Sécurité.** Nous les protégeons comme l’explique la [politique de confidentialité](/confidentialite/).
-- **Nos prestataires.** Tu acceptes ceux que cette politique nomme, et chacun ne reçoit que ce dont il a besoin. Cloudflare, qui héberge le service, et Anthropic, qui fait Claude, traitent ces données pour nous, avec les mêmes obligations que nous, et nous répondons d’eux. Anthropic ne les reçoit que quand Iris travaille sur l’IA que nous payons.
+- **Nos prestataires.** Tu acceptes ceux que cette politique nomme, et chacun ne reçoit que ce dont il a besoin. Cloudflare, qui héberge le service, et Anthropic, qui fait Claude, traitent ces données pour nous, avec les mêmes obligations que nous, et nous répondons d’eux. Anthropic ne les reçoit de nous que quand Iris travaille sur l’IA que nous payons.
+- **Ton propre Claude ou ChatGPT.** Quand tu le fais travailler dans tes projets, c’est toi qui confies ces données à Anthropic ou à OpenAI, selon le contrat que tu as avec eux. Pour cela, ils ne sont pas nos sous-traitants : assure-toi que tu as le droit de les leur confier. C’est vrai aussi de ce qu’y fait une personne que tu as invitée.
 - **Les images, les voix, les musiques et les clips.** Les entreprises qui les créent, OpenAI, ElevenLabs et Lightricks, n’ont pas ces mêmes obligations. Les politiques d’ElevenLabs et de Lightricks prévoient qu’elles peuvent se servir de ce qu’elles reçoivent pour améliorer leurs modèles. OpenAI dit ne pas entraîner les siens avec ce qu’il reçoit ainsi. Rien ne part chez elles tant que tu ne demandes ni image, ni voix, ni musique, ni clip. Avec une demande d’image, Iris peut joindre des photos de ton projet pour en suivre le style. Avant d’en demander, assure-toi que les personnes que l’on reconnaît sur tes photos sont d’accord. Ce que ces entreprises ont déjà reçu suit leurs propres règles, même après la fin de ton compte.
 - **Un nouveau prestataire.** Nous te l’annonçons dans Iris au moins 30 jours avant qu’il reçoive ces données, pour que tu puisses t’y opposer ou supprimer ton compte. S’il ne sert qu’à une nouvelle fonction, nous pouvons à la place te demander ton accord dans Iris avant que tu t’en serves.
 - **De l’aide.** Nous t’aidons à répondre à une personne qui exerce ses droits, et à remplir tes propres obligations.
@@ -145,7 +157,7 @@ Le nom Nakiros, Iris et les autres personnages, les logos, les dessins, les text
 
 ## 15. Nos responsabilités
 
-Nous répondons du bon fonctionnement du service, comme la loi le prévoit. Nous ne répondons pas de ce que tu publies, des décisions d’un réseau, de l’abonnement Claude que tu as pris chez Anthropic, d’une utilisation contraire à ces règles, ni d’un événement que personne ne pouvait éviter.
+Nous répondons du bon fonctionnement du service, comme la loi le prévoit. Nous ne répondons pas de ce que tu publies, des décisions d’un réseau, de l’abonnement Claude ou ChatGPT que tu as pris chez Anthropic ou OpenAI, d’une utilisation contraire à ces règles, ni d’un événement que personne ne pouvait éviter.
 
 **Si tu utilises Iris pour ton activité professionnelle**, nous ne répondons pas des dommages indirects, comme une perte de ventes ou de clientèle. Notre responsabilité totale ne dépasse pas ce que tu nous as payé pendant les douze mois qui précèdent le problème.
 
@@ -159,7 +171,7 @@ Cette adresse est aussi notre point de contact pour les autorités.
 
 ## 17. Si ces règles changent
 
-Pour un changement important, nous te prévenons dans Iris au moins 30 jours avant. Si tu n’es pas d’accord, tu peux supprimer ton compte avant cette date. Quand une nouvelle version ouvre une fonction, comme la création d’images, tu l’acceptes dans Iris avant de t’en servir. Tu peux nous demander les versions précédentes.
+Pour un changement important, nous te prévenons dans Iris au moins 30 jours avant. Si tu n’es pas d’accord, tu peux supprimer ton compte avant cette date. Quand une nouvelle version ouvre une fonction, comme la création d’images ou ton propre Claude, tu l’acceptes dans Iris avant de t’en servir. Tu peux nous demander les versions précédentes.
 
 ## 18. En cas de désaccord
 

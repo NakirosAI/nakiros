@@ -38,16 +38,27 @@ Iris is for adults. If you use it for a company or an association, you confirm t
 
 Iris helps you prepare your communication: your identity, photos, posts, carousels, stories, videos and schedule. What each plan includes is described in Iris, under Settings › Subscription (Réglages › Abonnement).
 
-- **With the free account**, you do everything yourself, without AI.
-- **With a paid plan**, Iris works with you, on the AI we pay for.
+- **With the free account**, you do everything yourself, or with your own Claude or ChatGPT subscription.
+- **With a paid plan**, Iris also works with you on the AI we pay for, with no other subscription to take out.
 
 You use the studio in your browser or in the Mac app (macOS 11.3 or later). It is in French.
 
-**Iris’s AI.** She thinks and writes with Claude, Anthropic’s AI. To create images, voices, music and clips, she uses other models, named in the [privacy policy](/en/privacy/). She only works when you ask her to. Each month your plan gives her a usage limit, and Iris shows you the share used under Settings › Iris (Réglages › Iris). Once the limit is reached, she waits for the next month, or for a top-up. During the 14 days in which you can withdraw, this limit is smaller, unless you asked for your subscription to start right away (see section 10 of the [terms of sale](/cgv/)). She may also pause when the service is very busy.
+**The AI we pay for.** Iris thinks and writes with Claude, Anthropic’s AI. To create images, voices, music and clips, she uses other models, named in the [privacy policy](/en/privacy/). She only works when you ask her to. Each month your plan gives her a usage limit, and Iris shows you the share used under Settings › Iris (Réglages › Iris). Once the limit is reached, she waits for the next month, or for a top-up. During the 14 days in which you can withdraw, this limit is smaller, unless you asked for your subscription to start right away (see section 10 of the [terms of sale](/cgv/)). She may also pause when the service is very busy.
 
 For Iris to work on the AI we pay for, you must have accepted the latest version of these Terms, and so must the person who owns the project.
 
-**Your own Claude subscription.** We may open this option on some accounts. Iris then uses, in the Mac app, the subscription you take out with Anthropic and pay to them, on their terms. This option is not part of any plan. If we have to remove it, we tell you beforehand.
+**Your own Claude or ChatGPT subscription.** Every account can use it, in two ways:
+
+- **In the Mac app**, you connect your subscription, and Iris thinks and writes with it.
+- **In Claude or ChatGPT**, you connect your Iris account. Your Claude or your ChatGPT then reads your projects, and creates or changes what you ask it to. It can neither approve, nor publish, nor erase. What it changed can be read again and undone under Discuter (Chat), and you disconnect it whenever you like under Settings › Iris (Réglages › Iris).
+
+You can connect your Claude and your ChatGPT at the same time. With the free account, together they create 5 pieces of content a month at most, and only one free account can be connected from the same browser. Neither limit applies with a paid plan.
+
+The images, voices, music and clips created by AI are made on the AI we pay for: they require a paid plan, even if you have your own subscription.
+
+You take out this subscription with Anthropic or OpenAI and pay it to them, on their terms, and it has its own limits. They decide what it allows. If they change their rules, these ways of working may change or stop: we tell you as soon as we know. What a paid plan includes does not depend on it.
+
+You are responsible for what you ask your Claude or your ChatGPT to do in your projects, as you are for what you do there yourself.
 
 A feature marked “soon” (« bientôt ») is not there yet. Don’t count on it when you commit.
 
@@ -89,7 +100,7 @@ You agree not to use the service to:
 - mislead people: fake reviews, false identity, scams, promises you know to be untrue;
 - use someone’s work or image without their consent;
 - send bulk messages to people who did not ask for them;
-- get into someone else’s account, get around the service’s limits or security, such as Iris’s usage limit, or overload it;
+- get into someone else’s account, get around the service’s limits or security, such as Iris’s usage limit, or those of the free account by opening several accounts, or overload it;
 - resell access to the service, or copy it to build another one.
 
 ## 9. The accounts you link
@@ -102,7 +113,7 @@ You can unlink an account at any time. Iris then publishes nothing more on it, n
 
 ## 10. Working with others
 
-You can invite people to your project. They see its content and can work on it, within the role you give them. What they do there stays in your project, even if they leave. What each person writes to Iris is shown only to them.
+You can invite people to your project. They see its content and can work on it, within the role you give them. What they do there stays in your project, even if they leave. What each person writes to Iris is shown only to them. Someone you invited can also work there with their own Claude or ChatGPT, within their role.
 
 The plan that counts is the one held by the project’s owner.
 
@@ -113,7 +124,8 @@ Your content may be about other people: a customer in a photo, someone on your t
 - **Purpose.** We store, display and prepare this data only to run the service, and only on your instructions: what you do and ask for in Iris.
 - **Access.** The few people who may need to step in are bound to secrecy.
 - **Security.** We protect it as described in the [privacy policy](/en/privacy/).
-- **Our providers.** You accept those named in that policy, and each one receives only what it needs. Cloudflare, who hosts the service, and Anthropic, who makes Claude, process this data for us, with the same duties as ours, and we answer for them. Anthropic receives it only when Iris works on the AI we pay for.
+- **Our providers.** You accept those named in that policy, and each one receives only what it needs. Cloudflare, who hosts the service, and Anthropic, who makes Claude, process this data for us, with the same duties as ours, and we answer for them. Anthropic receives it from us only when Iris works on the AI we pay for.
+- **Your own Claude or ChatGPT.** When you have it work in your projects, you are the one entrusting this data to Anthropic or OpenAI, under the contract you have with them. For this, they are not our processors: make sure you are allowed to entrust it to them. The same goes for what someone you invited does there.
 - **Images, voices, music and clips.** The companies that create them, OpenAI, ElevenLabs and Lightricks, do not have these same duties. The policies of ElevenLabs and Lightricks say they may use what they receive to improve their models. OpenAI says it does not train its own on what it receives this way. Nothing goes to them as long as you ask for no image, voice, music or clip. With a request for an image, Iris may attach photos from your project to follow their style. Before asking for one, make sure the people who can be recognised in your photos agree. What these companies have already received follows their own rules, even after your account ends.
 - **A new provider.** We announce it in Iris at least 30 days before it receives this data, so you can object or delete your account. If it only serves a new feature, we may instead ask for your agreement in Iris before you use that feature.
 - **Help.** We help you answer a person who uses their rights, and meet your own duties.
@@ -145,7 +157,7 @@ The Nakiros name, Iris and the other characters, the logos, drawings, texts and 
 
 ## 15. Our responsibility
 
-We answer for the service working properly, as the law provides. We don’t answer for what you publish, a network’s decisions, the Claude subscription you took out with Anthropic, use that breaks these rules, or an event nobody could have prevented.
+We answer for the service working properly, as the law provides. We don’t answer for what you publish, a network’s decisions, the Claude or ChatGPT subscription you took out with Anthropic or OpenAI, use that breaks these rules, or an event nobody could have prevented.
 
 **If you use Iris for your professional activity**, we are not liable for indirect damage, such as lost sales or customers. Our total liability does not exceed what you paid us in the twelve months before the problem.
 
@@ -159,7 +171,7 @@ This address is also our contact point for the authorities.
 
 ## 17. If these rules change
 
-For an important change, we tell you in Iris at least 30 days ahead. If you don’t agree, you can delete your account before that date. When a new version opens a feature, such as creating images, you accept it in Iris before using it. You can ask us for earlier versions.
+For an important change, we tell you in Iris at least 30 days ahead. If you don’t agree, you can delete your account before that date. When a new version opens a feature, such as creating images or your own Claude, you accept it in Iris before using it. You can ask us for earlier versions.
 
 ## 18. If we disagree
 

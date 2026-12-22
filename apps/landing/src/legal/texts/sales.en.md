@@ -30,7 +30,7 @@ Some rules apply only to a **consumer**: a person buying for themselves, outside
 
 These are the prices, all taxes included, on the date of this text.
 
-- **Free (Gratuit), €0.** One project, 50 photos, 10 scheduled posts per month. You make your posts yourself, without AI.
+- **Free (Gratuit), €0.** One project, 50 photos, 10 scheduled posts per month. You make your posts yourself, or with your own Claude or ChatGPT subscription.
 - **Essentiel, €19 per month or €190 per year.** Three projects. Iris, within the month’s usage limit.
 - **Pro, €39 per month or €390 per year.** Six projects. Everything in Essentiel, videos, and about twice as much use of Iris.
 - **Top-up, €10 or €25.** It adds use of Iris to a paid plan (section 9).
@@ -38,6 +38,8 @@ These are the prices, all taxes included, on the date of this text.
 **Networks.** Every plan, Free included, has the same networks: all those Iris connects to, listed in Settings › Subscription.
 
 **Iris.** The paid plans include Iris, on the AI we pay for, within a usage limit each month. You have no other subscription to take out. This limit is in proportion to what you pay: Pro has about twice as much as Essentiel. We do not promise a number of posts or videos: what Iris does within this limit depends on what you ask her. An image, some music, a clip or many rounds of changes use more of it than a text post. Iris shows you the share used, as a percentage, and the date the limit starts again, under Settings › Iris (Réglages › Iris). During the 14-day withdrawal period she has a smaller trial budget, unless you asked for your subscription to start right away (section 10).
+
+**Your own Claude or ChatGPT subscription.** Every plan lets you use it, as section 5 of the [terms of use](/en/terms/) explains. It is optional. Its price is not included in Iris’s: you pay it to Anthropic or OpenAI. What you do with it takes nothing from your plan’s usage limit. Connected to your projects, it creates 5 pieces of content a month at most with the Free plan, and as many as you like with a paid plan. If it could no longer work with Iris because Anthropic or OpenAI changes its rules, what your plan includes would not change.
 
 The details of each plan are in Iris, under Settings › Subscription (Réglages › Abonnement). The price and contents shown when you order are the ones that count.
 

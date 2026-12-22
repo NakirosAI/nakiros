@@ -2,7 +2,8 @@
 
 - Pas de publicité, pas de pistage, pas de revente de données.
 - Tes projets sont gardés dans l’Union européenne.
-- Quand Iris réfléchit, ce qu’elle doit lire part chez Anthropic, qui fait Claude.
+- Quand Iris réfléchit, ce qu’elle doit lire part chez Anthropic, qui fait Claude, ou chez OpenAI si elle travaille avec ton propre ChatGPT.
+- Tu peux relier ton Claude ou ton ChatGPT à tes projets : il lit et change ce que tu lui demandes, jusqu’à ce que tu le déconnectes.
 - Quand tu lui demandes une image, une voix, une musique ou un clip, ta demande part chez l’entreprise qui fait le modèle, parfois avec tes photos. Cette entreprise peut s’en servir pour améliorer ses modèles (voir l’article 4).
 - Tu peux tout effacer toi-même, dans Réglages › Compte.
 
@@ -66,6 +67,24 @@ Le nom de ton compte, la clé que le réseau nous donne, gardée chiffrée, et t
 **Pourquoi :** t’aider à faire le point, quand tu l’as choisi.\
 **Combien de temps :** les posts et les chiffres, 30 jours au plus. La clé, jusqu’à ce que tu délies le compte.
 
+### Ton Claude et ton ChatGPT reliés
+
+Quand tu relies ton Claude ou ton ChatGPT à Iris, nous gardons le nom de l’app, la date de ton autorisation, la dernière fois qu’elle a renouvelé son accès, et la clé qui la laisse entrer, sous une forme illisible. Ce qu’elle change est noté dans ton projet : tu le relis et tu l’annules dans Discuter.
+
+Avec le compte gratuit, nous gardons aussi la date des contenus qu’elle a créés, pour compter ceux du mois. Et pour ne relier qu’un compte gratuit par navigateur, nous rangeons dans le tien un numéro tiré au sort, qui ne dit rien de toi (voir l’[article 8](#8-les-cookies)). De notre côté, nous n’en gardons qu’une version illisible.
+
+**Pourquoi :** laisser entrer l’app que tu as choisie, donc notre contrat, et éviter que les limites du compte gratuit soient contournées, c’est notre intérêt légitime.\
+**Combien de temps :** l’autorisation et la clé, jusqu’à ce que tu déconnectes l’app. Le numéro du navigateur, tant qu’une app est reliée à ton compte gratuit. Les dates de création, deux mois.
+
+### Ce que tu envoies par un lien d’envoi
+
+Ton Claude ou ton ChatGPT relié peut te donner un lien pour déposer des photos et des vidéos dans la médiathèque d’un projet. La page qu’il ouvre montre le nom du projet, celui du dossier et celui de l’app. Rien d’autre de ton projet ne s’y voit.
+
+Le lien marche 30 minutes, sans mot de passe, pour 60 fichiers au plus : toute personne qui l’a peut en ajouter. Garde-le pour toi. Déconnecter l’app coupe aussi ses liens.
+
+**Pourquoi :** mettre dans ton projet les fichiers que tu veux utiliser, donc notre contrat.\
+**Combien de temps :** nous ne gardons pas le lien. Les fichiers restent dans ton projet jusqu’à ce que tu les effaces.
+
 ### Ce que tu publies
 
 Quand tu publies depuis Iris sur un réseau relié, ou que tu y envoies un brouillon : le contenu et son texte, les réglages que tu as choisis (qui peut le voir, ce que les autres peuvent faire, la mention d’un contenu commercial), la date prévue, puis le suivi que le réseau nous renvoie (son identifiant, son état, son adresse une fois publié). Juste avant, Iris demande au réseau de quoi te montrer le bon compte et les bons choix : ton nom, ta photo de profil, les réglages que tu peux choisir. Elle ne garde pas ces informations-là.
@@ -118,19 +137,28 @@ Ton message et ton adresse.
 
 ## 4. Iris et l’IA
 
-Iris se sert de l’IA seulement quand tu le lui demandes. Nous n’entraînons aucune IA avec tes données. Voici où part ce que tu lui confies, et ce que chacun peut en faire.
+Iris se sert de l’IA seulement quand tu le lui demandes, et ton Claude ou ton ChatGPT relié n’entre dans tes projets que si tu l’as autorisé. Nous n’entraînons aucune IA avec tes données. Voici où part ce que tu lui confies, et ce que chacun peut en faire.
 
 ### Quand elle réfléchit et écrit
 
-Iris réfléchit avec Claude, l’IA d’Anthropic, de l’une de ces deux façons.
+Iris réfléchit de l’une de ces deux façons.
 
-**Avec notre Claude**, compris dans les offres payantes. Ce qu’Iris doit lire part de notre service vers Anthropic, en passant par la passerelle IA de Cloudflare : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic et Cloudflare sont nos sous-traitants : ils traitent ces données pour nous, seulement pour te répondre, et pas pour entraîner leurs modèles.
+**Avec notre Claude**, l’IA d’Anthropic, compris dans les offres payantes. Ce qu’Iris doit lire part de notre service vers Anthropic, en passant par la passerelle IA de Cloudflare : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic et Cloudflare sont nos sous-traitants : ils traitent ces données pour nous, seulement pour te répondre, et pas pour entraîner leurs modèles.
 
-**Avec ton propre abonnement Claude**, dans l’app sur ton Mac, si nous avons ouvert cette option sur ton compte. Ce qu’elle doit lire pour répondre part alors de ton ordinateur vers Anthropic : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic les traite selon le contrat et les réglages de ton compte Claude. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles. Nous n’avons pas accès à ton compte Claude.
+**Avec ton propre abonnement Claude ou ChatGPT**, dans l’app sur ton Mac, si tu l’y connectes. L’app se sert de Claude Code, le programme d’Anthropic, ou de Codex, celui d’OpenAI, installé sur ton ordinateur. Tu te connectes sur leur page : nous ne voyons ni ton mot de passe ni ta session, et le nom de ce compte reste sur ton ordinateur. Ce qu’Iris doit lire pour répondre part alors de ton ordinateur vers Anthropic ou OpenAI : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. L’entreprise les traite selon le contrat que tu as avec elle et les réglages de ton compte. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles.
 
-**Les fichiers que tu joins.** D’une image, Claude reçoit une copie réduite. D’un PDF ou d’un texte, il reçoit ce qui y est écrit, ou seulement le début si c’est long. Les fichiers de tes derniers messages repartent avec tes questions suivantes, pour qu’Iris puisse y revenir.
+**Les fichiers que tu joins.** D’une image, l’IA reçoit une copie réduite. D’un PDF ou d’un texte, elle reçoit ce qui y est écrit, ou seulement le début si c’est long. Les fichiers de tes derniers messages repartent avec tes questions suivantes, pour qu’Iris puisse y revenir.
 
-Dans les deux cas, regarde aussi [la politique de confidentialité d’Anthropic](https://www.anthropic.com/legal/privacy). Nous gardons dans ton projet ce qu’Iris a répondu et changé.
+Regarde aussi [la politique de confidentialité d’Anthropic](https://www.anthropic.com/legal/privacy) et [celle d’OpenAI](https://openai.com/policies/eu-privacy-policy/). Nous gardons dans ton projet ce qu’Iris a répondu et changé.
+
+### Quand ton Claude ou ton ChatGPT travaille dans tes projets
+
+Tu peux aussi parler à ton Claude ou à ton ChatGPT, chez lui, et le laisser travailler dans Iris. C’est toi qui le relies, sur une page qui te dit ce qu’il pourra faire.
+
+- **Ce qu’il peut lire**, pour faire ce que tu lui demandes : tes projets et ceux où tu es invité, leur identité, leur stratégie, leurs contenus, leur planning, leur médiathèque, leurs posts et leurs chiffres.
+- **Ce qu’il peut faire** : créer et changer des contenus, changer la stratégie, l’identité et les réglages d’un projet, créer un projet, ajouter des photos et des vidéos. Il ne valide rien, ne publie rien et n’efface rien.
+
+Ce qu’il lit part chez Anthropic ou OpenAI, à ta demande et avec ton compte. L’entreprise le traite selon le contrat que tu as avec elle et les réglages de ton compte : pour cela, elle ne travaille pas pour nous. « Déconnecter », dans Réglages › Iris, lui ferme la porte tout de suite. Ce qu’il a déjà lu suit les règles de cette entreprise.
 
 ### Quand elle crée une image, une voix, une musique ou un clip
 
@@ -155,6 +183,7 @@ Nous ne vendons rien à personne. Nous passons par ces prestataires, et chacun n
 - **Cloudflare** héberge le service, sa base de données et tes fichiers, envoie nos e-mails, et fait passer les demandes d’Iris que nous payons à l’entreprise qui fait le modèle.
 - **Anthropic**, quand Iris travaille sur notre Claude : il reçoit ce qu’elle doit lire pour répondre (voir l’article 4).
 - **OpenAI, ElevenLabs et Lightricks**, quand tu demandes à Iris une image, une voix, une musique ou un clip : chacun reçoit ta demande et, pour une image ou un clip, les photos qui vont avec (voir l’article 4).
+- **Anthropic ou OpenAI, avec ton propre compte chez eux**, si tu y fais travailler Iris ou si tu relies ton Claude ou ton ChatGPT : ils reçoivent ce qu’il faut lire pour faire ce que tu demandes (voir l’article 4).
 - **Stripe** s’occupe des paiements et des factures, si tu achètes.
 - **Google**, si tu choisis d’entrer avec ton compte Google.
 - **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis.
@@ -169,7 +198,7 @@ La base de données et les fichiers d’Iris sont gardés dans l’Union europé
 
 Cloudflare, Stripe, Google, Anthropic, OpenAI et ElevenLabs sont des groupes américains. Lightricks est établi en Israël. Certaines données peuvent donc être traitées hors de l’Union. Ces transferts sont encadrés par l’accord entre l’Union européenne et les États-Unis sur la protection des données, ou par les clauses types de la Commission européenne. OpenAI, ElevenLabs et Lightricks disent dans leurs politiques encadrer les leurs par cet accord, par ces clauses ou par un autre moyen que l’Union approuve.
 
-Ce que tu envoies à un réseau relié, il le traite selon sa propre politique de confidentialité, parfois hors de l’Union.
+Ce que tu envoies à un réseau relié, ou à ton propre compte Claude ou ChatGPT, est traité selon la politique de confidentialité de cette entreprise, parfois hors de l’Union.
 
 ## 7. Quand tu supprimes ton compte
 
@@ -182,6 +211,8 @@ Les contenus que tu as faits dans le projet d’une autre personne restent à el
 ## 8. Les cookies
 
 Iris dépose un cookie pour que tu restes connecté. Ton navigateur garde aussi quelques réglages d’affichage, comme la dernière page ouverte.
+
+Si tu relies ton Claude ou ton ChatGPT avec un compte gratuit, Iris dépose aussi le cookie **iris_navigateur**. Il garde pendant un an un numéro tiré au sort, qui sert seulement à ne relier qu’un compte gratuit par navigateur.
 
 Sur nakiros.com et sur Iris, notre hébergeur Cloudflare dépose aussi un cookie de sécurité, **cf_clearance**. Il garde pendant un an le résultat du test qui vérifie que tu n’es pas un robot.
 

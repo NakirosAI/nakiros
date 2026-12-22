@@ -30,7 +30,7 @@ Certaines règles ne valent que pour un **consommateur** : une personne qui ach
 
 Voici les prix, toutes taxes comprises, à la date de ce texte.
 
-- **Gratuit, 0 €.** Un projet, 50 photos, 10 publications programmées par mois. Tu fais tes posts toi-même, sans IA.
+- **Gratuit, 0 €.** Un projet, 50 photos, 10 publications programmées par mois. Tu fais tes posts toi-même, ou avec ton propre abonnement Claude ou ChatGPT.
 - **Essentiel, 19 € par mois ou 190 € par an.** Trois projets. Iris, dans la limite d’utilisation du mois.
 - **Pro, 39 € par mois ou 390 € par an.** Six projets. Tout l’Essentiel, les vidéos, et environ deux fois plus d’utilisation d’Iris.
 - **Recharge, 10 € ou 25 €.** Elle ajoute de l’utilisation d’Iris à une offre payante (article 9).
@@ -38,6 +38,8 @@ Voici les prix, toutes taxes comprises, à la date de ce texte.
 **Les réseaux.** Toutes les offres, Gratuit compris, ont les mêmes réseaux : tous ceux qu’Iris relie, listés dans Réglages › Abonnement.
 
 **Iris.** Les offres payantes comprennent Iris, sur l’IA que nous payons, dans une limite d’utilisation chaque mois. Tu n’as aucun autre abonnement à prendre. Cette limite est en proportion de ce que tu paies : le Pro en a environ deux fois plus que l’Essentiel. Nous ne promettons pas un nombre de posts ou de vidéos : ce qu’Iris fait dans cette limite dépend de ce que tu lui demandes. Une image, une musique, un clip ou beaucoup de retours en utilisent plus qu’un post texte. Iris te montre dans Réglages › Iris la part utilisée, en pourcentage, et la date où la limite repart. Pendant les 14 jours de rétractation, elle a un budget d’essai réduit, sauf si tu as demandé que ton abonnement commence tout de suite (article 10).
+
+**Ton propre abonnement Claude ou ChatGPT.** Toutes les offres te laissent t’en servir, comme l’explique l’article 5 des [conditions générales d’utilisation](/cgu/). C’est facultatif. Son prix n’est pas compris dans celui d’Iris : tu le paies à Anthropic ou à OpenAI. Ce que tu fais avec lui ne prend rien sur la limite d’utilisation de ton offre. Relié à tes projets, il crée 5 contenus par mois au plus avec le Gratuit, et autant que tu veux avec une offre payante. S’il ne pouvait plus travailler avec Iris parce qu’Anthropic ou OpenAI change ses règles, ce que comprend ton offre ne changerait pas.
 
 Le détail de chaque offre est dans Iris, page Réglages › Abonnement. Le prix et le contenu montrés au moment où tu commandes sont ceux qui comptent.
 

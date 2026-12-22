@@ -1,8 +1,8 @@
 # Mentions légales
 
-- Nakiros est édité en France par une micro-entreprise.
+- Nakiros est un produit de Thomas Ailleaume, entrepreneur individuel (micro-entreprise) en France, SIREN {{siren}}.
 - Les sites sont hébergés par Cloudflare.
-- Une question, un problème ? Une adresse suffit : {{email}}.
+- Une question, un problème ? Une adresse suffit : {{contact}}.
 
 ---
 
@@ -10,9 +10,10 @@
 
 - **Éditeur :** {{owner}}
 - **Nom commercial :** {{trade}}
+- **Produit :** Nakiros
 - **SIREN :** {{siren}}
 - **Adresse :** {{address}}
-- **E-mail :** {{email}}
+- **E-mail :** {{contact}}
 - **Téléphone :** {{phone}}
 - **TVA :** non applicable, franchise en base
 - **Directeur de la publication :** Thomas Ailleaume
@@ -33,7 +34,7 @@ Instagram, Facebook, TikTok, YouTube, LinkedIn, Google, Claude et Mac sont les m
 
 ## Signaler un contenu illégal
 
-Écris à {{email}} avec l’adresse du contenu et la raison. La marche à suivre est dans les [conditions d’utilisation](/cgu/#16-signaler-un-contenu).
+Écris à {{contact}} avec l’adresse du contenu et la raison. La marche à suivre est dans les [conditions d’utilisation](/cgu/#16-signaler-un-contenu).
 
 ## Les autres textes
 

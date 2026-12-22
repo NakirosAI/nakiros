@@ -1,8 +1,8 @@
 # Legal notice
 
-- Nakiros is published in France by a sole trader.
+- Nakiros is a brand of Thomas Ailleaume, a French sole trader (entrepreneur individuel), SIREN {{siren}}.
 - The sites are hosted by Cloudflare.
-- A question or a problem? One address is enough: {{email}}.
+- A question or a problem? One address is enough: {{contact}}.
 
 ---
 
@@ -10,9 +10,10 @@
 
 - **Publisher:** {{owner}}
 - **Trading name:** {{trade}}
+- **Brand:** Nakiros
 - **French company number (SIREN):** {{siren}}
 - **Address:** {{address}}
-- **Email:** {{email}}
+- **Email:** {{contact}}
 - **Phone:** {{phone}}
 - **VAT:** not applicable, French small-business exemption
 - **Publication director:** Thomas Ailleaume
@@ -33,7 +34,7 @@ Instagram, Facebook, TikTok, YouTube, LinkedIn, Google, Claude and Mac are trade
 
 ## Reporting illegal content
 
-Write to {{email}} with the address of the content and the reason. The steps are in the [terms of use](/en/terms/#16-reporting-content).
+Write to {{contact}} with the address of the content and the reason. The steps are in the [terms of use](/en/terms/#16-reporting-content).
 
 ## The other texts
 

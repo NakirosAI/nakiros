@@ -1,16 +1,19 @@
 # Terms of sale
 
+- You take your subscription in your Nakiros account, and it is valid in Iris.
 - The price you see is the price you pay, with no commitment.
 - Your subscription renews by itself, and you stop it whenever you like. You keep your plan until the end of the period you paid for.
 - If you are a consumer, you have 14 days to change your mind.
-- Paid plans include Iris, within a monthly usage limit in proportion to what you pay.
+- Paid plans include Iris’s work, within a monthly usage limit in proportion to what you pay.
 - A top-up stays valid for 12 months.
 
 ---
 
 ## 1. What this text covers
 
-These terms of sale apply when you buy a subscription or a top-up for Iris. You accept them before paying, by ticking the box for it. We keep the date and the version you accepted. The version that counts is the one online on the day you order.
+These terms of sale apply when you buy the Nakiros subscription, or a top-up for Iris. You accept them before paying, by ticking the box for it. We keep the date and the version you accepted. The version that counts is the one online on the day you order.
+
+The subscription opens Iris. It is attached to your Nakiros account, the one you use to sign in to Iris. If we open another app, we will say here whether the subscription includes it.
 
 They complete the [terms of use](/en/terms/).
 
@@ -30,18 +33,18 @@ Some rules apply only to a **consumer**: a person buying for themselves, outside
 
 These are the prices, all taxes included, on the date of this text.
 
-- **Free (Gratuit), €0.** One project, 50 photos, 10 scheduled posts per month. You make your posts yourself, or with your own Claude or ChatGPT subscription.
-- **Essentiel, €19 per month or €190 per year.** Three projects. Iris, within the month’s usage limit.
+- **Free (Gratuit), €0.** One project, 50 photos and 10 scheduled posts per month. You make your posts yourself, or with your own Claude or ChatGPT subscription.
+- **Essentiel, €19 per month or €190 per year.** Three projects. Iris’s work, within the month’s usage limit.
 - **Pro, €39 per month or €390 per year.** Six projects. Everything in Essentiel, videos, and about twice as much use of Iris.
 - **Top-up, €10 or €25.** It adds use of Iris to a paid plan (section 9).
 
-**Networks.** Every plan, Free included, has the same networks: all those Iris connects to, listed in Settings › Subscription.
+**Networks.** Every plan, Free included, has the same networks: all those Iris connects to, listed in Iris under Settings › Subscription (Réglages › Abonnement).
 
 **Iris.** The paid plans include Iris, on the AI we pay for, within a usage limit each month. You have no other subscription to take out. This limit is in proportion to what you pay: Pro has about twice as much as Essentiel. We do not promise a number of posts or videos: what Iris does within this limit depends on what you ask her. An image, some music, a clip or many rounds of changes use more of it than a text post. Iris shows you the share used, as a percentage, and the date the limit starts again, under Settings › Iris (Réglages › Iris). During the 14-day withdrawal period she has a smaller trial budget, unless you asked for your subscription to start right away (section 10).
 
-**Your own Claude or ChatGPT subscription.** Every plan lets you use it, as section 5 of the [terms of use](/en/terms/) explains. It is optional. Its price is not included in Iris’s: you pay it to Anthropic or OpenAI. What you do with it takes nothing from your plan’s usage limit. Connected to your projects, it creates 5 pieces of content a month at most with the Free plan, and as many as you like with a paid plan. If it could no longer work with Iris because Anthropic or OpenAI changes its rules, what your plan includes would not change.
+**Your own Claude or ChatGPT subscription.** Every plan lets you use it, as section 5 of the [terms of use](/en/terms/) explains. It is optional. Its price is not included in your plan’s: you pay it to Anthropic or OpenAI. What you do with it takes nothing from your plan’s usage limit. Connected to your projects, it creates 5 pieces of content a month at most with the Free plan, and as many as you like with a paid plan. If it could no longer work with Iris because Anthropic or OpenAI changes its rules, what your plan includes would not change.
 
-The details of each plan are in Iris, under Settings › Subscription (Réglages › Abonnement). The price and contents shown when you order are the ones that count.
+The details of each plan are in your Nakiros account, on the [Subscription](https://auth.nakiros.com/abonnement) (Abonnement) page. The price and contents shown when you order are the ones that count.
 
 A feature marked “soon” (« bientôt ») is not part of what you buy today.
 
@@ -49,12 +52,12 @@ These prices do not include your Internet access or your equipment.
 
 ## 4. Ordering
 
-1. You choose your plan or top-up under Settings › Subscription.
+1. You choose your plan in your Nakiros account, on the [Subscription](https://auth.nakiros.com/abonnement) page. Iris takes you there. A top-up is chosen in Iris, under Settings › Subscription.
 2. You tick the box for these terms. For a subscription, you can also tick the one that starts it right away, before the 14-day withdrawal period ends (section 10). That one is optional.
 3. The payment page shows what you are taking, the price and the duration. You can still correct it or go back.
-4. You pay. The sale is made once the payment is confirmed, and your plan opens right away.
+4. You pay. The sale is made once the payment is confirmed, and your plan opens right away in Iris.
 
-We send you a confirmation by email: what you took, the price, the dates, the version of these terms, whether you asked to start right away, and how to withdraw. Your invoices stay in Iris, in the same place.
+We send you a confirmation by email: what you took, the price, the dates, the version of these terms, whether you asked to start right away, and how to withdraw. Your invoices, top-ups included, stay in your Nakiros account, on the Subscription page.
 
 ## 5. Paying
 
@@ -79,19 +82,19 @@ If you are over your new plan’s limits, nothing is erased. You simply cannot a
 
 ## 8. Stopping your subscription
 
-You stop whenever you like, with no reason to give and at no cost: in Iris, under Settings › Subscription, button “Revenir en Gratuit” (Back to Free). You can also write to {{email}}.
+You stop whenever you like, with no reason to give and at no cost: in your Nakiros account, on the [Subscription](https://auth.nakiros.com/abonnement) page, button “Résilier mon abonnement” (Cancel my subscription). You can also write to {{email}}.
 
 You keep your plan until the end of the period you paid for, then your account goes to Free. Your projects stay. Until that date, you can change your mind and resume.
 
 The current period is not refunded, except where the law or these terms provide for it.
 
-**Careful:** deleting your account stops the subscription at once. If you want to use the period you paid for, wait until it ends.
+**Careful:** deleting your Nakiros account stops the subscription at once, and erases what you have in Iris. If you want to use the period you paid for, wait until it ends.
 
 ## 9. Using Iris and top-ups
 
 - The usage limit starts again with each month of your subscription, on the payment day, even if you pay by the year.
 - What you don’t use in a month does not move to the next month.
-- When the month’s limit is reached, Iris stops until the limit starts again. The rest of the service still works: the workshop, the media library, publishing. To go on right away, take a top-up or the plan above.
+- When the month’s limit is reached, Iris stops until the limit starts again. The rest of the service still works: the workshop, the media library and publishing. To go on right away, take a top-up or the plan above.
 - A top-up adds use of Iris in proportion to its price: €10 is about half a month of Essentiel; €25, about a month and a third.
 - It is only used once the month’s limit is reached. If you have several, the oldest is used first.
 - It stays valid for 12 months after purchase. After that, whatever is unused is lost.
@@ -104,11 +107,14 @@ You have 14 days after your order to withdraw, with no reason to give and at no 
 
 **How to do it**, whichever you prefer:
 
-- online, in Iris: {{withdrawal}} (“withdraw from the contract here”; Iris is in French). You confirm your name, the contract and your email address, then “Confirmer la rétractation”;
+- online, for your subscription, in your Nakiros account: [Renoncer au contrat ici](https://auth.nakiros.com/abonnement?retracter) (“withdraw from the contract here”; these pages are in French);
+- online, for a top-up, in Iris: {{withdrawal}};
 - by email to {{email}}, with a clear sentence;
 - with the form at the end of this page.
 
-We confirm in writing that we received it, with the date and time.
+Online, you confirm your name, the contract and your email address, then “Confirmer la rétractation” (confirm the withdrawal). We confirm in writing that we received it, with the date and time.
+
+Withdrawing stops the subscription at once. Your account goes back to Free and your projects stay.
 
 **Your refund.** We refund you within 14 days of receiving your decision, by the same means of payment, at no cost to you.
 
@@ -187,7 +193,7 @@ Fill in and return this form only if you want to withdraw.
 >
 > Address of consumer:
 >
-> Email address of the Iris account:
+> Email address of the Nakiros account:
 >
 > Signature of consumer (only if this form is sent on paper):
 >

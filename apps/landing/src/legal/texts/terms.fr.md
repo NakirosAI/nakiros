@@ -2,14 +2,14 @@
 
 - Ton compte est gratuit, et tu le supprimes quand tu veux.
 - Ce que tu mets dans Iris, et ce que vous faites ensemble, reste à toi.
-- Iris est une IA : elle peut se tromper. Tu relis, tu décides, et rien n’est publié sans ton accord.
+- Iris se sert de l’IA : elle peut se tromper. Tu relis, tu décides, et rien n’est publié sans ton accord.
 - Tu ne t’en sers pas pour tromper, nuire ou enfreindre la loi.
 
 ---
 
 ## 1. De quoi parle ce texte
 
-Ces conditions générales d’utilisation (les « CGU ») fixent les règles entre toi et Nakiros quand tu utilises le site nakiros.com, Iris sur iris.nakiros.com, ou l’app d’Iris pour Mac. Ensemble, nous les appelons « le service ».
+Ces conditions générales d’utilisation (les « CGU ») fixent les règles entre toi et Nakiros quand tu utilises le site nakiros.com, ton compte Nakiros sur auth.nakiros.com, Iris sur iris.nakiros.com, ou l’app d’Iris pour Mac et pour Windows. Ensemble, nous les appelons « le service ».
 
 Iris est le premier assistant de Nakiros. Quand un autre assistant ouvrira, ces CGU seront complétées avant son ouverture.
 
@@ -23,25 +23,28 @@ Pour nous joindre : {{email}} ou {{phone}}.
 
 ## 3. Quand ces règles s’appliquent
 
-Tu acceptes ces CGU en créant ton compte, en cochant la case prévue. Nous gardons la date et la version que tu as acceptées. Si tu n’es pas d’accord, ne crée pas de compte : le site nakiros.com se lit sans.
+Tu acceptes ces CGU en cochant la case prévue, la première fois que tu entres dans Iris. Nous gardons la date et la version que tu as acceptées. Si tu n’es pas d’accord, n’y entre pas : le site nakiros.com se lit sans.
 
-Iris s’adresse aux personnes majeures. Si tu l’utilises pour une entreprise ou une association, tu confirmes que tu as le droit de t’engager en son nom.
+Le service s’adresse aux personnes majeures. Si tu l’utilises pour une entreprise ou une association, tu confirmes que tu as le droit de t’engager en son nom.
 
 ## 4. Ton compte
 
-- Tu donnes une adresse e-mail exacte, et tu la tiens à jour.
+- Ton compte Nakiros sert à entrer dans Iris, et dans les autres apps Nakiros quand elles ouvriront.
+- Tu donnes une adresse e-mail exacte. Si elle change, écris-nous.
 - Ton mot de passe et tes codes de secours sont à toi seul. Garde-les en lieu sûr, et active la double authentification si tu peux.
 - Un compte sert à une seule personne. Pour travailler à plusieurs, invite les autres dans ton projet.
 - Si tu penses que quelqu’un est entré dans ton compte, change ton mot de passe et écris-nous vite.
 
 ## 5. Ce que fait le service
 
-Iris t’aide à préparer ta communication : ton identité, tes photos, tes posts, tes carrousels, tes stories, tes vidéos et ton planning. Ce que comprend chaque offre est décrit dans Iris, page Réglages › Abonnement.
+**Iris** t’aide à préparer ta communication : ton identité, tes photos, tes posts, tes carrousels, tes stories, tes vidéos et ton planning.
+
+Ce que comprend chaque offre est décrit dans la page Abonnement de ton compte Nakiros :
 
 - **Avec le compte gratuit**, tu fais tout toi-même, ou avec ton propre abonnement Claude ou ChatGPT.
-- **Avec une offre payante**, Iris travaille aussi avec toi sur l’IA que nous payons, sans autre abonnement à prendre.
+- **Avec une offre payante**, elle travaille aussi avec toi sur l’IA que nous payons, sans autre abonnement à prendre.
 
-Tu te sers du studio dans ton navigateur ou dans l’app pour Mac (macOS 11.3 ou plus récent). Il est en français.
+Tu te sers d’Iris dans ton navigateur ou dans son app pour Mac et pour Windows. Sur un Mac, il faut macOS 11.3 ou plus récent. Elle est en français.
 
 **L’IA que nous payons.** Iris réfléchit et écrit avec Claude, l’IA d’Anthropic. Pour créer des images, des voix, des musiques et des clips, elle se sert d’autres modèles, que nomme la [politique de confidentialité](/confidentialite/). Elle ne travaille que quand tu le lui demandes. Chaque mois, ton offre lui donne une limite d’utilisation, et Iris te montre la part utilisée dans Réglages › Iris. Une fois la limite atteinte, elle attend le mois suivant, ou une recharge. Pendant les 14 jours où tu peux te rétracter, cette limite est réduite, sauf si tu as demandé que ton abonnement commence tout de suite (voir l’article 10 des [conditions générales de vente](/cgv/)). Elle peut aussi faire une pause quand le service est très demandé.
 
@@ -49,7 +52,7 @@ Pour qu’Iris travaille sur l’IA que nous payons, tu dois avoir accepté la d
 
 **Ton propre abonnement Claude ou ChatGPT.** Tous les comptes peuvent s’en servir, de deux façons :
 
-- **Dans l’app pour Mac**, tu connectes ton abonnement, et Iris réfléchit et écrit avec lui.
+- **Dans l’app pour Mac ou pour Windows**, tu connectes ton abonnement, et Iris réfléchit et écrit avec lui.
 - **Chez Claude ou ChatGPT**, tu relies ton compte Iris. Ton Claude ou ton ChatGPT lit alors tes projets, et il crée ou change ce que tu lui demandes. Il ne peut ni valider, ni publier, ni effacer. Ce qu’il a changé se relit et s’annule dans Discuter, et tu le déconnectes quand tu veux dans Réglages › Iris.
 
 Tu peux relier ton Claude et ton ChatGPT en même temps. Avec le compte gratuit, ils créent ensemble 5 contenus par mois au plus, et un seul compte gratuit peut être relié depuis un même navigateur. Ces deux limites n’existent pas avec une offre payante.
@@ -86,7 +89,7 @@ Iris réfléchit avec une intelligence artificielle. Elle peut se tromper, inven
 
 Tes textes, tes photos, ton logo et tout ce que tu ajoutes restent à toi. Nous ne revendiquons aucun droit sur ce qu’Iris prépare avec toi. Sache seulement que la loi ne protège pas toujours par le droit d’auteur un contenu fait par une IA.
 
-Pour faire marcher le service, tu nous autorises à enregistrer tes contenus, à les copier, à les afficher, à changer leur format et, quand tu le demandes, à les envoyer au réseau où tu veux les publier ou à l’IA dont Iris se sert pour te répondre. Cette autorisation ne sert qu’à cela, et elle s’arrête quand tu les effaces.
+Pour faire marcher le service, tu nous autorises à enregistrer tes contenus, à les copier, à les afficher, à changer leur format et, quand tu le demandes, à les envoyer au réseau où tu veux les publier ou à l’IA dont Iris se sert pour toi. Cette autorisation ne sert qu’à cela, et elle s’arrête quand tu les effaces.
 
 Nous ne nous servons pas de tes contenus pour entraîner une IA, ni pour notre publicité. Les entreprises qui créent les voix, les musiques et les clips peuvent, elles, se servir de ce qu’elles reçoivent pour améliorer leurs modèles (voir l’article 11).
 
@@ -122,15 +125,16 @@ L’offre qui compte est celle de la personne à qui le projet appartient.
 Tes contenus peuvent parler d’autres personnes : un client sur une photo, un membre de ton équipe, un témoignage. Pour ces données, c’est toi le responsable au sens du règlement européen (RGPD), et nous sommes ton sous-traitant. Voici à quoi nous nous engageons, tant que tu as un compte :
 
 - **Pour quoi faire.** Nous enregistrons, affichons et préparons ces données uniquement pour faire marcher le service, et seulement sur tes instructions : ce que tu fais et demandes dans Iris.
+- **Quelles données.** Les noms, les images et les textes que tu mets dans Iris. Elles concernent tes clients, ton équipe et les personnes dont tu parles.
 - **Qui y accède.** Les rares personnes qui doivent intervenir sont tenues au secret.
 - **Sécurité.** Nous les protégeons comme l’explique la [politique de confidentialité](/confidentialite/).
 - **Nos prestataires.** Tu acceptes ceux que cette politique nomme, et chacun ne reçoit que ce dont il a besoin. Cloudflare, qui héberge le service, et Anthropic, qui fait Claude, traitent ces données pour nous, avec les mêmes obligations que nous, et nous répondons d’eux. Anthropic ne les reçoit de nous que quand Iris travaille sur l’IA que nous payons.
 - **Ton propre Claude ou ChatGPT.** Quand tu le fais travailler dans tes projets, c’est toi qui confies ces données à Anthropic ou à OpenAI, selon le contrat que tu as avec eux. Pour cela, ils ne sont pas nos sous-traitants : assure-toi que tu as le droit de les leur confier. C’est vrai aussi de ce qu’y fait une personne que tu as invitée.
 - **Les images, les voix, les musiques et les clips.** Les entreprises qui les créent, OpenAI, ElevenLabs et Lightricks, n’ont pas ces mêmes obligations. Les politiques d’ElevenLabs et de Lightricks prévoient qu’elles peuvent se servir de ce qu’elles reçoivent pour améliorer leurs modèles. OpenAI dit ne pas entraîner les siens avec ce qu’il reçoit ainsi. Rien ne part chez elles tant que tu ne demandes ni image, ni voix, ni musique, ni clip. Avec une demande d’image, Iris peut joindre des photos de ton projet pour en suivre le style. Avant d’en demander, assure-toi que les personnes que l’on reconnaît sur tes photos sont d’accord. Ce que ces entreprises ont déjà reçu suit leurs propres règles, même après la fin de ton compte.
-- **Un nouveau prestataire.** Nous te l’annonçons dans Iris au moins 30 jours avant qu’il reçoive ces données, pour que tu puisses t’y opposer ou supprimer ton compte. S’il ne sert qu’à une nouvelle fonction, nous pouvons à la place te demander ton accord dans Iris avant que tu t’en serves.
+- **Un nouveau prestataire.** Nous te l’annonçons dans Iris au moins 30 jours avant qu’il reçoive ces données, pour que tu puisses t’y opposer ou supprimer ton compte. S’il ne sert qu’à une nouvelle fonction, nous pouvons à la place te demander ton accord avant que tu t’en serves.
 - **De l’aide.** Nous t’aidons à répondre à une personne qui exerce ses droits, et à remplir tes propres obligations.
 - **En cas de fuite.** Nous te prévenons sans attendre après l’avoir découverte.
-- **À la fin.** Nous effaçons ces données avec ton compte.
+- **À la fin.** Nous effaçons ces données avec ton compte. Avant cela, tu peux effacer toi-même un contenu ou un projet.
 - **Des preuves.** Nous te donnons sur demande de quoi vérifier que nous respectons tout cela, et nous acceptons un contrôle raisonnable.
 
 N’ajoute pas dans Iris de données sensibles, comme la santé, la religion ou les opinions politiques de quelqu’un.
@@ -145,7 +149,7 @@ Garde une copie de ce qui compte vraiment pour toi : l’atelier te permet d’
 
 ## 13. Partir, ou être arrêté
 
-**Toi.** Tu supprimes ton compte quand tu veux, dans Réglages › Compte. Tes projets et tes fichiers sont effacés tout de suite, et c’est définitif. Si d’autres personnes travaillent dans tes projets, retire-les d’abord.
+**Toi.** Tu supprimes ton compte quand tu veux, sur [auth.nakiros.com/compte](https://auth.nakiros.com/compte). Tes projets et tes fichiers sont effacés tout de suite, et c’est définitif. Si d’autres personnes travaillent dans tes projets, retire-les d’abord.
 
 **Nous.** Nous pouvons suspendre ou fermer un compte qui enfreint gravement ces règles, ou qui recommence après un avertissement. Nous te disons pourquoi et tu peux nous répondre. Nous ne coupons sans prévenir que s’il y a urgence : un danger, une fraude, ou une obligation légale.
 
@@ -159,7 +163,7 @@ Le nom Nakiros, Iris et les autres personnages, les logos, les dessins, les text
 
 Nous répondons du bon fonctionnement du service, comme la loi le prévoit. Nous ne répondons pas de ce que tu publies, des décisions d’un réseau, de l’abonnement Claude ou ChatGPT que tu as pris chez Anthropic ou OpenAI, d’une utilisation contraire à ces règles, ni d’un événement que personne ne pouvait éviter.
 
-**Si tu utilises Iris pour ton activité professionnelle**, nous ne répondons pas des dommages indirects, comme une perte de ventes ou de clientèle. Notre responsabilité totale ne dépasse pas ce que tu nous as payé pendant les douze mois qui précèdent le problème.
+**Si tu utilises le service pour ton activité professionnelle**, nous ne répondons pas des dommages indirects, comme une perte de ventes ou de clientèle. Notre responsabilité totale ne dépasse pas ce que tu nous as payé pendant les douze mois qui précèdent le problème.
 
 Cette limite ne vaut ni pour un consommateur, ni en cas de faute grave ou volontaire, ni quand la loi l’interdit.
 
@@ -171,7 +175,7 @@ Cette adresse est aussi notre point de contact pour les autorités.
 
 ## 17. Si ces règles changent
 
-Pour un changement important, nous te prévenons dans Iris au moins 30 jours avant. Si tu n’es pas d’accord, tu peux supprimer ton compte avant cette date. Quand une nouvelle version ouvre une fonction, comme la création d’images ou ton propre Claude, tu l’acceptes dans Iris avant de t’en servir. Tu peux nous demander les versions précédentes.
+Pour un changement important, nous te prévenons dans Iris au moins 30 jours avant. Si tu n’es pas d’accord, tu peux supprimer ton compte avant cette date. Quand une nouvelle version ouvre une fonction, comme la création d’images ou ton propre Claude, tu l’acceptes avant de t’en servir. Tu peux nous demander les versions précédentes.
 
 ## 18. En cas de désaccord
 

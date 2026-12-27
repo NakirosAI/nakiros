@@ -3,9 +3,10 @@
 - No advertising, no tracking, no selling of data.
 - Your projects are kept in the European Union.
 - When Iris thinks, what she has to read goes to Anthropic, who makes Claude, or to OpenAI if she works with your own ChatGPT.
+- Hestia keeps your users’ messages for you. An AI only reads them if you connect your own Claude or an agent, without their name or email address.
 - You can connect your Claude or your ChatGPT to your projects: it reads and changes what you ask it to, until you disconnect it.
 - When you ask her for an image, a voice, some music or a clip, your request goes to the company that makes the model, sometimes with your photos. That company may use it to improve its models (see section 4).
-- You can erase everything yourself, under Settings › Account.
+- You can erase everything yourself, in your Nakiros account.
 
 ---
 
@@ -13,7 +14,9 @@
 
 {{owner}}, {{address}}, decides what is done with your data. For any question: {{email}}.
 
-This text covers nakiros.com, Iris at iris.nakiros.com and its Mac app.
+This text covers nakiros.com, your Nakiros account at auth.nakiros.com, Iris at iris.nakiros.com, Hestia at hestia.nakiros.com, and their apps.
+
+For the messages your users send you in Hestia, you are the one who decides, and we work for you (see section 11 of the [terms of use](/en/terms/)).
 
 ## 2. When you visit nakiros.com
 
@@ -21,25 +24,34 @@ This site does not measure your visit. The sentence you try on the home page sta
 
 Our host, Cloudflare, sees your IP address, as any site must in order to answer you. It uses it to deliver the page and block attacks. To tell people from bots, it runs a small test in your browser and keeps the result in a security cookie (see [section 8](#8-cookies)).
 
-## 3. When you use Iris
+## 3. When you use Iris or Hestia
 
 Here is what we keep, why, and for how long.
 
 ### Your account
 
-Your name, your email address, your password in unreadable form, the date of your last visit and, if you turn it on, what is needed to check your two-factor authentication. If you sign in with Google, Google gives us your name, email address and profile picture.
+Your Nakiros account is the same for Iris and Hestia. It keeps your name, your email address, your password in unreadable form, the date of your last visit to each app and, if you turn it on, what is needed to check your two-factor authentication.
+
+It gives Iris and Hestia your name, your email address and your plan, and tells them whether your two-factor authentication is on. It never gives them your password.
 
 **Why:** to open your account, which is part of our contract.\
 **How long:** as long as your account exists.
 
 ### Your sign-ins
 
-Your IP address and browser type, each time you sign in.
+Your IP address and browser type, each time you sign in to your account, to Iris or to Hestia.
 
 **Why:** to spot unusual access and limit password attempts. This is our legitimate interest, and yours.\
 **How long:** a sign-in lasts at most 30 days without a visit. Its traces are erased with your account at the latest.
 
-### Your projects
+### The technical log
+
+Our host keeps a trace of the requests made to our apps and of their errors.
+
+**Why:** to find and fix outages, which is our legitimate interest.\
+**How long:** 7 days at most.
+
+### Your projects in Iris
 
 Your brand identity, photos, content, schedule, what Iris read on your site when you asked her to, and the images, voices, music and clips she created for you.
 
@@ -53,7 +65,7 @@ What you ask her, what she answers and the files you attach to the conversation:
 **Why:** so you can find the conversation again and Iris can read your files, so our contract.\
 **How long:** as long as the project exists, or until you delete the conversation: its files go with it. A file you attach but never send is deleted within two days.
 
-### Your team
+### Your team in Iris
 
 The email addresses of the people you invite, and their role.
 
@@ -103,6 +115,40 @@ The link works for 24 hours, without a password: anyone who has it can open the 
 **Why:** to let you finish your post in the network’s app, so our contract.\
 **How long:** the video, 24 hours. The images, a little more than a day after your last link or, if the content has a publication date, after that date.
 
+### Iris’s notifications on your phone
+
+If you accept them, the address your phone gives us to receive them. They go through your phone’s or your browser’s service: Apple, Google, Mozilla or Microsoft. Their content is encrypted: that service cannot read it.
+
+**Why:** to alert you when a post is due or a new comment comes in, if you chose it, so our contract.\
+**How long:** until you turn them off, or with your account.
+
+### Your projects in Hestia
+
+The name and settings of your projects, the address of their code if you give it, your topics, your notes, your replies, and your discussions with Hestia.
+
+The copy of your code stays on your Mac. Online, Hestia only keeps what she understood of it: an explanation, file names and line numbers.
+
+**Why:** this is the service you use, so our contract.\
+**How long:** until you erase them. A deleted project takes everything in it along.
+
+### Your users’ messages in Hestia
+
+What the person writes to you and the images they attach. Their name, their email address and their number with you, if your app gives them. What your app adds, such as its version, the page that was open or an error. And the messages received elsewhere that you paste in.
+
+When you reply by email, your reply leaves from support@nakiros.com, in your project’s name, to the address given with the message.
+
+When the person writes directly from your app or your site, their IP address is used to limit the number of messages. We only keep an unreadable fingerprint of it, which changes every day.
+
+**Why:** to show them to you and carry your replies, so our contract with you. We use them for nothing else.\
+**How long:** until you delete the message or the project, and with your account at the latest.
+
+### The agents you connect to Hestia
+
+When you let Claude Code or another agent read Hestia, we keep its name, its public key, what you allowed it to do and its dates.
+
+**Why:** to let in the agent you chose, so our contract.\
+**How long:** until you disconnect it, or with your account.
+
 ### Your subscription
 
 Your plan, its dates, your top-ups and what you have used. Stripe keeps your means of payment and your invoices. We never see your card number.
@@ -123,7 +169,7 @@ When she creates an image, a voice, some music or a clip, we keep the request an
 
 ### Your agreements
 
-The boxes you tick: the Terms of Use one when you create your account, the Terms of Sale one when you pay and, if you choose it, the one that starts your subscription right away. We keep the wording of the box, the version of the terms, the date and the order it belongs to. We also send you an email confirming each order.
+The boxes you tick: the Terms of Use one the first time you enter Iris or Hestia, the Terms of Sale one when you pay and, if you choose it, the one that starts your subscription right away. We keep the wording of the box, the version of the terms, the date and the order it belongs to. We also send you an email confirming each order.
 
 If you withdraw, we keep your request: the contract, the name and email address you gave, the time, and the refund.
 
@@ -132,22 +178,24 @@ If you withdraw, we keep your request: the contract, the name and email address 
 
 ### When you write to us
 
-Your message and your address.
+Your message and your address. From “Aide” (Help), in Iris, we also receive your name, your account number, your plan, the name of the project and the page you were on, your device, the screenshots you attach and, if you let them through, the page’s recent errors.
+
+We read these messages in Hestia. To understand where a problem comes from, we may have Claude, Anthropic’s AI, read them, with their screenshots, but without your name or email address.
 
 **Why:** to reply to you, which is our legitimate interest.\
 **How long:** three years at most after our last exchange.
 
-## 4. Iris and AI
+## 4. Iris, Hestia and AI
 
 Iris uses AI only when you ask her to, and your connected Claude or ChatGPT only enters your projects if you authorised it. We don’t train any AI with your data. Here is where what you give her goes, and what each company may do with it.
 
-### When she thinks and writes
+### When Iris thinks and writes
 
 Iris thinks in one of these two ways.
 
 **With our Claude**, Anthropic’s AI, included in the paid plans. What Iris has to read goes from our service to Anthropic, through Cloudflare’s AI gateway: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. Anthropic and Cloudflare are our processors: they handle this data for us, only to answer you, and not to train their models.
 
-**With your own Claude or ChatGPT subscription**, in the app on your Mac, if you connect it there. The app uses Claude Code, Anthropic’s program, or Codex, OpenAI’s, installed on your computer. You sign in on their page: we see neither your password nor your session, and the name of that account stays on your computer. What Iris has to read to answer then goes from your computer to Anthropic or OpenAI: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. The company processes them under the contract you have with it and the settings of your account. That is where you choose whether your exchanges can help improve its models.
+**With your own Claude or ChatGPT subscription**, in the app on your computer, if you connect it there. The app uses Claude Code, Anthropic’s program, or Codex, OpenAI’s, installed on your computer. You sign in on their page: we see neither your password nor your session, and the name of that account stays on your computer. What Iris has to read to answer then goes from your computer to Anthropic or OpenAI: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. The company processes them under the contract you have with it and the settings of your account. That is where you choose whether your exchanges can help improve its models.
 
 **The files you attach.** Of an image, the AI receives a reduced copy. Of a PDF or a text file, it receives what is written in it, or only the beginning if it is long. The files of your latest messages go out again with your next questions, so Iris can come back to them.
 
@@ -155,7 +203,7 @@ When you ask her for a reply to a comment, Iris reads the comment, its author’
 
 See also [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy) and [OpenAI’s](https://openai.com/policies/eu-privacy-policy/). We keep in your project what Iris answered and changed.
 
-### When your Claude or your ChatGPT works in your projects
+### When your Claude or your ChatGPT works in your Iris projects
 
 You can also talk to your Claude or your ChatGPT, on its own site or app, and let it work in Iris. You are the one who connects it, on a page that tells you what it will be able to do.
 
@@ -164,7 +212,7 @@ You can also talk to your Claude or your ChatGPT, on its own site or app, and le
 
 What it reads goes to Anthropic or OpenAI, at your request and with your account. The company processes it under the contract you have with it and the settings of your account: for this, it does not work for us. “Déconnecter” (disconnect), under Settings › Iris, shuts it out right away. What it has already read follows that company’s rules.
 
-### When she creates an image, a voice, some music or a clip
+### When Iris creates an image, a voice, some music or a clip
 
 Your request goes from our service, through Cloudflare’s AI gateway, to the company that makes the model:
 
@@ -176,6 +224,16 @@ OpenAI receives your photos with the request. Lightricks reads them at a tempora
 
 **What they may do with it.** OpenAI says it does not train its models on what it receives this way. It keeps a record for 30 days at most, to spot abuse, unless the law or safety calls for longer. ElevenLabs and Lightricks say in their policies that they may use what they receive, and what they create, to improve and train their models. We can’t promise you otherwise. Before asking for an image or a clip, make sure you can entrust them with the photos in your project: no photo of someone who hasn’t agreed, no confidential document. You can use Iris without ever creating an image, a voice, some music or a clip.
 
+### When Hestia reads a message and your code
+
+Hestia only thinks with your own Claude, in the app on your Mac, if you connect it there. Without it, and without a connected agent, no message is read by an AI.
+
+Once your Claude is connected and a project’s code is copied to your Mac, Hestia reads that project’s new messages and bugs by herself, as long as the app is open. You can stop her. What then goes from your Mac to Anthropic: the message and what your app attached to it, the images, your notes, your discussion, and the parts of the code she reads.
+
+Hestia first removes the person’s name and email address. An image, or what the person says about themselves, may still make them recognisable. The company processes all this under the contract you have with it and the settings of your account: for this, it does not work for us.
+
+An agent you connect to Hestia reads your projects, your topics, Hestia’s analysis and what people wrote, without their name or email address. What it reads goes to the company that runs it, with your account. “Déconnecter” (disconnect), under Tes agents (Your agents), shuts it out.
+
 ### What the gateway keeps
 
 Of each request we pay for, we ask Cloudflare to keep only the date, the model and what it cost, without its content, along with your account number, with no name or address, so that no account goes over its budget.
@@ -184,47 +242,49 @@ Of each request we pay for, we ask Cloudflare to keep only the date, the model a
 
 We sell nothing to anyone. We rely on these providers, and each one gets only what it needs:
 
-- **Cloudflare** hosts the service, its database and your files, sends our emails, and passes the Iris requests we pay for to the company that makes the model.
-- **Anthropic**, when Iris works on our Claude: it receives what she has to read to answer (see section 4).
+- **Cloudflare** hosts the service, its databases and your files, sends our emails and your replies from Hestia, and passes the Iris requests we pay for to the company that makes the model.
+- **Anthropic**, when Iris works on our Claude: it receives what she has to read to answer (see section 4). It also receives a message you wrote to us, if we have Claude read it (see “When you write to us”).
 - **OpenAI, ElevenLabs and Lightricks**, when you ask Iris for an image, a voice, some music or a clip: each one receives your request and, for an image or a clip, the photos that go with it (see section 4).
-- **Anthropic or OpenAI, with your own account there**, if you have Iris work on it or if you connect your Claude or your ChatGPT: they receive what must be read to do what you ask (see section 4).
+- **Anthropic or OpenAI, with your own account there**, if you have Iris or Hestia work on it, or if you connect your Claude or your ChatGPT: they receive what must be read to do what you ask (see section 4).
 - **Stripe** handles payments and invoices, if you buy something.
-- **Google**, if you choose to sign in with your Google account.
+- **Apple, Google, Mozilla or Microsoft**, if you accept notifications: they carry them to your phone, without being able to read them.
 - **Meta, TikTok, YouTube or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose. When you reply to a comment, Meta receives your reply.
 
-On our side, the management tool shows the state of accounts and figures, never your content. We only look at a project if you ask us to, or if the law requires it.
+On our side, the management tool shows the state of accounts and figures, never your content or your users’ messages. We only look at a project if you ask us to, or if the law requires it.
 
 An authority may ask us for data. We only give it if the law requires it.
 
 ## 6. Where your data is
 
-Iris’s database and files are kept in the European Union.
+The databases and files of your account, Iris and Hestia are kept in the European Union.
 
-Cloudflare, Stripe, Google, Anthropic, OpenAI and ElevenLabs are American groups. Lightricks is established in Israel. Some data may therefore be processed outside the Union. These transfers are covered by the data protection agreement between the European Union and the United States, or by the European Commission’s standard clauses. OpenAI, ElevenLabs and Lightricks say in their policies that theirs are covered by this agreement, by these clauses or by another means the Union approves.
+Cloudflare, Stripe, Anthropic, OpenAI, ElevenLabs and those who carry the notifications are American groups. Lightricks is established in Israel. Some data may therefore be processed outside the Union. These transfers are covered by the data protection agreement between the European Union and the United States, or by the European Commission’s standard clauses. OpenAI, ElevenLabs and Lightricks say in their policies that theirs are covered by this agreement, by these clauses or by another means the Union approves.
 
 What you send to a linked network, or to your own Claude or ChatGPT account, is processed under that company’s own privacy policy, sometimes outside the Union.
 
 ## 7. When you delete your account
 
-Your projects, files and profile are erased at once. Backup copies of the database disappear by themselves within 30 days.
+Your projects, files and profile are erased at once, in Iris and in Hestia, along with your users’ messages. Backup copies of the databases disappear by themselves within 30 days.
 
-What remains is the invoices, which the law requires us to keep, and a few lines in our log: a change of plan, a suspension, the deletion. They carry no name or address. For five years, the boxes you ticked and your withdrawals also remain, with your email address (see “Your agreements”).
+What remains is the invoices, which the law requires us to keep, and a few lines in our log: a change of plan, a suspension, the deletion. They carry no name or address. For five years, the boxes you ticked and your withdrawals also remain, with your email address (see “Your agreements”). What you wrote to us remains for three years at most (see “When you write to us”).
+
+The copy of your code is on your Mac: remove it first in the Hestia app, with “Retirer de ce Mac” (remove from this Mac).
 
 Content you made in someone else’s project stays theirs.
 
 ## 8. Cookies
 
-Iris sets one cookie so you stay signed in. Your browser also keeps a few display settings, such as the last page you opened.
+Your Nakiros account, Iris and Hestia each set one cookie so you stay signed in. Your browser also keeps a few display settings, such as the last page you opened.
 
 If you connect your Claude or your ChatGPT with a free account, Iris also sets the cookie **iris_navigateur**. For one year, it keeps a number drawn at random, which only serves to connect a single free account per browser.
 
-On nakiros.com and on Iris, our host Cloudflare also sets a security cookie, **cf_clearance**. It keeps the result of the test that checks you are not a bot, for one year.
+On all our sites, our host Cloudflare also sets a security cookie, **cf_clearance**. It keeps the result of the test that checks you are not a bot, for one year.
 
 These cookies are needed for the service to work and stay safe, so we don’t have to ask for your consent. There are no advertising or audience measurement cookies.
 
 ## 9. Security
 
-Exchanges with our sites are encrypted. Passwords are kept in unreadable form, and the keys to your networks are encrypted. You can turn on two-factor authentication.
+Exchanges with our sites are encrypted. Passwords are kept in unreadable form, the keys to your networks are encrypted, and the server key of a Hestia project is kept in unreadable form. You can turn on two-factor authentication.
 
 If a leak puts you at risk, we tell you and we tell the CNIL, the French data protection authority, as the law requires.
 
@@ -244,16 +304,18 @@ No important decision about you is made by a machine alone.
 
 If our answer does not suit you, you can complain to the CNIL: 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, France, or at [cnil.fr](https://www.cnil.fr/en/plaintes).
 
-## 11. If someone mentions you in Iris
+## 11. If someone mentions you, or if you wrote to a project
 
 Someone who uses Iris may have added a photo or information about you. They are responsible for it: contact them first. If you don’t know who it is, write to us and we will pass on your request.
 
+**Did you write to an app or a site that uses Hestia?** That project is responsible for your message: it decides what it does with it and how long it keeps it. We keep it on its behalf, without using it ourselves. To read it again, correct it or erase it, contact the project first. If that doesn’t work, write to us and we will pass on your request.
+
 ## 12. Minors
 
-Iris is for adults. If a minor has created an account, write to us and we will erase it.
+Iris and Hestia are for adults. If a minor has created an account, write to us and we will erase it.
 
 ## 13. If this text changes
 
-The date at the top of the page says when it changed. For an important change, we tell you in Iris before it applies.
+The date at the top of the page says when it changed. For an important change, we tell you in Iris and in Hestia before it applies.
 
 This is a translation. If it differs from the French version, the French version prevails.

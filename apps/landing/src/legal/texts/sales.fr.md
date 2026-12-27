@@ -1,16 +1,19 @@
 # Conditions générales de vente
 
+- Tu prends ton abonnement dans ton compte Nakiros, et il vaut dans Iris.
 - Le prix que tu vois est le prix que tu paies, sans engagement.
 - Ton abonnement se renouvelle tout seul, et tu l’arrêtes quand tu veux. Tu gardes ton offre jusqu’à la fin de la période payée.
 - Si tu es un consommateur, tu as 14 jours pour changer d’avis.
-- Les offres payantes comprennent Iris, dans une limite d’utilisation par mois en proportion de ce que tu paies.
+- Les offres payantes comprennent le travail d’Iris, dans une limite d’utilisation par mois en proportion de ce que tu paies.
 - Une recharge reste valable 12 mois.
 
 ---
 
 ## 1. De quoi parle ce texte
 
-Ces conditions générales de vente (les « CGV ») s’appliquent quand tu achètes un abonnement ou une recharge pour Iris. Tu les acceptes avant de payer, en cochant la case prévue. Nous gardons la date et la version que tu as acceptées. La version qui compte est celle en ligne le jour de ta commande.
+Ces conditions générales de vente (les « CGV ») s’appliquent quand tu achètes l’abonnement Nakiros, ou une recharge pour Iris. Tu les acceptes avant de payer, en cochant la case prévue. Nous gardons la date et la version que tu as acceptées. La version qui compte est celle en ligne le jour de ta commande.
+
+L’abonnement ouvre Iris. Il est attaché à ton compte Nakiros, celui avec lequel tu te connectes à Iris. Si nous ouvrons une autre app, nous dirons ici si l’abonnement la comprend.
 
 Elles complètent les [conditions générales d’utilisation](/cgu/).
 
@@ -30,18 +33,18 @@ Certaines règles ne valent que pour un **consommateur** : une personne qui ach
 
 Voici les prix, toutes taxes comprises, à la date de ce texte.
 
-- **Gratuit, 0 €.** Un projet, 50 photos, 10 publications programmées par mois. Tu fais tes posts toi-même, ou avec ton propre abonnement Claude ou ChatGPT.
-- **Essentiel, 19 € par mois ou 190 € par an.** Trois projets. Iris, dans la limite d’utilisation du mois.
+- **Gratuit, 0 €.** Un projet, 50 photos et 10 publications programmées par mois. Tu fais tes posts toi-même, ou avec ton propre abonnement Claude ou ChatGPT.
+- **Essentiel, 19 € par mois ou 190 € par an.** Trois projets. Le travail d’Iris, dans la limite d’utilisation du mois.
 - **Pro, 39 € par mois ou 390 € par an.** Six projets. Tout l’Essentiel, les vidéos, et environ deux fois plus d’utilisation d’Iris.
 - **Recharge, 10 € ou 25 €.** Elle ajoute de l’utilisation d’Iris à une offre payante (article 9).
 
-**Les réseaux.** Toutes les offres, Gratuit compris, ont les mêmes réseaux : tous ceux qu’Iris relie, listés dans Réglages › Abonnement.
+**Les réseaux.** Toutes les offres, Gratuit compris, ont les mêmes réseaux : tous ceux qu’Iris relie, listés dans Iris, page Réglages › Abonnement.
 
 **Iris.** Les offres payantes comprennent Iris, sur l’IA que nous payons, dans une limite d’utilisation chaque mois. Tu n’as aucun autre abonnement à prendre. Cette limite est en proportion de ce que tu paies : le Pro en a environ deux fois plus que l’Essentiel. Nous ne promettons pas un nombre de posts ou de vidéos : ce qu’Iris fait dans cette limite dépend de ce que tu lui demandes. Une image, une musique, un clip ou beaucoup de retours en utilisent plus qu’un post texte. Iris te montre dans Réglages › Iris la part utilisée, en pourcentage, et la date où la limite repart. Pendant les 14 jours de rétractation, elle a un budget d’essai réduit, sauf si tu as demandé que ton abonnement commence tout de suite (article 10).
 
-**Ton propre abonnement Claude ou ChatGPT.** Toutes les offres te laissent t’en servir, comme l’explique l’article 5 des [conditions générales d’utilisation](/cgu/). C’est facultatif. Son prix n’est pas compris dans celui d’Iris : tu le paies à Anthropic ou à OpenAI. Ce que tu fais avec lui ne prend rien sur la limite d’utilisation de ton offre. Relié à tes projets, il crée 5 contenus par mois au plus avec le Gratuit, et autant que tu veux avec une offre payante. S’il ne pouvait plus travailler avec Iris parce qu’Anthropic ou OpenAI change ses règles, ce que comprend ton offre ne changerait pas.
+**Ton propre abonnement Claude ou ChatGPT.** Toutes les offres te laissent t’en servir, comme l’explique l’article 5 des [conditions générales d’utilisation](/cgu/). C’est facultatif. Son prix n’est pas compris dans celui de ton offre : tu le paies à Anthropic ou à OpenAI. Ce que tu fais avec lui ne prend rien sur la limite d’utilisation de ton offre. Relié à tes projets, il crée 5 contenus par mois au plus avec le Gratuit, et autant que tu veux avec une offre payante. S’il ne pouvait plus travailler avec Iris parce qu’Anthropic ou OpenAI change ses règles, ce que comprend ton offre ne changerait pas.
 
-Le détail de chaque offre est dans Iris, page Réglages › Abonnement. Le prix et le contenu montrés au moment où tu commandes sont ceux qui comptent.
+Le détail de chaque offre est dans ton compte Nakiros, page [Abonnement](https://auth.nakiros.com/abonnement). Le prix et le contenu montrés au moment où tu commandes sont ceux qui comptent.
 
 Une fonction marquée « bientôt » ne fait pas partie de ce que tu achètes aujourd’hui.
 
@@ -49,12 +52,12 @@ Ces prix ne comprennent ni ton accès à Internet, ni ton matériel.
 
 ## 4. Commander
 
-1. Tu choisis ton offre ou ta recharge dans Réglages › Abonnement.
+1. Tu choisis ton offre dans ton compte Nakiros, page [Abonnement](https://auth.nakiros.com/abonnement). Iris t’y emmène. Une recharge se choisit dans Iris, page Réglages › Abonnement.
 2. Tu coches la case des CGV. Pour un abonnement, tu peux aussi cocher celle qui le fait commencer tout de suite, avant la fin des 14 jours de rétractation (article 10). Elle est facultative.
 3. La page de paiement te montre ce que tu prends, le prix et la durée. Tu peux encore corriger ou revenir en arrière.
-4. Tu paies. La vente est faite quand le paiement est confirmé, et ton offre s’ouvre aussitôt.
+4. Tu paies. La vente est faite quand le paiement est confirmé, et ton offre s’ouvre aussitôt dans Iris.
 
-Nous t’envoyons une confirmation par e-mail : ce que tu as pris, le prix, les dates, la version de ces CGV, si tu as demandé à commencer tout de suite, et comment te rétracter. Tes factures restent dans Iris, au même endroit.
+Nous t’envoyons une confirmation par e-mail : ce que tu as pris, le prix, les dates, la version de ces CGV, si tu as demandé à commencer tout de suite, et comment te rétracter. Tes factures, recharges comprises, restent dans ton compte Nakiros, page Abonnement.
 
 ## 5. Payer
 
@@ -79,13 +82,13 @@ Si tu dépasses les limites de ta nouvelle offre, rien n’est effacé. Tu ne pe
 
 ## 8. Arrêter ton abonnement
 
-Tu arrêtes quand tu veux, sans raison à donner et sans frais : dans Iris, page Réglages › Abonnement, bouton « Revenir en Gratuit ». Tu peux aussi nous écrire à {{email}}.
+Tu arrêtes quand tu veux, sans raison à donner et sans frais : dans ton compte Nakiros, page [Abonnement](https://auth.nakiros.com/abonnement), bouton « Résilier mon abonnement ». Tu peux aussi nous écrire à {{email}}.
 
 Tu gardes ton offre jusqu’à la fin de la période payée, puis ton compte passe au Gratuit. Tes projets restent là. Jusqu’à cette date, tu peux changer d’avis et reprendre.
 
 La période entamée n’est pas remboursée, sauf quand la loi ou ces CGV le prévoient.
 
-**Attention :** supprimer ton compte arrête l’abonnement tout de suite. Si tu veux profiter de la période payée, attends sa fin.
+**Attention :** supprimer ton compte Nakiros arrête l’abonnement tout de suite, et efface ce que tu as dans Iris. Si tu veux profiter de la période payée, attends sa fin.
 
 ## 9. L’utilisation d’Iris et les recharges
 
@@ -104,11 +107,14 @@ Tu as 14 jours après ta commande pour te rétracter, sans donner de raison et s
 
 **Comment faire**, au choix :
 
-- en ligne, dans Iris : {{withdrawal}}. Tu confirmes ton nom, le contrat et ton adresse e-mail, puis « Confirmer la rétractation » ;
+- en ligne, pour ton abonnement, dans ton compte Nakiros : [Renoncer au contrat ici](https://auth.nakiros.com/abonnement?retracter) ;
+- en ligne, pour une recharge, dans Iris : {{withdrawal}} ;
 - par e-mail à {{email}}, avec une phrase claire ;
 - avec le formulaire à la fin de cette page.
 
-Nous te confirmons la réception par écrit, avec la date et l’heure.
+En ligne, tu confirmes ton nom, le contrat et ton adresse e-mail, puis « Confirmer la rétractation ». Nous te confirmons la réception par écrit, avec la date et l’heure.
+
+Te rétracter arrête l’abonnement tout de suite. Ton compte revient au Gratuit et tes projets restent là.
 
 **Ton remboursement.** Nous te remboursons au plus tard 14 jours après avoir reçu ta décision, par le même moyen de paiement, sans frais pour toi.
 
@@ -203,7 +209,7 @@ Remplis et renvoie ce formulaire seulement si tu veux te rétracter.
 >
 > Adresse du consommateur :
 >
-> Adresse e-mail du compte Iris :
+> Adresse e-mail du compte Nakiros :
 >
 > Signature du consommateur (uniquement si le formulaire est envoyé sur papier) :
 >

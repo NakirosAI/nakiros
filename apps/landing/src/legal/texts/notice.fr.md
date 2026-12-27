@@ -2,7 +2,7 @@
 
 - Nakiros est un produit de Thomas Ailleaume, entrepreneur individuel (micro-entreprise) en France, SIREN {{siren}}.
 - Les sites sont hébergés par Cloudflare.
-- Une question, un problème ? Une adresse suffit : {{contact}}.
+- Une question, un problème ? Une adresse suffit : {{email}}.
 
 ---
 
@@ -13,12 +13,12 @@
 - **Produit :** Nakiros
 - **SIREN :** {{siren}}
 - **Adresse :** {{address}}
-- **E-mail :** {{contact}}
+- **E-mail :** {{email}}
 - **Téléphone :** {{phone}}
 - **TVA :** non applicable, franchise en base
 - **Directeur de la publication :** Thomas Ailleaume
 
-Ces mentions valent pour nakiros.com, iris.nakiros.com et l’app d’Iris pour Mac.
+Ces mentions valent pour nakiros.com, auth.nakiros.com, iris.nakiros.com, hestia.nakiros.com, l’app d’Iris pour Mac et pour Windows, et l’app d’Hestia pour Mac.
 
 ## L’hébergeur
 
@@ -26,15 +26,15 @@ Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis. Té
 
 ## Ce qui est protégé
 
-Le nom Nakiros, Iris et les autres personnages, les dessins, les textes et le logiciel sont protégés. Tu ne peux pas les reprendre sans notre accord écrit.
+Le nom Nakiros, Iris, Hestia et les autres personnages, les dessins, les textes et le logiciel sont protégés. Tu ne peux pas les reprendre sans notre accord écrit.
 
 Les marques montrées dans les exemples de la page d’accueil sont inventées. Les polices sont libres : [leurs licences](/fonts/LICENCES.txt).
 
-Instagram, Facebook, TikTok, YouTube, LinkedIn, Google, Claude et Mac sont les marques de leurs propriétaires. Nakiros n’est ni leur partenaire, ni approuvé par eux.
+Instagram, Facebook, TikTok, YouTube, LinkedIn, Google, Claude, ChatGPT, Mac et Windows sont les marques de leurs propriétaires. Nakiros n’est ni leur partenaire, ni approuvé par eux.
 
 ## Signaler un contenu illégal
 
-Écris à {{contact}} avec l’adresse du contenu et la raison. La marche à suivre est dans les [conditions d’utilisation](/cgu/#16-signaler-un-contenu).
+Écris à {{email}} avec l’adresse du contenu et la raison. La marche à suivre est dans les [conditions d’utilisation](/cgu/#16-signaler-un-contenu).
 
 ## Les autres textes
 

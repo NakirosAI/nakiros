@@ -1,16 +1,19 @@
 # Conditions générales de vente
 
+- Un seul abonnement, valable dans Iris et dans Hestia.
 - Le prix que tu vois est le prix que tu paies, sans engagement.
 - Ton abonnement se renouvelle tout seul, et tu l’arrêtes quand tu veux. Tu gardes ton offre jusqu’à la fin de la période payée.
 - Si tu es un consommateur, tu as 14 jours pour changer d’avis.
-- Les offres payantes comprennent Iris, dans une limite d’utilisation par mois en proportion de ce que tu paies.
-- Une recharge reste valable 12 mois.
+- Les offres payantes comprennent le travail d’Iris, dans une limite d’utilisation par mois en proportion de ce que tu paies. Hestia n’a pas cette limite.
+- Une recharge, pour Iris, reste valable 12 mois.
 
 ---
 
 ## 1. De quoi parle ce texte
 
-Ces conditions générales de vente (les « CGV ») s’appliquent quand tu achètes un abonnement ou une recharge pour Iris. Tu les acceptes avant de payer, en cochant la case prévue. Nous gardons la date et la version que tu as acceptées. La version qui compte est celle en ligne le jour de ta commande.
+Ces conditions générales de vente (les « CGV ») s’appliquent quand tu achètes l’abonnement Nakiros, ou une recharge pour Iris. Tu les acceptes avant de payer, en cochant la case prévue. Nous gardons la date et la version que tu as acceptées. La version qui compte est celle en ligne le jour de ta commande.
+
+L’abonnement est le même pour nos deux apps, Iris et Hestia : tu le prends une fois, il vaut dans les deux. Il est attaché à ton compte Nakiros, celui avec lequel tu te connectes à ces apps. Si nous ouvrons une autre app, nous dirons ici si l’abonnement la comprend.
 
 Elles complètent les [conditions générales d’utilisation](/cgu/).
 
@@ -30,18 +33,20 @@ Certaines règles ne valent que pour un **consommateur** : une personne qui ach
 
 Voici les prix, toutes taxes comprises, à la date de ce texte.
 
-- **Gratuit, 0 €.** Un projet, 50 photos, 10 publications programmées par mois. Tu fais tes posts toi-même, ou avec ton propre abonnement Claude ou ChatGPT.
-- **Essentiel, 19 € par mois ou 190 € par an.** Trois projets. Iris, dans la limite d’utilisation du mois.
-- **Pro, 39 € par mois ou 390 € par an.** Six projets. Tout l’Essentiel, les vidéos, et environ deux fois plus d’utilisation d’Iris.
+- **Gratuit, 0 €.** Un projet dans Iris et un dans Hestia. Dans Iris, 50 photos et 10 publications programmées par mois. Tu fais tes posts toi-même, ou avec ton propre abonnement Claude ou ChatGPT.
+- **Essentiel, 19 € par mois ou 190 € par an.** Trois projets dans Iris et trois dans Hestia. Le travail d’Iris, dans la limite d’utilisation du mois.
+- **Pro, 39 € par mois ou 390 € par an.** Six projets dans Iris et six dans Hestia. Tout l’Essentiel, les vidéos, et environ deux fois plus d’utilisation d’Iris.
 - **Recharge, 10 € ou 25 €.** Elle ajoute de l’utilisation d’Iris à une offre payante (article 9).
 
-**Les réseaux.** Toutes les offres, Gratuit compris, ont les mêmes réseaux : tous ceux qu’Iris relie, listés dans Réglages › Abonnement.
+**Les réseaux.** Toutes les offres, Gratuit compris, ont les mêmes réseaux : tous ceux qu’Iris relie, listés dans Iris, page Réglages › Abonnement.
 
 **Iris.** Les offres payantes comprennent Iris, sur l’IA que nous payons, dans une limite d’utilisation chaque mois. Tu n’as aucun autre abonnement à prendre. Cette limite est en proportion de ce que tu paies : le Pro en a environ deux fois plus que l’Essentiel. Nous ne promettons pas un nombre de posts ou de vidéos : ce qu’Iris fait dans cette limite dépend de ce que tu lui demandes. Une image, une musique, un clip ou beaucoup de retours en utilisent plus qu’un post texte. Iris te montre dans Réglages › Iris la part utilisée, en pourcentage, et la date où la limite repart. Pendant les 14 jours de rétractation, elle a un budget d’essai réduit, sauf si tu as demandé que ton abonnement commence tout de suite (article 10).
 
-**Ton propre abonnement Claude ou ChatGPT.** Toutes les offres te laissent t’en servir, comme l’explique l’article 5 des [conditions générales d’utilisation](/cgu/). C’est facultatif. Son prix n’est pas compris dans celui d’Iris : tu le paies à Anthropic ou à OpenAI. Ce que tu fais avec lui ne prend rien sur la limite d’utilisation de ton offre. Relié à tes projets, il crée 5 contenus par mois au plus avec le Gratuit, et autant que tu veux avec une offre payante. S’il ne pouvait plus travailler avec Iris parce qu’Anthropic ou OpenAI change ses règles, ce que comprend ton offre ne changerait pas.
+**Hestia.** Hestia reçoit les messages de tes utilisateurs et leur envoie tes réponses. Elle fait la même chose dans toutes les offres, Gratuit compris : seul le nombre de projets change. Elle n’a pas de limite d’utilisation par mois. Pour éviter les abus, elle envoie au plus 200 réponses par e-mail, par compte et par jour.
 
-Le détail de chaque offre est dans Iris, page Réglages › Abonnement. Le prix et le contenu montrés au moment où tu commandes sont ceux qui comptent.
+**Ton propre abonnement Claude ou ChatGPT.** Toutes les offres te laissent t’en servir, comme l’explique l’article 5 des [conditions générales d’utilisation](/cgu/). C’est facultatif. Son prix n’est pas compris dans celui de ton offre : tu le paies à Anthropic ou à OpenAI. Ce que tu fais avec lui ne prend rien sur la limite d’utilisation de ton offre. Relié à tes projets d’Iris, il crée 5 contenus par mois au plus avec le Gratuit, et autant que tu veux avec une offre payante. Hestia ne se sert que de Claude : dans son app pour Mac, elle cherche avec lui dans le code de tes projets. S’il ne pouvait plus travailler avec Iris ou avec Hestia parce qu’Anthropic ou OpenAI change ses règles, ce que comprend ton offre ne changerait pas.
+
+Le détail de chaque offre est dans ton compte Nakiros, page [Abonnement](https://auth.nakiros.com/abonnement). Le prix et le contenu montrés au moment où tu commandes sont ceux qui comptent.
 
 Une fonction marquée « bientôt » ne fait pas partie de ce que tu achètes aujourd’hui.
 
@@ -49,12 +54,12 @@ Ces prix ne comprennent ni ton accès à Internet, ni ton matériel.
 
 ## 4. Commander
 
-1. Tu choisis ton offre ou ta recharge dans Réglages › Abonnement.
+1. Tu choisis ton offre dans ton compte Nakiros, page [Abonnement](https://auth.nakiros.com/abonnement). Iris et Hestia t’y emmènent. Une recharge se choisit dans Iris, page Réglages › Abonnement.
 2. Tu coches la case des CGV. Pour un abonnement, tu peux aussi cocher celle qui le fait commencer tout de suite, avant la fin des 14 jours de rétractation (article 10). Elle est facultative.
 3. La page de paiement te montre ce que tu prends, le prix et la durée. Tu peux encore corriger ou revenir en arrière.
-4. Tu paies. La vente est faite quand le paiement est confirmé, et ton offre s’ouvre aussitôt.
+4. Tu paies. La vente est faite quand le paiement est confirmé, et ton offre s’ouvre aussitôt, dans Iris et dans Hestia.
 
-Nous t’envoyons une confirmation par e-mail : ce que tu as pris, le prix, les dates, la version de ces CGV, si tu as demandé à commencer tout de suite, et comment te rétracter. Tes factures restent dans Iris, au même endroit.
+Nous t’envoyons une confirmation par e-mail : ce que tu as pris, le prix, les dates, la version de ces CGV, si tu as demandé à commencer tout de suite, et comment te rétracter. Tes factures, recharges comprises, restent dans ton compte Nakiros, page Abonnement.
 
 ## 5. Payer
 
@@ -62,7 +67,7 @@ Le paiement passe par Stripe, un prestataire spécialisé. Ton numéro de carte 
 
 Un abonnement se paie d’avance, au mois ou à l’année. Une recharge se paie en une fois.
 
-Si un paiement de renouvellement échoue, Stripe réessaie et tu gardes ton offre pendant ce temps. S’il n’aboutit pas, ton compte revient au Gratuit. Tes projets ne sont pas effacés.
+Si un paiement de renouvellement échoue, Stripe réessaie et tu gardes ton offre pendant ce temps. S’il n’aboutit pas, ton compte revient au Gratuit, dans Iris et dans Hestia. Tes projets ne sont pas effacés.
 
 ## 6. Le renouvellement
 
@@ -75,23 +80,25 @@ Ton abonnement repart tout seul pour un mois ou pour un an, selon ce que tu as c
 - **Pour une offre plus grande**, le changement est immédiat. Tu ne paies que la différence, pour les jours qui restent. La limite d’utilisation d’Iris grandit aussitôt, pour les jours qui restent elle aussi.
 - **Pour une offre plus petite, ou pour passer de l’année au mois**, le changement se fait à la fin de la période déjà payée.
 
-Si tu dépasses les limites de ta nouvelle offre, rien n’est effacé. Tu ne peux simplement plus rien ajouter tant que tu es au-dessus.
+Si tu dépasses les limites de ta nouvelle offre, rien n’est effacé, ni dans Iris ni dans Hestia. Tu ne peux simplement plus rien ajouter tant que tu es au-dessus. Dans Hestia, les messages de tous tes projets continuent d’arriver.
 
 ## 8. Arrêter ton abonnement
 
-Tu arrêtes quand tu veux, sans raison à donner et sans frais : dans Iris, page Réglages › Abonnement, bouton « Revenir en Gratuit ». Tu peux aussi nous écrire à {{email}}.
+Tu arrêtes quand tu veux, sans raison à donner et sans frais : dans ton compte Nakiros, page [Abonnement](https://auth.nakiros.com/abonnement), bouton « Résilier mon abonnement ». L’arrêt vaut pour Iris et pour Hestia. Tu peux aussi nous écrire à {{email}}.
 
 Tu gardes ton offre jusqu’à la fin de la période payée, puis ton compte passe au Gratuit. Tes projets restent là. Jusqu’à cette date, tu peux changer d’avis et reprendre.
 
 La période entamée n’est pas remboursée, sauf quand la loi ou ces CGV le prévoient.
 
-**Attention :** supprimer ton compte arrête l’abonnement tout de suite. Si tu veux profiter de la période payée, attends sa fin.
+**Attention :** supprimer ton compte Nakiros arrête l’abonnement tout de suite, et efface ce que tu as dans Iris et dans Hestia. Si tu veux profiter de la période payée, attends sa fin.
 
 ## 9. L’utilisation d’Iris et les recharges
 
+Cet article ne concerne qu’Iris. Hestia n’a ni limite d’utilisation par mois, ni recharge.
+
 - La limite d’utilisation repart à chaque mois d’abonnement, le jour du paiement, même si tu paies à l’année.
 - Ce que tu n’utilises pas dans le mois ne passe pas au mois suivant.
-- Quand la limite du mois est atteinte, Iris s’arrête jusqu’à ce que la limite reparte. Le reste du service marche : l’atelier, la médiathèque, la publication. Pour continuer tout de suite, prends une recharge ou l’offre au-dessus.
+- Quand la limite du mois est atteinte, Iris s’arrête jusqu’à ce que la limite reparte. Le reste du service marche : l’atelier, la médiathèque, la publication, et Hestia. Pour continuer tout de suite, prends une recharge ou l’offre au-dessus.
 - Une recharge ajoute de l’utilisation d’Iris en proportion de son prix : 10 €, c’est environ la moitié d’un mois d’Essentiel ; 25 €, environ un mois et un tiers.
 - Elle ne sert qu’une fois la limite du mois atteinte. Si tu en as plusieurs, la plus ancienne sert d’abord.
 - Elle reste valable 12 mois après l’achat. Après, ce qui n’a pas servi est perdu.
@@ -104,20 +111,25 @@ Tu as 14 jours après ta commande pour te rétracter, sans donner de raison et s
 
 **Comment faire**, au choix :
 
-- en ligne, dans Iris : {{withdrawal}}. Tu confirmes ton nom, le contrat et ton adresse e-mail, puis « Confirmer la rétractation » ;
+- en ligne, pour ton abonnement, dans ton compte Nakiros : [Renoncer au contrat ici](https://auth.nakiros.com/abonnement?retracter) ;
+- en ligne, pour une recharge, dans Iris : {{withdrawal}} ;
 - par e-mail à {{email}}, avec une phrase claire ;
 - avec le formulaire à la fin de cette page.
 
-Nous te confirmons la réception par écrit, avec la date et l’heure.
+En ligne, tu confirmes ton nom, le contrat et ton adresse e-mail, puis « Confirmer la rétractation ». Nous te confirmons la réception par écrit, avec la date et l’heure.
+
+Te rétracter arrête l’abonnement tout de suite, dans Iris et dans Hestia. Ton compte revient au Gratuit et tes projets restent là.
 
 **Ton remboursement.** Nous te remboursons au plus tard 14 jours après avoir reçu ta décision, par le même moyen de paiement, sans frais pour toi.
 
-**Si tu n’as pas demandé à commencer tout de suite.** Nous te remboursons tout, même si tu as déjà utilisé ton offre ou ta recharge. C’est pourquoi, pendant ces 14 jours, Iris a un budget d’essai réduit : un dollar d’IA par commande.
+**Si tu n’as pas demandé à commencer tout de suite.** Nous te remboursons tout, même si tu as déjà utilisé ton offre ou ta recharge. C’est pourquoi, pendant ces 14 jours, Iris a un budget d’essai réduit : un dollar d’IA par commande. Hestia, elle, s’ouvre en entier.
 
 **Si tu as demandé que ton abonnement commence tout de suite**, en cochant la case avant de payer, tu peux quand même te rétracter pendant 14 jours. Tu paies alors la part du service déjà fournie jusqu’à ta rétractation, et nous te remboursons le reste. Cette part est la somme de :
 
 - 70 % du prix payé, pour les jours commencés depuis ta commande, sur tous les jours de la période payée. Un nouveau jour commence toutes les 24 heures, à l’heure de ta commande ;
 - 30 % du prix d’un mois (un douzième du prix si tu paies à l’année), pour la part de la limite d’utilisation du mois que tu as utilisée, arrondie au pour cent au-dessus.
+
+Ce que tu fais dans Hestia n’ajoute rien à cette part.
 
 **Un exemple.** Tu prends l’Essentiel au mois, 19 €, le 1er mars à 10 h, et tu te rétractes le 3 mars à 15 h. Tu as commencé 3 jours sur 31 : 70 % × 19 € × 3/31 = 1,29 €. Tu as utilisé 10 % de la limite d’utilisation du mois : 30 % × 19 € × 10 % = 0,57 €. Tu paies 1,86 €, et nous te remboursons 17,14 €.
 
@@ -181,7 +193,7 @@ Si tu es un consommateur et que notre réponse ne te convient pas, ou si tu n’
 
 **Le service.** Si un changement t’enlève quelque chose d’important dans l’offre que tu paies, nous te prévenons au moins 30 jours avant. Une baisse de la limite d’utilisation d’Iris en est un, et nous ne la faisons jamais pendant une période déjà payée. Tu peux alors arrêter tout de suite, et nous te remboursons la période qui reste.
 
-**L’arrêt.** Si Iris devait fermer, nous te préviendrions au moins 30 jours avant. Nous te rembourserions la période payée mais non fournie, et ce qui reste de tes recharges.
+**L’arrêt.** Si Iris ou Hestia devait fermer, nous te préviendrions au moins 30 jours avant. Tu pourrais alors arrêter ton abonnement tout de suite, et nous te rembourserions la période qui reste. Si les deux fermaient, nous te rembourserions la période payée mais non fournie. Si Iris fermait, nous te rembourserions aussi ce qui reste de tes recharges.
 
 ## 15. Le droit qui s’applique
 
@@ -203,7 +215,7 @@ Remplis et renvoie ce formulaire seulement si tu veux te rétracter.
 >
 > Adresse du consommateur :
 >
-> Adresse e-mail du compte Iris :
+> Adresse e-mail du compte Nakiros :
 >
 > Signature du consommateur (uniquement si le formulaire est envoyé sur papier) :
 >

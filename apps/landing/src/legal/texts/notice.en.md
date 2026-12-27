@@ -2,7 +2,7 @@
 
 - Nakiros is a brand of Thomas Ailleaume, a French sole trader (entrepreneur individuel), SIREN {{siren}}.
 - The sites are hosted by Cloudflare.
-- A question or a problem? One address is enough: {{contact}}.
+- A question or a problem? One address is enough: {{email}}.
 
 ---
 
@@ -13,12 +13,12 @@
 - **Brand:** Nakiros
 - **French company number (SIREN):** {{siren}}
 - **Address:** {{address}}
-- **Email:** {{contact}}
+- **Email:** {{email}}
 - **Phone:** {{phone}}
 - **VAT:** not applicable, French small-business exemption
 - **Publication director:** Thomas Ailleaume
 
-This notice covers nakiros.com, iris.nakiros.com and the Iris app for Mac.
+This notice covers nakiros.com, auth.nakiros.com, iris.nakiros.com, hestia.nakiros.com, the Iris app for Mac and Windows, and the Hestia app for Mac.
 
 ## Host
 
@@ -26,15 +26,15 @@ Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, United States. P
 
 ## What is protected
 
-The Nakiros name, Iris and the other characters, the drawings, the texts and the software are protected. You may not reuse them without our written consent.
+The Nakiros name, Iris, Hestia and the other characters, the drawings, the texts and the software are protected. You may not reuse them without our written consent.
 
 The brands shown in the home page examples are made up. The fonts are free: [their licences](/fonts/LICENCES.txt).
 
-Instagram, Facebook, TikTok, YouTube, LinkedIn, Google, Claude and Mac are trademarks of their owners. Nakiros is neither their partner nor endorsed by them.
+Instagram, Facebook, TikTok, YouTube, LinkedIn, Google, Claude, ChatGPT, Mac and Windows are trademarks of their owners. Nakiros is neither their partner nor endorsed by them.
 
 ## Reporting illegal content
 
-Write to {{contact}} with the address of the content and the reason. The steps are in the [terms of use](/en/terms/#16-reporting-content).
+Write to {{email}} with the address of the content and the reason. The steps are in the [terms of use](/en/terms/#16-reporting-content).
 
 ## The other texts
 

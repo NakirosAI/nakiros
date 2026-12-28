@@ -52,7 +52,7 @@ For Iris to work on the AI we pay for, you must have accepted the latest version
 
 **Your own Claude or ChatGPT subscription.** Every account can use it, in two ways:
 
-- **In the app for Mac or Windows**, you connect your subscription, and Iris thinks and writes with it.
+- **On your computer, with the app for Mac or Windows**, you connect your subscription, and Iris thinks and writes with it, whether you write to her in the app, in your browser or on your phone. Your computer is the one answering: it has to be on, with the app running. If not, your message waits for it. It only answers you, and your plan only takes its place if you ask for it. You can cut it off whenever you like under Réglages › Iris (Settings).
 - **In Claude or ChatGPT**, you connect your Iris account. Your Claude or your ChatGPT then reads your projects, and creates or changes what you ask it to. It can neither approve, nor publish, nor erase. What it changed can be read again and undone under Discuter (Chat), and you disconnect it whenever you like under Settings › Iris (Réglages › Iris).
 
 You can connect your Claude and your ChatGPT at the same time. With the free account, together they create 5 pieces of content a month at most, and only one free account can be connected from the same browser. Neither limit applies with a paid plan.

@@ -52,7 +52,7 @@ Pour qu’Iris travaille sur l’IA que nous payons, tu dois avoir accepté la d
 
 **Ton propre abonnement Claude ou ChatGPT.** Tous les comptes peuvent s’en servir, de deux façons :
 
-- **Dans l’app pour Mac ou pour Windows**, tu connectes ton abonnement, et Iris réfléchit et écrit avec lui.
+- **Sur ton ordinateur, avec l’app pour Mac ou pour Windows**, tu connectes ton abonnement, et Iris réfléchit et écrit avec lui, que tu lui écrives dans l’app, dans ton navigateur ou sur ton téléphone. C’est ton ordinateur qui répond : il doit être allumé, avec l’app lancée. Sinon, ton message l’attend. Il ne répond qu’à toi, et ton offre ne prend sa place que si tu le demandes. Tu le coupes quand tu veux dans Réglages › Iris.
 - **Chez Claude ou ChatGPT**, tu relies ton compte Iris. Ton Claude ou ton ChatGPT lit alors tes projets, et il crée ou change ce que tu lui demandes. Il ne peut ni valider, ni publier, ni effacer. Ce qu’il a changé se relit et s’annule dans Discuter, et tu le déconnectes quand tu veux dans Réglages › Iris.
 
 Tu peux relier ton Claude et ton ChatGPT en même temps. Avec le compte gratuit, ils créent ensemble 5 contenus par mois au plus, et un seul compte gratuit peut être relié depuis un même navigateur. Ces deux limites n’existent pas avec une offre payante.

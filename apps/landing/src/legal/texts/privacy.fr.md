@@ -87,6 +87,15 @@ Avec le compte gratuit, nous gardons aussi la date des contenus qu’elle a cré
 **Pourquoi :** laisser entrer l’app que tu as choisie, donc notre contrat, et éviter que les limites du compte gratuit soient contournées, c’est notre intérêt légitime.\
 **Combien de temps :** l’autorisation et la clé, jusqu’à ce que tu déconnectes l’app. Le numéro du navigateur, tant qu’une app est reliée à ton compte gratuit. Les dates de création, deux mois.
 
+### Ton ordinateur relié
+
+Si tu relies ton ordinateur pour qu’Iris y travaille avec ton abonnement, nous gardons son modèle (« MacBook Pro » ou « PC », jamais le nom que tu lui as donné), son système, la version de l’app et ce qu’elle sait faire, le jour où tu l’as relié, la dernière fois qu’il a donné de ses nouvelles, et si ton Claude et ton ChatGPT y sont connectés. L’adresse de ces comptes et leur mot de passe ne nous arrivent jamais. La clé qui fait entrer ton ordinateur reste chez lui : nous n’en avons qu’une version illisible.
+
+Nous gardons aussi ton choix entre ton Claude, ton ChatGPT et ton offre, et les messages qui attendent ton ordinateur, avec ce qu’il doit lire pour y répondre.
+
+**Pourquoi :** faire répondre ton ordinateur, où que tu écrives, et te dire s’il est là, donc notre contrat.\
+**Combien de temps :** l’ordinateur, jusqu’à ce que tu le coupes ou que tu en relies un autre. Ton choix, tant que ton compte existe. Un message en attente, jusqu’à sa réponse ou jusqu’à ce que tu le reprennes ; si ton ordinateur n’a pas pu y répondre, 30 jours au plus.
+
 ### Ce que tu envoies par un lien d’envoi
 
 Ton Claude ou ton ChatGPT relié peut te donner un lien pour déposer des photos et des vidéos dans la médiathèque d’un projet. La page qu’il ouvre montre le nom du projet, celui du dossier et celui de l’app. Rien d’autre de ton projet ne s’y voit.
@@ -165,7 +174,7 @@ Iris réfléchit de l’une de ces deux façons.
 
 **Avec notre Claude**, l’IA d’Anthropic, compris dans les offres payantes. Ce qu’Iris doit lire part de notre service vers Anthropic, en passant par la passerelle IA de Cloudflare : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. Anthropic et Cloudflare sont nos sous-traitants : ils traitent ces données pour nous, seulement pour te répondre, et pas pour entraîner leurs modèles.
 
-**Avec ton propre abonnement Claude ou ChatGPT**, dans l’app sur ton ordinateur, si tu l’y connectes. L’app se sert de Claude Code, le programme d’Anthropic, ou de Codex, celui d’OpenAI, installé sur ton ordinateur. Tu te connectes sur leur page : nous ne voyons ni ton mot de passe ni ta session, et le nom de ce compte reste sur ton ordinateur. Ce qu’Iris doit lire pour répondre part alors de ton ordinateur vers Anthropic ou OpenAI : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. L’entreprise les traite selon le contrat que tu as avec elle et les réglages de ton compte. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles.
+**Avec ton propre abonnement Claude ou ChatGPT**, par l’app installée sur ton ordinateur, si tu l’y connectes. Que tu écrives à Iris dans l’app, dans ton navigateur ou sur ton téléphone, c’est ton ordinateur qui répond. L’app se sert de Claude Code, le programme d’Anthropic, ou de Codex, celui d’OpenAI, installé sur ton ordinateur. Tu te connectes sur leur page : nous ne voyons ni ton mot de passe ni ta session, et le nom de ce compte reste sur ton ordinateur. Ce qu’Iris doit lire pour répondre va de notre service à ton ordinateur, puis de ton ordinateur à Anthropic ou OpenAI : ta question, les fichiers que tu joins, des textes de ton projet, tes posts et leurs chiffres, parfois des photos. La réponse revient par notre service, qui te la montre là où tu as écrit. L’entreprise traite ces données selon le contrat que tu as avec elle et les réglages de ton compte. C’est là que tu choisis si tes échanges peuvent servir à améliorer ses modèles.
 
 **Les fichiers que tu joins.** D’une image, l’IA reçoit une copie réduite. D’un PDF ou d’un texte, elle reçoit ce qui y est écrit, ou seulement le début si c’est long. Les fichiers de tes derniers messages repartent avec tes questions suivantes, pour qu’Iris puisse y revenir.
 

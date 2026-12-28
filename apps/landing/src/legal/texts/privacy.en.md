@@ -87,6 +87,15 @@ With the free account, we also keep the dates of the content it created, to coun
 **Why:** to let in the app you chose, so our contract, and to keep the limits of the free account from being worked around, which is our legitimate interest.\
 **How long:** the authorisation and the key, until you disconnect the app. The browser’s number, as long as an app is connected to your free account. The creation dates, two months.
 
+### Your linked computer
+
+If you link your computer so that Iris works there with your subscription, we keep its model (“MacBook Pro” or “PC”, never the name you gave it), its system, the version of the app and what it can do, the day you linked it, the last time it checked in, and whether your Claude and your ChatGPT are connected on it. The address of those accounts and their password never reach us. The key that lets your computer in stays on it: we only have an unreadable version.
+
+We also keep your choice between your Claude, your ChatGPT and your plan, and the messages waiting for your computer, with what it has to read to answer them.
+
+**Why:** to have your computer answer, wherever you write from, and to tell you whether it is there, so our contract.\
+**How long:** the computer, until you cut it off or link another one. Your choice, as long as your account exists. A waiting message, until it is answered or you take it back; if your computer could not answer it, 30 days at most.
+
 ### What you send through an upload link
 
 Your connected Claude or ChatGPT can give you a link to drop photos and videos into a project’s media library. The page it opens shows the name of the project, of the folder and of the app. Nothing else from your project can be seen there.
@@ -165,7 +174,7 @@ Iris thinks in one of these two ways.
 
 **With our Claude**, Anthropic’s AI, included in the paid plans. What Iris has to read goes from our service to Anthropic, through Cloudflare’s AI gateway: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. Anthropic and Cloudflare are our processors: they handle this data for us, only to answer you, and not to train their models.
 
-**With your own Claude or ChatGPT subscription**, in the app on your computer, if you connect it there. The app uses Claude Code, Anthropic’s program, or Codex, OpenAI’s, installed on your computer. You sign in on their page: we see neither your password nor your session, and the name of that account stays on your computer. What Iris has to read to answer then goes from your computer to Anthropic or OpenAI: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. The company processes them under the contract you have with it and the settings of your account. That is where you choose whether your exchanges can help improve its models.
+**With your own Claude or ChatGPT subscription**, through the app installed on your computer, if you connect it there. Whether you write to Iris in the app, in your browser or on your phone, your computer is the one answering. The app uses Claude Code, Anthropic’s program, or Codex, OpenAI’s, installed on your computer. You sign in on their page: we see neither your password nor your session, and the name of that account stays on your computer. What Iris has to read to answer goes from our service to your computer, then from your computer to Anthropic or OpenAI: your question, the files you attach, texts from your project, your posts and their figures, sometimes photos. The answer comes back through our service, which shows it to you where you wrote. The company processes this data under the contract you have with it and the settings of your account. That is where you choose whether your exchanges can help improve its models.
 
 **The files you attach.** Of an image, the AI receives a reduced copy. Of a PDF or a text file, it receives what is written in it, or only the beginning if it is long. The files of your latest messages go out again with your next questions, so Iris can come back to them.
 

@@ -68,11 +68,16 @@ A feature marked “soon” (« bientôt ») is not there yet. Don’t count o
 **Publishing to your networks.** When Iris offers it for a network, starting with TikTok, she can publish for you on the account you linked. Nothing goes out without you:
 
 - you see a preview of the content and the account it will go to;
-- you choose who can see it and what others can do with it, such as comment; nothing is chosen in advance;
-- you say whether it promotes your own brand or someone else’s;
+- depending on the network, you choose who can see it and what others can do with it, such as comment; on TikTok, nothing is chosen in advance;
+- depending on the network, you say whether it promotes your own brand or someone else’s;
+- on YouTube, you choose who can see the video: everyone, people who have its link, or only you. You check the title and the description, and you say whether the video is made for kids and whether it shows realistic images made by AI;
 - then you confirm. Nothing is sent to the network before that.
 
 You can also pick a date: the content then goes out at that time, with the settings you approved. Until then, you can change or cancel it. Once published, it may take a few minutes to appear, and Iris tells you where it stands. To take it down afterwards, you do it on the network.
+
+On YouTube, only a public video can be scheduled. It is sent as soon as you confirm: it waits on your channel, private, and YouTube makes it public at the planned time. You can still change its date in Iris, or turn it back into a draft: it then stays private. If you edit the content in Iris, YouTube keeps the version already sent.
+
+**Replying to comments.** On Instagram, Facebook and YouTube, Iris can show you the comments under your posts and suggest a reply. It goes out in the name of your account, and only when you publish it.
 
 On a network where Iris doesn’t offer this, you do the publishing.
 
@@ -102,17 +107,20 @@ You agree not to use the service to:
 - publish or prepare content that is illegal, hateful, violent, or that harasses someone;
 - mislead people: fake reviews, false identity, scams, promises you know to be untrue;
 - use someone’s work or image without their consent;
+- create, edit or publish an intimate or sexual image of a person without their consent, whether made by AI or not, or any sexual image of a child;
 - send bulk messages to people who did not ask for them;
 - get into someone else’s account, get around the service’s limits or security, such as Iris’s usage limit, or those of the free account by opening several accounts, or overload it;
 - resell access to the service, or copy it to build another one.
 
 ## 9. The accounts you link
 
-You can link an Instagram, Facebook, TikTok, YouTube or LinkedIn account when Iris offers it. It is optional. Iris then reads your posts and their figures to help you take stock and, on a network where she offers it, publishes what you approved (see section 5).
+You can link an Instagram, Facebook, TikTok, YouTube or LinkedIn account when Iris offers it. It is optional. Iris then reads your posts and their figures to help you take stock and, on a network where she offers it, reads the comments, publishes what you approved and sends your replies (see section 5).
+
+**YouTube.** Iris uses YouTube API Services, provided by Google. By using Iris with YouTube, you agree to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms). What Iris reads and sends, and how to withdraw your consent, is described in the [privacy policy](/en/privacy/).
 
 These networks have their own rules, and you still have to follow them. We don’t decide what they accept, refuse or change: a network may limit how many posts you make a day, refuse content or take it down. When you publish to TikTok, you also agree to its [Music Usage Confirmation](https://www.tiktok.com/legal/page/global/music-usage-confirmation/en) and, for branded content, its [Branded Content Policy](https://www.tiktok.com/legal/page/global/bc-policy/en).
 
-You can unlink an account at any time. Iris then publishes nothing more on it, not even what was scheduled. What is already published stays on the network until you delete it there.
+You can unlink an account at any time. Iris then publishes nothing more on it, not even what was scheduled. A video scheduled on YouTube stays on your channel, private. But if you first withdrew Iris’s access at Google, she can no longer stop it: the video goes public on its date, unless you change that in YouTube Studio. What is already published stays on the network until you delete it there.
 
 ## 10. Working with others
 

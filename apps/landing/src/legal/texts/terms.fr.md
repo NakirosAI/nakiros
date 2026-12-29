@@ -68,11 +68,16 @@ Une fonction marquée « bientôt » n’est pas encore là. Ne t’engage pas
 **Publier sur tes réseaux.** Quand Iris le propose pour un réseau, à commencer par TikTok, elle peut publier pour toi sur le compte que tu as relié. Rien ne part sans toi :
 
 - tu vois l’aperçu du contenu et le compte sur lequel il va partir ;
-- tu choisis qui pourra le voir et ce que les autres pourront faire, comme commenter ; rien n’est choisi d’avance ;
-- tu indiques s’il fait la promotion de ta marque ou de celle d’un autre ;
+- selon le réseau, tu choisis qui pourra le voir et ce que les autres pourront faire, comme commenter ; sur TikTok, rien n’est choisi d’avance ;
+- selon le réseau, tu indiques s’il fait la promotion de ta marque ou de celle d’un autre ;
+- sur YouTube, tu choisis qui pourra voir la vidéo : tout le monde, les personnes qui ont son lien, ou toi seulement. Tu relis le titre et la description, et tu dis si la vidéo est faite pour les enfants et si elle montre des images réalistes faites par IA ;
 - puis tu confirmes. Rien n’est envoyé au réseau avant.
 
 Tu peux aussi choisir une date : le contenu part alors à l’heure prévue, avec les réglages que tu as validés. Jusque-là, tu peux le changer ou l’annuler. Une fois publié, il peut mettre quelques minutes à apparaître, et Iris te dit où il en est. Pour le retirer ensuite, tu passes par le réseau.
+
+Sur YouTube, seule une vidéo publique peut être programmée. Elle est envoyée dès que tu confirmes : elle attend sur ta chaîne, privée, et YouTube la rend publique à l’heure prévue. Tu peux encore changer sa date dans Iris, ou la repasser en brouillon : elle reste alors privée. Si tu retouches le contenu dans Iris, YouTube garde la version déjà envoyée.
+
+**Répondre aux commentaires.** Sur Instagram, Facebook et YouTube, Iris peut te montrer les commentaires reçus sous tes posts et te proposer une réponse. Elle part au nom de ton compte, et seulement quand tu la publies.
 
 Sur un réseau où Iris ne le propose pas, c’est toi qui publies.
 
@@ -102,17 +107,20 @@ Tu t’engages à ne pas utiliser le service pour :
 - publier ou préparer un contenu illégal, haineux, violent, ou qui harcèle quelqu’un ;
 - tromper : faux avis, fausse identité, arnaque, promesse que tu sais fausse ;
 - utiliser le travail ou l’image d’une personne sans son accord ;
+- créer, modifier ou publier une image intime ou sexuelle d’une personne sans son accord, faite par IA ou non, ni aucune image sexuelle d’un enfant ;
 - envoyer des messages en masse à des gens qui n’ont rien demandé ;
 - entrer dans le compte d’un autre, contourner les limites ou la sécurité du service, comme la limite d’utilisation d’Iris, ou celles du compte gratuit en ouvrant plusieurs comptes, ou le surcharger ;
 - revendre l’accès au service, ou le copier pour en faire un autre.
 
 ## 9. Les comptes que tu relies
 
-Tu peux relier un compte Instagram, Facebook, TikTok, YouTube ou LinkedIn quand Iris le propose. C’est facultatif. Iris lit alors tes posts et leurs chiffres pour t’aider à faire le point et, sur un réseau où elle le propose, publie ce que tu as validé (voir l’article 5).
+Tu peux relier un compte Instagram, Facebook, TikTok, YouTube ou LinkedIn quand Iris le propose. C’est facultatif. Iris lit alors tes posts et leurs chiffres pour t’aider à faire le point et, sur un réseau où elle le propose, lit les commentaires, publie ce que tu as validé et envoie tes réponses (voir l’article 5).
+
+**YouTube.** Iris se sert des services de l’API YouTube, fournis par Google. En utilisant Iris avec YouTube, tu acceptes que les [conditions d’utilisation de YouTube](https://www.youtube.com/t/terms) s’appliquent à toi. Ce qu’Iris lit et envoie, et comment retirer ton accord, est décrit dans la [politique de confidentialité](/confidentialite/).
 
 Ces réseaux ont leurs propres règles, et tu restes tenu de les suivre. Nous ne décidons pas de ce qu’ils acceptent, refusent ou changent : un réseau peut limiter le nombre de publications par jour, refuser un contenu ou le retirer. Quand tu publies sur TikTok, tu acceptes aussi sa [confirmation d’utilisation de la musique](https://www.tiktok.com/legal/page/global/music-usage-confirmation/fr) et, pour un contenu de marque, sa [politique sur le contenu de marque](https://www.tiktok.com/legal/page/global/bc-policy/fr).
 
-Tu peux délier un compte à tout moment. Iris n’y publie alors plus rien, même ce qui était programmé. Ce qui est déjà publié reste sur le réseau tant que tu ne l’y effaces pas.
+Tu peux délier un compte à tout moment. Iris n’y publie alors plus rien, même ce qui était programmé. Une vidéo programmée sur YouTube reste sur ta chaîne, privée. Mais si tu as d’abord retiré l’accord d’Iris chez Google, elle ne peut plus l’arrêter : la vidéo sort à sa date, sauf si tu la changes dans YouTube Studio. Ce qui est déjà publié reste sur le réseau tant que tu ne l’y effaces pas.
 
 ## 10. Travailler à plusieurs
 

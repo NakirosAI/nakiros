@@ -73,10 +73,30 @@ The email addresses of the people you invite, and their role.
 
 The name of your account, the key the network gives us, kept encrypted, and your posts with their figures.
 
-On Instagram and Facebook, we also read the comments under your recent posts: their text, the name of whoever wrote them and their date. We use them to show them to you and help you reply.
+On Instagram, Facebook and YouTube, we also read the comments under your recent posts: their text, the name of whoever wrote them, their date, their number of likes, and whether you have already replied. We use them to show them to you and help you reply.
 
 **Why:** to help you take stock, when you chose it.\
-**How long:** posts and figures, 30 days at most. Comments, 60 days at most. The key, until you unlink the account.
+**How long:** posts and figures, 30 days at most after they were last read. Comments, 60 days at most, and never more than 30 days without being read again. The name of the account and the key, until you unlink the account.
+
+### Your YouTube channel
+
+For YouTube, Iris uses YouTube API Services, provided by Google. You give your consent on Google’s page: we receive a key, never your password.
+
+- **What Iris reads:** the name, ID and subscriber count of your channel; your latest public videos, with their title, description, thumbnail, date and figures; and, if your consent allows it, the comments under your recent videos.
+- **What she sends, when you confirm it:** your Short, its title, its description, its date, who can see it, whether it is made for kids and whether it shows realistic images made by AI; and your replies to comments.
+- **What she changes afterwards:** only the date and visibility of the videos she sent, when you change their date, turn them back into drafts or publish them in Iris.
+- **What she does not do:** the consent Google asks you for also allows editing and deleting your videos and comments. Iris deletes nothing on your channel, and does not touch videos she did not send.
+
+We use this data to show you your results, publish your Shorts and help you reply, and for nothing else: we do not sell it, we do not use it for advertising and we do not train any AI with it. When you ask Iris to take stock or suggest a reply, the AI she uses reads what it needs to answer you (see section 4).
+
+On its way to YouTube, the video goes through our servers. The file is deleted as soon as YouTube has received it or, if the upload does not go through, after two days at most.
+
+**To withdraw your consent**, unlink your channel under Réglages › Où et comment ça part (Settings). What we had read is deleted at once, and the consent is revoked at Google, unless the same channel is still linked to another project. You can also revoke it on [the security page of your Google Account](https://security.google.com/settings/security/permissions): Iris then no longer has access to your channel, and everything she kept from it is deleted within 30 days at most: its name, the key, the videos, the figures and the comments. In both cases, your channel’s address stays in your project’s settings: you can delete it there at any time. What is on YouTube stays there: you delete it in YouTube Studio.
+
+What Google does with your data is described in the [Google Privacy Policy](https://www.google.com/policies/privacy). The [YouTube Terms of Service](https://www.youtube.com/t/terms) also apply, and Iris follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy). For a question or a complaint, write to {{email}}.
+
+**Why:** to show you your results, publish what you approved and help you reply, so our contract.\
+**How long:** as for your other linked networks. The tracking of a published Short goes with its content.
 
 ### Your connected Claude and ChatGPT
 
@@ -217,7 +237,7 @@ We sell nothing to anyone. We rely on these providers, and each one gets only wh
 - **Anthropic or OpenAI, with your own account there**, if you have Iris work on it, or if you connect your Claude or your ChatGPT: they receive what must be read to do what you ask (see section 4).
 - **Stripe** handles payments and invoices, if you buy something.
 - **Apple, Google, Mozilla or Microsoft**, if you accept notifications: they carry them to your phone, without being able to read them.
-- **Meta, TikTok, YouTube or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose. When you reply to a comment, Meta receives your reply.
+- **Meta, TikTok, Google (for YouTube) or LinkedIn**, if you link an account. When you publish, the network receives the content, its text and the settings you chose. When you reply to a comment, the network where it was written receives your reply: Meta for Instagram and Facebook, Google for YouTube.
 
 On our side, the management tool shows the state of accounts and figures, never your content. We only look at a project if you ask us to, or if the law requires it.
 

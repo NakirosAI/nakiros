@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { About } from './components/About';
 import { End } from './components/End';
 import { Family } from './components/Family';
 import { Faq } from './components/Faq';
@@ -37,6 +38,7 @@ export default function App() {
         <Trades trade={trade} onTrade={setTrade} />
         <PhraseTest />
         <Today />
+        <About />
         <Family />
         <Start />
         <Faq />

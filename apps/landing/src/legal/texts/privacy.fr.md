@@ -73,10 +73,30 @@ L’adresse e-mail des personnes que tu invites et leur rôle.
 
 Le nom de ton compte, la clé que le réseau nous donne, gardée chiffrée, et tes posts avec leurs chiffres.
 
-Sur Instagram et Facebook, nous lisons aussi les commentaires sous tes posts récents : leur texte, le nom de qui les a écrits et leur date. Ils servent à te les montrer et à t’aider à y répondre.
+Sur Instagram, Facebook et YouTube, nous lisons aussi les commentaires sous tes posts récents : leur texte, le nom de qui les a écrits, leur date, leur nombre de « J’aime », et si tu y as déjà répondu. Ils servent à te les montrer et à t’aider à y répondre.
 
 **Pourquoi :** t’aider à faire le point, quand tu l’as choisi.\
-**Combien de temps :** les posts et les chiffres, 30 jours au plus. Les commentaires, 60 jours au plus. La clé, jusqu’à ce que tu délies le compte.
+**Combien de temps :** les posts et les chiffres, 30 jours au plus après leur dernière lecture. Les commentaires, 60 jours au plus, et jamais plus de 30 jours sans être relus. Le nom du compte et la clé, jusqu’à ce que tu délies le compte.
+
+### Ta chaîne YouTube
+
+Pour YouTube, Iris se sert des services de l’API YouTube, fournis par Google. Tu donnes ton accord sur la page de Google : nous recevons une clé, jamais ton mot de passe.
+
+- **Ce qu’Iris lit :** le nom, l’identifiant et le nombre d’abonnés de ta chaîne ; tes dernières vidéos publiques, avec leur titre, leur description, leur image, leur date et leurs chiffres ; et, si ton accord le permet, les commentaires sous tes vidéos récentes.
+- **Ce qu’elle envoie, quand tu le confirmes :** ton Short, son titre, sa description, sa date, qui peut le voir, s’il est fait pour les enfants et s’il montre des images réalistes faites par IA ; et tes réponses aux commentaires.
+- **Ce qu’elle change ensuite :** seulement la date et la visibilité des vidéos qu’elle a envoyées, quand tu changes leur date, que tu les repasses en brouillon ou que tu les publies dans Iris.
+- **Ce qu’elle ne fait pas :** l’accord que Google te demande permet aussi de modifier et de supprimer tes vidéos et tes commentaires. Iris ne supprime rien sur ta chaîne, et ne touche pas aux vidéos qu’elle n’a pas envoyées.
+
+Nous nous servons de ces données pour te montrer tes résultats, publier tes Shorts et t’aider à répondre, et pour rien d’autre : nous ne les vendons pas, nous n’en faisons pas de publicité et nous n’entraînons aucune IA avec. Quand tu demandes à Iris de faire le point ou de te proposer une réponse, l’IA dont elle se sert lit ce qu’il lui faut pour te répondre (voir l’article 4).
+
+Avant d’arriver chez YouTube, la vidéo passe par nos serveurs. Le fichier est effacé dès que YouTube l’a reçu ou, si l’envoi n’aboutit pas, au bout de deux jours au plus.
+
+**Pour retirer ton accord**, délie ta chaîne dans Réglages › Où et comment ça part. Ce que nous avions lu s’efface aussitôt, et l’accord est retiré chez Google, sauf si la même chaîne est encore reliée à un autre projet. Tu peux aussi le retirer sur [la page de sécurité de ton compte Google](https://security.google.com/settings/security/permissions) : Iris n’a alors plus accès à ta chaîne, et tout ce qu’elle en gardait s’efface en 30 jours au plus : son nom, la clé, les vidéos, les chiffres et les commentaires. Dans les deux cas, l’adresse de ta chaîne reste dans les réglages de ton projet : tu l’y effaces quand tu veux. Ce qui est sur YouTube y reste : tu l’effaces dans YouTube Studio.
+
+Ce que Google fait de tes données est décrit dans [ses règles de confidentialité](https://www.google.com/policies/privacy). Les [conditions d’utilisation de YouTube](https://www.youtube.com/t/terms) s’appliquent aussi, et Iris suit [les règles de Google pour les données reçues de ses API](https://developers.google.com/terms/api-services-user-data-policy). Pour une question ou une réclamation, écris à {{email}}.
+
+**Pourquoi :** te montrer tes résultats, publier ce que tu as validé et t’aider à répondre, donc notre contrat.\
+**Combien de temps :** comme pour tes autres réseaux reliés. Le suivi d’un Short publié part avec son contenu.
 
 ### Ton Claude et ton ChatGPT reliés
 
@@ -217,7 +237,7 @@ Nous ne vendons rien à personne. Nous passons par ces prestataires, et chacun n
 - **Anthropic ou OpenAI, avec ton propre compte chez eux**, si tu y fais travailler Iris, ou si tu relies ton Claude ou ton ChatGPT : ils reçoivent ce qu’il faut lire pour faire ce que tu demandes (voir l’article 4).
 - **Stripe** s’occupe des paiements et des factures, si tu achètes.
 - **Apple, Google, Mozilla ou Microsoft**, si tu acceptes les notifications : ils les portent jusqu’à ton téléphone, sans pouvoir les lire.
-- **Meta, TikTok, YouTube ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis. Quand tu réponds à un commentaire, Meta reçoit ta réponse.
+- **Meta, TikTok, Google (pour YouTube) ou LinkedIn**, si tu relies un compte. Quand tu publies, le réseau reçoit le contenu, son texte et les réglages que tu as choisis. Quand tu réponds à un commentaire, le réseau où il a été écrit reçoit ta réponse : Meta pour Instagram et Facebook, Google pour YouTube.
 
 De notre côté, l’outil de gestion montre l’état des comptes et des chiffres, jamais tes contenus. Nous ne regardons un projet que si tu nous le demandes, ou si la loi nous y oblige.
 

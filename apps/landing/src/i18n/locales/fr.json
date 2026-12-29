@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nakiros : des assistants qui ont chacun leur métier",
-    "description": "Iris lit ton site, te pose les bonnes questions et prépare avec toi des posts que personne d’autre ne pourrait signer. Le compte est gratuit, et Iris est comprise à partir de 19 € par mois.",
+    "description": "Iris by Nakiros lit ton site, te pose les bonnes questions et prépare avec toi des posts que personne d’autre ne pourrait signer. Le compte est gratuit, et Iris est comprise à partir de 19 € par mois.",
     "ogAlt": "Iris, l’assistante de Nakiros, et son sillage de lumière"
   },
   "nav": {
@@ -21,7 +21,7 @@
       "ton métier.",
       "Iris le raconte."
     ],
-    "lead": "Elle lit ton site, te pose les bonnes questions, et prépare avec toi des posts que personne d’autre ne pourrait signer.",
+    "lead": "Iris by Nakiros est l’app qui prépare tes posts pour les réseaux sociaux. Elle lit ton site, te pose les bonnes questions, et écrit avec toi ce que personne d’autre ne pourrait signer.",
     "cta": "Créer mon compte gratuit",
     "app": "Télécharger l’app Mac",
     "note": "Compte gratuit, sans carte bancaire. Iris comprise, à partir de 19 € par mois.",
@@ -167,6 +167,25 @@
     },
     "soonTitle": "Pas encore là",
     "soon": "La publication à l’heure prévue sur tous tes réseaux. LinkedIn est ouvert, les autres suivent un par un. En attendant, c’est toi qui y publies, et rien ne part sans toi."
+  },
+  "about": {
+    "title": "Iris by Nakiros, en clair",
+    "lead": "C’est une app en ligne pour qui fait connaître son propre travail. Elle sert à préparer des posts, des images et de courtes vidéos pour les réseaux sociaux, à publier ceux que tu as validés, et à voir ce qu’ils donnent.",
+    "items": [
+      {
+        "title": "Avec ta chaîne YouTube",
+        "text": "Si tu la relies, Iris lit tes vidéos publiques et leurs chiffres pour te montrer ce qui marche. Elle te montre aussi les commentaires. Un Short ou une réponse ne part que quand tu as confirmé. L’envoi et les commentaires s’ouvrent compte par compte."
+      },
+      {
+        "title": "Avec ce que Google nous confie",
+        "text": "Ces données ne servent qu’à ça. Nous ne les vendons pas, nous n’en faisons pas de publicité et nous n’entraînons aucune IA avec. Tu délies ta chaîne quand tu veux, et ce que nous avions lu s’efface."
+      },
+      {
+        "title": "Avec les images faites par IA",
+        "text": "Iris peut créer une image avec OpenAI, ou un court clip avec Lightricks. Aucune API de Google ne sert à en créer. Les images intimes ou sexuelles d’une personne sans son accord sont interdites, faites par IA ou non."
+      }
+    ],
+    "youtube": "Conditions d’utilisation de YouTube"
   },
   "family": {
     "title": "Elle ne va pas rester seule longtemps.",

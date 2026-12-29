@@ -6,3 +6,5 @@ export const SIGN_UP = `${IRIS}/inscription`;
 export const MAC_APP = `${IRIS}/api/app/mac`;
 /** Public address of this site. */
 export const SITE = 'https://nakiros.com';
+/** Terms every person who links a YouTube channel accepts. */
+export const YOUTUBE_TERMS = 'https://www.youtube.com/t/terms';

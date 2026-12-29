@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nakiros: assistants who each have a job",
-    "description": "Iris reads your website, asks the right questions and prepares posts with you that nobody else could sign. The account is free, and Iris is included from €19 a month.",
+    "description": "Iris by Nakiros reads your website, asks the right questions and prepares posts with you that nobody else could sign. The account is free, and Iris is included from €19 a month.",
     "ogAlt": "Iris, the Nakiros assistant, and her wake of light"
   },
   "nav": {
@@ -21,7 +21,7 @@
       "your job.",
       "Iris tells it."
     ],
-    "lead": "She reads your website, asks you the right questions, and prepares posts with you that nobody else could sign.",
+    "lead": "Iris by Nakiros is the app that prepares your social media posts. She reads your website, asks you the right questions, and writes with you what nobody else could sign.",
     "cta": "Create my free account",
     "app": "Download the Mac app",
     "note": "Free account, no credit card. Iris included, from €19 a month. The studio is in French for now.",
@@ -167,6 +167,25 @@
     },
     "soonTitle": "Not there yet",
     "soon": "Publishing at the planned time on all your networks. LinkedIn is open, the others follow one by one. Until then you do the publishing there, and nothing goes out without you."
+  },
+  "about": {
+    "title": "Iris by Nakiros, in plain words",
+    "lead": "It is an online app for people who promote their own work. It helps you prepare posts, images and short videos for social media, publish the ones you approved, and see how they do.",
+    "items": [
+      {
+        "title": "With your YouTube channel",
+        "text": "If you link it, Iris reads your public videos and their figures to show you what works. She also shows you the comments. A Short is uploaded, or a reply published, only once you have confirmed. Uploads and comments are opening account by account."
+      },
+      {
+        "title": "With the data we get from Google",
+        "text": "It is used for that and nothing else. We don’t sell it, we don’t use it for advertising, and we don’t train any AI with it. You can unlink your channel at any time, and what we had read is deleted."
+      },
+      {
+        "title": "With images made by AI",
+        "text": "Iris can create an image with OpenAI, or a short clip with Lightricks. No Google API is used to create any. Intimate or sexual images of a person without their consent are forbidden, whether made by AI or not."
+      }
+    ],
+    "youtube": "YouTube Terms of Service"
   },
   "family": {
     "title": "She won’t be alone for long.",

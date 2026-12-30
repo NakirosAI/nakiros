@@ -86,6 +86,7 @@ For YouTube, Iris uses YouTube API Services, provided by Google. You give your c
 - **What she sends, when you confirm it:** your Short, its title, its description, its date, who can see it, whether it is made for kids and whether it shows realistic images made by AI; and your replies to comments.
 - **What she changes afterwards:** only the date and visibility of the videos she sent, when you change their date, turn them back into drafts or publish them in Iris.
 - **What she does not do:** the consent Google asks you for also allows editing and deleting your videos and comments. Iris deletes nothing on your channel, and does not touch videos she did not send.
+- **What the Claude or ChatGPT you connect to Iris cannot see:** your channel, your videos, their figures and their comments. It cannot send or change anything on YouTube.
 
 We use this data to show you your results, publish your Shorts and help you reply, and for nothing else: we do not sell it, we do not use it for advertising and we do not train any AI with it. When you ask Iris to take stock or suggest a reply, the AI she uses reads what it needs to answer you (see section 4).
 
@@ -206,7 +207,7 @@ See also [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy)
 
 You can also talk to your Claude or your ChatGPT, on its own site or app, and let it work in Iris. You are the one who connects it, on a page that tells you what it will be able to do.
 
-- **What it can read**, to do what you ask: your projects and those you are invited to, their identity, strategy, content, schedule, media library, posts and figures.
+- **What it can read**, to do what you ask: your projects and those you are invited to, their identity, strategy, content, schedule, media library, posts and figures. Your YouTube channel, videos, figures and comments are not included.
 - **What it can do**: create and change content, change a project’s strategy, identity and settings, create a project, add photos and videos. It approves nothing, publishes nothing and erases nothing.
 
 What it reads goes to Anthropic or OpenAI, at your request and with your account. The company processes it under the contract you have with it and the settings of your account: for this, it does not work for us. “Déconnecter” (disconnect), under Settings › Iris, shuts it out right away. What it has already read follows that company’s rules.
@@ -271,7 +272,9 @@ These cookies are needed for the service to work and stay safe, so we don’t ha
 
 ## 9. Security
 
-Exchanges with our sites are encrypted. Passwords are kept in unreadable form, and the keys to your networks are encrypted. You can turn on two-factor authentication.
+Exchanges with our sites are encrypted (HTTPS). Our databases and your files are also encrypted where they are kept, at Cloudflare (AES-256). The keys to your networks are encrypted once more, by us, before they go in. Passwords are kept in unreadable form.
+
+At each request, Iris checks that the project is yours, or that you are invited to it. You can turn on two-factor authentication.
 
 If a leak puts you at risk, we tell you and we tell the CNIL, the French data protection authority, as the law requires.
 

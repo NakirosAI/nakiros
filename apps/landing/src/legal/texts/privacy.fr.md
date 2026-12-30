@@ -86,6 +86,7 @@ Pour YouTube, Iris se sert des services de l’API YouTube, fournis par Google. 
 - **Ce qu’elle envoie, quand tu le confirmes :** ton Short, son titre, sa description, sa date, qui peut le voir, s’il est fait pour les enfants et s’il montre des images réalistes faites par IA ; et tes réponses aux commentaires.
 - **Ce qu’elle change ensuite :** seulement la date et la visibilité des vidéos qu’elle a envoyées, quand tu changes leur date, que tu les repasses en brouillon ou que tu les publies dans Iris.
 - **Ce qu’elle ne fait pas :** l’accord que Google te demande permet aussi de modifier et de supprimer tes vidéos et tes commentaires. Iris ne supprime rien sur ta chaîne, et ne touche pas aux vidéos qu’elle n’a pas envoyées.
+- **Ce que ton Claude ou ton ChatGPT relié à Iris n’en voit pas :** ta chaîne, tes vidéos, leurs chiffres et leurs commentaires. Il ne peut rien envoyer ni changer sur YouTube.
 
 Nous nous servons de ces données pour te montrer tes résultats, publier tes Shorts et t’aider à répondre, et pour rien d’autre : nous ne les vendons pas, nous n’en faisons pas de publicité et nous n’entraînons aucune IA avec. Quand tu demandes à Iris de faire le point ou de te proposer une réponse, l’IA dont elle se sert lit ce qu’il lui faut pour te répondre (voir l’article 4).
 
@@ -206,7 +207,7 @@ Regarde aussi [la politique de confidentialité d’Anthropic](https://www.anthr
 
 Tu peux aussi parler à ton Claude ou à ton ChatGPT, chez lui, et le laisser travailler dans Iris. C’est toi qui le relies, sur une page qui te dit ce qu’il pourra faire.
 
-- **Ce qu’il peut lire**, pour faire ce que tu lui demandes : tes projets et ceux où tu es invité, leur identité, leur stratégie, leurs contenus, leur planning, leur médiathèque, leurs posts et leurs chiffres.
+- **Ce qu’il peut lire**, pour faire ce que tu lui demandes : tes projets et ceux où tu es invité, leur identité, leur stratégie, leurs contenus, leur planning, leur médiathèque, leurs posts et leurs chiffres. Ta chaîne YouTube, tes vidéos, leurs chiffres et leurs commentaires n’en font pas partie.
 - **Ce qu’il peut faire** : créer et changer des contenus, changer la stratégie, l’identité et les réglages d’un projet, créer un projet, ajouter des photos et des vidéos. Il ne valide rien, ne publie rien et n’efface rien.
 
 Ce qu’il lit part chez Anthropic ou OpenAI, à ta demande et avec ton compte. L’entreprise le traite selon le contrat que tu as avec elle et les réglages de ton compte : pour cela, elle ne travaille pas pour nous. « Déconnecter », dans Réglages › Iris, lui ferme la porte tout de suite. Ce qu’il a déjà lu suit les règles de cette entreprise.
@@ -271,7 +272,9 @@ Ces cookies sont nécessaires pour que le service marche et reste sûr, donc nou
 
 ## 9. La sécurité
 
-Les échanges avec nos sites sont chiffrés. Les mots de passe sont gardés sous une forme illisible, et les clés de tes réseaux sont chiffrées. Tu peux activer la double authentification.
+Les échanges avec nos sites sont chiffrés (HTTPS). Nos bases de données et tes fichiers le sont aussi là où ils sont gardés, chez Cloudflare (AES-256). Les clés de tes réseaux sont chiffrées une fois de plus, par nous, avant d’y entrer. Les mots de passe sont gardés sous une forme illisible.
+
+À chaque demande, Iris vérifie que le projet est à toi, ou que tu y es invité. Tu peux activer la double authentification.
 
 Si une fuite te met en danger, nous te prévenons et nous prévenons la CNIL, comme la loi le demande.
 
